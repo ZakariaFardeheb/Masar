@@ -14,6 +14,15 @@ Masar Barra guides Algerian students from profile setup through programme matchi
 
 ## Local configuration
 
-Copy `.env.example` into the relevant app environment files (`web/.env.local` and `api/.env`) and fill in local credentials. Environment files are ignored by Git; never commit secrets or real student documents.
+Copy the role-specific template into the matching environment file:
+
+```bash
+cp web/.env.example web/.env.local
+cp api/.env.example api/.env
+```
+
+Fill `web/.env.local` and `api/.env` with local credentials before running the applications.
+
+Environment files must stay untracked. The `.env.example` templates are safe to commit because they contain variable names and placeholders only. Never commit `.env`, `.env.local`, API keys, service-role keys, JWT secrets, or real student documents.
 
 The full feature scope, API contract, business rules, and implementation workflow are defined in the team plan.
