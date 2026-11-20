@@ -24,6 +24,7 @@ venv/
 # Local data and uploaded files
 uploads/
 *.local
+backups/
 
 # Editors and operating systems
 .DS_Store

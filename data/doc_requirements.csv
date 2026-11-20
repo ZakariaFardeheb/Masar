@@ -1,0 +1,58 @@
+country_code,procedure,levels,doc_type,translation_needed,notes,source_url
+FR,campus_france,L1,passport,false,Valid passport (keep ≥ 6 months beyond the planned arrival).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,bac_certificate,true,Baccalauréat certificate (or certificate of success). Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,bac_transcript,true,Bac transcript (relevé de notes). Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,transcript,true,High-school transcripts of the last two years (première and terminale). Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,language_certificate,false,TCF DAP (mandatory for the DAP).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,motivation_letter,false,Project letter for each choice (in French).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,cv,false,Short CV (in French).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,id_photo,false,Recent ID photo.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,birth_certificate,true,Birth certificate (S12 or equivalent). Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L1,proof_of_funds,false,For the visa: ≥ 877.50 €/month (rule from 1 Aug 2026).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,passport,false,Valid passport.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,bac_certificate,true,Baccalauréat certificate. Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,transcript,true,Transcripts of every university year. Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,diploma,true,Last diploma obtained (licence for a master). Sworn translation into French if the document is not issued in French.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,language_certificate,false,TCF tout public / DELF-DALF at the level required (usually B2); English certificate for English-taught programmes.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,motivation_letter,false,Letter for each programme.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,cv,false,CV in French (or English for English-taught programmes).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,id_photo,false,Recent ID photo.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,recommendation_letter,false,Recommended by many masters.,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+FR,campus_france,L3;M1;M2,proof_of_funds,false,For the visa: ≥ 877.50 €/month (rule from 1 Aug 2026).,https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/
+DE,uni_assist,L1,passport,false,Valid passport.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,bac_certificate,true,Bac certificate — certified copy + certified German or English translation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,bac_transcript,true,Bac transcript — certified copy + translation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,transcript,true,Transcript of university studies in Algeria if used for direct admission (else Studienkolleg route).,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,language_certificate,false,German: DSH-2 / TestDaF 4×4 for German-taught; English certificate for English-taught.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,vpd,false,uni-assist preliminary review (VPD) when the university requires it.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,cv,false,Tabular CV.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,motivation_letter,false,Required by some programmes (e.g. TUM Management & Technology).,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,proof_of_funds,false,Blocked account 11 904 €/year (2026) for the visa.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,L1,health_insurance,false,Proof of health insurance for enrolment.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,passport,false,Valid passport.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,bac_certificate,true,Bac certificate — certified copy + translation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,transcript,true,Transcripts of all university years — certified copy + translation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,diploma,true,Bachelor / licence diploma — certified copy + translation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,language_certificate,false,IELTS / TOEFL / Cambridge at the level required (B1-C1 depending on programme).,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,vpd,false,uni-assist VPD when the university requires it.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,cv,false,Tabular CV.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,motivation_letter,false,Letter of motivation.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,recommendation_letter,false,Required by some programmes.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,proof_of_funds,false,Blocked account 11 904 €/year (2026) for the visa.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+DE,uni_assist,M1;M2,health_insurance,false,Proof of health insurance for enrolment.,https://www.uni-assist.de/en/how-to-apply/put-together-documents/
+TR,direct,L1,passport,false,Valid passport.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,bac_certificate,true,High-school diploma (bac); equivalence (denklik) is completed after admission.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,bac_transcript,true,Bac transcript; an SAT or TR-YÖS score strengthens the application.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,transcript,true,High-school transcripts.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,language_certificate,false,"TOEFL / IELTS / PTE, otherwise the university's English exam or prep year.",https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,id_photo,false,Recent ID photo.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,L1,health_insurance,false,GSS or private insurance (needed for the residence permit).,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,passport,false,Valid passport.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,bac_certificate,true,High-school diploma.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,transcript,true,University transcripts (English or Turkish translation).,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,diploma,true,Bachelor / licence diploma.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,language_certificate,false,TOEFL / IELTS at the level required.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,cv,false,CV.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,motivation_letter,false,Statement of purpose.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,recommendation_letter,false,Usually two letters.,https://iso.metu.edu.tr/en/application-requirements
+TR,direct,M1;M2,health_insurance,false,GSS or private insurance.,https://iso.metu.edu.tr/en/application-requirements
