@@ -1,0 +1,1542 @@
+code,name_fr,name_ar,wilaya_code,daira,lat,lng
+101,Adrar,أدرار,1,Adrar,27.87429,-0.29722
+119,Akabli,اقبلي,1,Aoulef,26.71339,1.3692
+112,Aoulef,أولف,1,Aoulef,26.96667,1.08333
+122,Bouda,بودة,1,Adrar,28.00517,-0.4224
+115,Fenoughil,فنوغيل,1,Fenoughil,27.6061,-0.30211
+105,In Zghmir,إن زغمير,1,Zaouiet Kounta,27.09389,-0.121
+121,Ouled Ahmed Timmi,أولاد أحمد تيمي,1,Adrar,27.85104,-0.28128
+104,Reggane,رقان,1,Reggane,26.71576,0.1714
+118,Sali,سالي,1,Reggane,26.98333,-0.0275
+126,Sebaa,السبع,1,Tsabit,28.21194,-0.175
+114,Tamantit,تامنطيط,1,Fenoughil,27.7605,-0.2667
+102,Tamest,تامست,1,Fenoughil,27.42374,-0.2458
+113,Timekten,تيمقتن,1,Aoulef,27.02167,1.015
+106,Tit,تيت,1,Aoulef,26.9383,1.49102
+108,Tsabit,تسابيت,1,Tsabit,28.35049,-0.21611
+111,Zaouiet Kounta,زاوية كنتة,1,Zaouiet Kounta,27.22269,-0.19781
+222,Abou El Hassane,أبو الحسن,2,Abou El Hassan,36.4,1.19291
+232,Ain Merane,عين مران,2,Aïn Merane,36.16277,0.97037
+203,Benairia,بنايرية,2,Zeboudja,36.3539,1.37403
+235,Beni Bouattab,بني بوعتاب,2,El Karimia,36.00195,1.64693
+207,Beni Haoua,بني حواء,2,Beni Haoua,36.5311,1.56891
+213,Beni Rached,بني راشد,2,Oued Fodda,36.28056,1.51611
+212,Boukadir,بوقادير,2,Boukadir,36.06694,1.126
+231,Bouzeghaia,بوزغاية,2,Zeboudja,36.339,1.23806
+234,Breira,بريرة,2,Beni Haoua,36.4488,1.61503
+224,Chettia,الشطية,2,Ouled Fares,36.159,1.24098
+201,Chlef,الشلف,2,Chlef,36.1647,1.3317
+217,Dahra,الظهرة,2,Taougrite,36.25528,0.85174
+227,El Hadjadj,الحجاج,2,Ouled Ben Abdelkader,36.01583,1.37833
+204,El Karimia,الكريمية,2,El Karimia,36.11611,1.55
+223,El Marsa,المرسى,2,El Marsa,36.40158,0.91618
+209,Harchoun,حرشون,2,El Karimia,36.11354,1.506
+215,Herenfa,الهرانفة,2,Aïn Merane,36.24583,1.04499
+228,Labiod Medjadja,الأبيض مجاجة,2,Ouled Fares,36.27678,1.38552
+226,Moussadek,مصدق,2,El Marsa,36.35361,1.00844
+229,Oued Fodda,وادي الفضة,2,Oued Fodda,36.18333,1.54992
+216,Oued Goussine,وادي قوسين,2,Beni Haoua,36.52556,1.4967
+221,Oued Sly,وادي سلي,2,Boukadir,36.1,1.2
+218,Ouled Abbes,أولاد عباس,2,Oued Fodda,36.21909,1.48333
+230,Ouled Ben Abdelkader,أولاد بن عبد القادر,2,Ouled Ben Abdelkader,36.0258,1.28
+210,Ouled Fares,أولاد فارس,2,Ouled Fares,36.23161,1.237
+233,Oum Drou,أم الدروع,2,Chlef,36.2,1.3833
+219,Sendjas,سنجاس,2,Chlef,36.06284,1.40061
+225,Sidi Abderrahmane,سيدي عبد الرحمن,2,Ténès,36.49228,1.09574
+211,Sidi Akkacha,سيدي عكاشة,2,Ténès,36.46472,1.303
+208,Sobha,الصبحة,2,Boukadir,36.11003,1.11012
+205,Tadjena,تاجنة,2,Abou El Hassan,36.32332,1.13871
+214,Talassa,تلعصة,2,Abou El Hassan,36.42577,1.09362
+206,Taougrit,تاوقريت,2,Taougrite,36.24472,0.92285
+202,Tenes,تنس,2,Ténès,36.50972,1.30809
+220,Zeboudja,الزبوجة,2,Zeboudja,36.35053,1.43028
+307,Aïn Madhi,عين ماضي,3,Aïn Madhi,33.7956,2.3052
+303,Benacer Benchohra,بن ناصر بن شهرة,3,Ksar El Hirane,33.75146,3.00294
+320,El Assafia,العسافية,3,Sidi Makhlouf,33.8264,2.9899
+323,El Haouita,الحويطة,3,Aïn Madhi,33.64539,2.44471
+305,Hassi Delaa,حاسي الدلاعة,3,Hassi R'Mel,33.41742,3.55021
+306,Hassi R'Mel,حاسي الرمل,3,Hassi R'Mel,32.928,3.271
+309,Kheneg,الخنق,3,Aïn Madhi,33.74444,2.794
+302,Ksar El Hirane,قصر الحيران,3,Ksar El Hirane,33.78856,3.14072
+301,Laghouat,الأغواط,3,Laghouat,33.8,2.875
+304,Sidi Makhlouf,سيدي مخلوف,3,Sidi Makhlouf,34.12942,3.01436
+308,Tadjemout,تاجموت,3,Aïn Madhi,33.87729,2.52113
+318,Tadjrouna,تاجرونة,3,Aïn Madhi,33.50363,2.10122
+408,Ain Babouche,عين ببوش,4,Aïn Babouche,35.94111,7.1875
+402,Ain Beida,عين البيضاء,4,Aïn Beïda,35.79813,7.39217
+415,Ain Diss,عين الديس,4,Aïn Babouche,36.03357,7.00255
+425,Ain Fekroun,عين فكرون,4,Aïn Fakroun,35.9711,6.8737
+412,Ain Kercha,عين كرشة,4,Aïn Kercha,35.91667,6.68333
+403,Ain M'lila,عين مليلة,4,Aïn M'lila,36.03823,6.57318
+427,Ain Zitoun,عين الزيتون,4,Oum El Bouaghi,35.68444,6.9403
+404,Behir Chergui,بحير الشرقي,4,Meskiana,35.79431,7.71879
+409,Berriche,بريش,4,Aïn Beïda,35.9178,7.37698
+421,Bir Chouhada,بئر الشهداء,4,Souk Naamane,35.89444,6.29
+411,Dhalaa,الضلعة,4,Dhalaa,35.46111,7.54722
+405,El Amiria,العامرية,4,Sigus,36.11194,6.8822
+407,El Belala,البلالة,4,Meskiana,35.66528,7.78833
+414,El Djazia,الجازية,4,Dhalaa,35.66315,7.50713
+419,El Fedjoudj Boughrara Sa,الفجوج بوغرارة سعودي,4,Aïn Fakroun,35.70805,6.81694
+429,El Harmilia,الحرملية,4,Aïn Kercha,35.92353,6.61926
+416,Fkirina,فكيرينة,4,Fkirina,35.66389,7.2989
+413,Hanchir Toumghani,هنشير تومغني,4,Aïn Kercha,35.93462,6.74127
+422,Ksar Sbahi,قصر الصباحي,4,Ksar Sbahi,36.0833,7.25
+424,Meskiana,مسكيانة,4,Meskiana,35.631,7.6669
+423,Oued Nini,وادي نيني,4,Fkirina,35.57213,7.34901
+428,Ouled Gacem,أولاد قاسم,4,Aïn M'lila,36.03417,6.6658
+410,Ouled Hamla,أولاد حملة,4,Aïn M'lila,36.09042,6.46483
+420,Ouled Zouai,أولاد زواي,4,Souk Naamane,35.83611,6.50667
+401,Oum El Bouaghi,أم البواقي,4,Oum El Bouaghi,35.8706,7.117
+426,Rahia,الرحية,4,Meskiana,35.7636,7.64479
+406,Sigus,سيقوس,4,Sigus,36.12361,6.77081
+417,Souk Naamane,سوق نعمان,4,Souk Naamane,35.89583,6.38944
+418,Zorg,الزرق,4,Aïn Beïda,35.78778,7.46805
+519,Ain Djasser,عين جاسر,5,Aïn Djasser,35.85969,6.00128
+522,Ain Yagout,عين ياقوت,5,Elmadher,35.7746,6.41644
+516,Arris,آريس,5,Arris,35.25881,6.34706
+545,Aïn Touta,عين التوتة,5,Aïn Touta,35.37521,5.89421
+501,Batna,باتنة,5,Batna,35.55597,6.17414
+560,Boulhilat,بولهيلات,5,Chemora,35.7248,6.66256
+541,Boumagueur,بومقر,5,N'Gaous,35.5052,5.5525
+559,Boumia,بومية,5,Elmadher,35.67722,6.48083
+535,Bouzina,بوزينة,5,Bouzina,35.2699,6.0997
+532,Béni Fedhala El Hakania,بني فضالة الحقانية,5,Aïn Touta,35.3525,5.8667
+536,Chemora,الشمرة,5,Chemora,35.66709,6.64333
+552,Chir,شير,5,Teniet El Abed,35.22689,6.13167
+513,Djerma,جرمة,5,Elmadher,35.68514,6.30134
+557,El Hassi,الحاسي,5,Aïn Djasser,35.72278,5.90611
+507,Elmadher,المعذر,5,Elmadher,35.63121,6.36915
+523,Fesdis,فسديس,5,Batna,35.62,6.27476
+531,Foum Toub,فم الطوب,5,Ichmoul,35.405,6.54972
+502,Ghassira,غسيرة,5,T'Kout,35.09708,6.22281
+539,Gosbat,القصبات,5,Ras El Aïoun,35.6667,5.517
+510,Guigba,القيقبة,5,Ras El Aïoun,35.73416,5.58965
+546,Hidoussa,حيدوسة,5,Merouana,35.52846,5.93758
+530,Ichmoul,إيشمول,5,Ichmoul,35.31069,6.50382
+511,Inoughissene,إينوغيسن,5,Ichmoul,35.28639,6.55
+517,Kimmel,كيمل,5,T'Kout,35.21669,6.5449
+528,Ksar Belezma,قصر بلزمة,5,Merouana,35.67649,5.9033
+561,Larbaa,لارباع,5,Bouzina,35.35454,6.14108
+558,Lazrou,لازرو,5,Seriana,35.80738,6.2253
+527,Lemsane,لمسان,5,Ouled Si Slimane,35.65611,5.79667
+503,Maafa,معافة,5,Aïn Touta,35.26667,5.91984
+506,Menaa,منعة,5,Menaa,35.1777,6.00678
+504,Merouana,مروانة,5,Merouana,35.63106,5.91186
+509,N'Gaous,نقاوس,5,N'Gaous,35.56184,5.61092
+537,Oued Chaaba,وادي الشعبة,5,Batna,35.50472,6.07784
+533,Oued El Ma,وادي الماء,5,Merouana,35.64528,5.99472
+548,Oued Taga,وادي الطاقة,5,Teniet El Abed,35.43234,6.41461
+540,Ouled Aouf,أولاد عوف,5,Aïn Touta,35.45556,5.75694
+549,Ouled Fadel,أولاد فاضل,5,Timgad,35.4843,6.6247
+520,Ouled Sellem,أولاد سلام,5,Ras El Aïoun,35.84119,5.8822
+553,Ouled Si Slimane,أولاد سي سليمان,5,Ouled Si Slimane,35.61083,5.63278
+512,Ouyoun El Assafir,عيون العصافير,5,Tazoult,35.5556,6.30834
+525,Rahbat,الرحبات,5,Ras El Aïoun,35.71286,5.65628
+551,Ras El Aïoun,رأس العيون,5,Ras El Aïoun,35.675,5.65
+524,Sefiane,سفيان,5,N'Gaous,35.4414,5.5581
+505,Seriana,سريانة,5,Seriana,35.69167,6.18639
+544,T'Kout,تكوت,5,T'Kout,35.14038,6.30855
+534,Talkhamt,تالخمت,5,Ras El Aïoun,35.66698,5.7854
+538,Taxlent,تاكسلانت,5,Ouled Si Slimane,35.5333,5.81667
+508,Tazoult,تازولت,5,Tazoult,35.48919,6.25431
+547,Teniet El Abed,ثنية العابد,5,Teniet El Abed,35.24695,6.19062
+526,Tighanimine,تيغانمين,5,Arris,35.21197,6.30264
+521,Tigherghar,تيغرغار,5,Menaa,35.16028,6.0347
+550,Timgad,تيمقاد,5,Timgad,35.48517,6.4686
+554,Zana El Beïda,زانة البيضاء,5,Seriana,35.80972,6.08512
+624,Adekar,أدكار,6,Adekar,36.68333,4.6667
+628,Ait R'zine,أيت رزين,6,Ighil Ali,36.37035,4.4868
+647,Ait-Smail,أيت إسماعيل,6,Darguina,36.7333,4.85
+625,Akbou,أقبو,6,Akbou,36.4575,4.53494
+642,Akfadou,أكفادو,6,Chemini,36.62873,4.62368
+616,Amalou,أمالو,6,Seddouk,36.47778,4.63333
+602,Amizour,أميزور,6,Amizour,36.64022,4.9013
+622,Aokas,أوقاس,6,Aokas,36.6333,5.25
+634,Barbacha,برباشة,6,Barbacha,36.5667,4.96667
+601,Bejaia,بجاية,6,Béjaïa,36.75089,5.05673
+623,Beni Djellil,بني جليل,6,Amizour,36.57293,4.8108
+635,Beni K'sila,بني كسيلة,6,Adekar,36.83968,4.70706
+638,Beni-Mallikeche,بني مليكش,6,Beni Maouche,36.44203,4.41784
+650,Benimaouche,بني معوش,6,Timezrit,36.50733,4.75603
+652,Boudjellil,بو جليل,6,Tazmalt,36.334,4.41417
+637,Bouhamza,بوحمزة,6,Seddouk,36.44509,4.6855
+648,Boukhelifa,بوخليفة,6,Tichy,36.5831,4.9667
+605,Chellata,شلاطة,6,Akbou,36.51355,4.51089
+629,Chemini,شميني,6,Chemini,36.5944,4.62104
+620,Darguina,درقينة,6,Darguina,36.56431,5.30631
+645,Dra El Caid,ذراع القايد,6,Kherrata,36.42953,5.24755
+640,El Kseur,القصر,6,El Kseur,36.68439,4.85222
+618,Fenaia Il Maten,فناية الماثن,6,El Kseur,36.67167,4.79056
+603,Feraoun,فرعون,6,Amizour,36.55694,4.85454
+617,Ighil-Ali,إغيل علي,6,Ighil Ali,36.33799,4.47021
+615,Ighram,اغرم,6,Akbou,36.46295,4.505
+613,Kendira,كنديرة,6,Barbacha,36.5406,5.02754
+644,Kherrata,خراطة,6,Kherrata,36.49272,5.278
+643,Leflaye,الفلاي,6,Sidi-Aïch,36.60905,4.67134
+609,M'cisna,مسيسنة,6,Seddouk,36.56341,4.71037
+641,Melbou,مالبو,6,Souk El Ténine,36.64033,5.36264
+651,Oued Ghir,وادي غير,6,Béjaïa,36.71028,4.98333
+636,Ouzellaguen,أوزلاقن,6,Ouzellaguen,36.54203,4.61278
+626,Seddouk,صدوق,6,Seddouk,36.54723,4.68946
+621,Sidi Ayad,سيدي عياد,6,Sidi-Aïch,36.61192,4.71517
+639,Sidi-Aich,سيدي عيش,6,Sidi-Aïch,36.61294,4.6883
+612,Smaoun,سمعون,6,Amizour,36.60847,4.82243
+608,Souk El Tenine,سوق الاثنين,6,Souk El Ténine,36.62565,5.33602
+630,Souk Oufella,سوق اوفلا,6,Chemini,36.60611,4.6389
+633,Tala Hamza,تالة حمزة,6,Tichy,36.70293,5.03942
+606,Tamokra,تامقرة,6,Akbou,36.3932,4.6645
+646,Tamridjet,تامريجت,6,Souk El Ténine,36.58331,5.42538
+604,Taourit Ighil,تاوريرت إغيل,6,Adekar,36.6996,4.69771
+631,Taskriout,تاسكريوت,6,Darguina,36.56667,5.2733
+627,Tazmalt,تازمالت,6,Tazmalt,36.3878,4.40792
+632,Tibane,طيبان,6,Chemini,36.61359,4.65118
+611,Tichy,تيشي,6,Tichy,36.66895,5.15749
+614,Tifra,تيفرة,6,Sidi-Aïch,36.66674,4.69635
+607,Timezrit,تيمزريت,6,Timezrit,36.61556,4.7667
+610,Tinebdar,تينبدار,6,Sidi-Aïch,36.62528,4.68111
+649,Tizi-N'berber,تيزي نبربر,6,Aokas,36.61346,5.21763
+619,Toudja,توجة,6,El Kseur,36.75,4.89223
+714,Aïn Naga,عين الناقة,7,Sidi Okba,34.68762,6.09419
+701,Biskra,بسكرة,7,Biskra,34.85088,5.72907
+727,Bordj Ben Azzouz,برج بن عزوز,7,Tolga,34.69722,5.36278
+729,Bouchagroun,بوشقرون,7,Tolga,34.72066,5.4678
+704,Chetma,شتمة,7,Sidi Okba,34.84473,5.79394
+716,El Feïdh,الفيض,7,Zeribet El Oued,34.4669,6.53564
+731,El Ghrous,الغروس,7,Foughala,34.72339,5.28528
+732,El Hadjeb,الحاجب,7,Biskra,34.79027,5.59694
+713,El Haouch,الحوش,7,Sidi Okba,34.55992,6.054
+726,Foughala,فوغالة,7,Foughala,34.73261,5.31667
+733,Khangat Sidi Nadji,خنقة سيدي ناجي,7,Zeribet El Oued,34.82172,6.69589
+723,Lichana,ليشانة,7,Tolga,34.71753,5.42899
+722,Lioua,ليوة,7,Ourlal,34.63099,5.4
+712,M'Chounèche,مشونش,7,M'Chouneche,34.9497,6.0039
+725,M'Lili,أمليلي,7,Ourlal,34.66784,5.56434
+730,Mekhadma,أمخادمة,7,Ourlal,34.65319,5.47502
+728,Meziraa,المزيرعة,7,Zeribet El Oued,34.72167,6.29278
+702,Oumache,أوماش,7,Ourlal,34.69292,5.6883
+724,Ourlal,أورلال,7,Ourlal,34.65556,5.5259
+711,Sidi Okba,سيدي عقبة,7,Sidi Okba,34.74512,5.9
+721,Tolga,طولقة,7,Tolga,34.7214,5.38021
+715,Zeribet El Oued,زريبة الوادي,7,Zeribet El Oued,34.683,6.511
+817,Abadla,العبادلة,8,Abadla,31.019,-2.72387
+801,Bechar,بشار,8,Béchar,31.61667,-2.21667
+821,Beni-Ounif,بني ونيف,8,Beni Ounif,32.04924,-1.2514
+815,Boukais,بوكايس,8,Lahmar,31.92333,-2.46361
+802,Erg-Ferradj,عرق فراج,8,Abadla,31.0347,-2.79139
+810,Kenadsa,القنادسة,8,Kenadsa,31.5544,-2.4327
+806,Lahmar,لحمر,8,Lahmar,31.93139,-2.2597
+809,Machraa-Houari-Boumediene,مشرع هواري بومدين,8,Abadla,30.93225,-2.73755
+804,Meridja,المريجة,8,Kenadsa,31.55,-2.95
+816,Mogheul,موغل,8,Lahmar,32.0225,-2.22273
+813,Taghit,تاغيت,8,Taghit,30.92011,-2.03222
+928,Ain Romana,عين الرمانة,9,Mouzaïa,36.39636,2.64871
+925,Beni Mered,بني مراد,9,Ouled Yaïch,36.52389,2.86131
+923,Beni-Tamou,بني تامو,9,Oued Alleug,36.53639,2.8161
+913,Benkhelil,بن خليل,9,Oued Alleug,36.62028,2.87639
+901,Blida,البليدة,9,Blida,36.47004,2.8319
+924,Bouarfa,بوعرفة,9,Blida,36.46694,2.81639
+920,Boufarik,بوفاريك,9,Boufarik,36.57413,2.91083
+926,Bougara,بوقرة,9,Bougara,36.54,3.081
+903,Bouinan,بوعينان,9,Bouinan,36.53167,2.99194
+902,Chebli,الشبلي,9,Bouinan,36.56722,3.00852
+911,Chiffa,الشفة,9,Mouzaïa,36.4669,2.75
+908,Chrea,الشريعة,9,Ouled Yaïch,36.42556,2.87667
+929,Djebabra,جبابرة,9,Meftah,36.58417,3.2689
+910,El-Affroun,العفرون,9,El Affroun,36.4701,2.625
+927,Guerrouaou,قرواو,9,Boufarik,36.51667,2.8844
+912,Hammam Elouane,حمام ملوان,9,Bougara,36.48667,3.045
+921,Larbaa,الأربعاء,9,Larbaâ,36.56528,3.15393
+918,Meftah,مفتاح,9,Meftah,36.6204,3.22248
+916,Mouzaia,موزاية,9,Mouzaïa,36.4669,2.6899
+922,Oued Djer,وادي جر,9,El Affroun,36.42015,2.54951
+904,Oued El Alleug,وادي العلايق,9,Oued Alleug,36.55528,2.79028
+919,Ouled Slama,اولاد سلامة,9,Bougara,36.54833,3.11
+907,Ouled Yaich,أولاد يعيش,9,Ouled Yaïch,36.50393,2.8619
+917,Souhane,صوحان,9,Larbaâ,36.53292,3.24831
+914,Soumaa,الصومعة,9,Boufarik,36.51833,2.90528
+1027,Aghbalou,أغبالو,10,M'Chedallah,36.4198,4.34082
+1022,Ahl El Ksar,أهل القصر,10,Bechloul,36.2549,4.03944
+1025,Ain El Hadjar,عين الحجر,10,Aïn Bessem,36.33889,3.80639
+1041,Ain Laloui,عين العلوي,10,Aïn Bessem,36.31667,3.75
+1029,Ain Turk,عين الترك,10,Bouira,36.39333,3.82472
+1035,Ain-Bessem,عين بسام,10,Aïn Bessem,36.29667,3.67
+1008,Ait Laaziz,أيت لعزيز,10,Bouira,36.44289,3.90864
+1016,Aomar,أعمر,10,Kadiria,36.4925,3.794
+1043,Ath Mansour,آث منصور,10,M'Chedallah,36.33082,4.30115
+1033,Bechloul,بشلول,10,Bechloul,36.31667,4.075
+1036,Bir Ghbalou,بئر غبالو,10,Bir Ghbalou,36.26288,3.58501
+1018,Bordj Okhriss,برج أوخريص,10,Bordj Okhriss,36.08333,3.97444
+1023,Bouderbala,بودربالة,10,Lakhdaria,36.58,3.5089
+1001,Bouira,البويرة,10,Bouira,36.37763,3.89623
+1034,Boukram,بوكرم,10,Lakhdaria,36.5416,3.39716
+1017,Chorfa,شرفة,10,M'Chedallah,36.36505,4.32361
+1031,Dechmia,الدشمية,10,Sour El Ghozlane,36.13,3.5767
+1007,Dirah,ديرة,10,Sour El Ghozlane,35.99764,3.75423
+1026,Djebahia,جباحية,10,Kadiria,36.4764,3.7588
+1019,El Adjiba,العجيبة,10,Bechloul,36.32935,4.15869
+1002,El Asnam,الأسنام,10,Bechloul,36.3206,4.01389
+1015,El Hachimia,الهاشمية,10,El Hachimia,36.24071,3.8161
+1021,El Khabouzia,الخبوزية,10,Bir Ghbalou,36.3159,3.60083
+1020,El-Hakimia,الحاكمية,10,Sour El Ghozlane,36.09149,3.7806
+1044,El-Mokrani,المقراني,10,Souk El Khemis,36.42889,3.60375
+1003,Guerrouma,قرومة,10,Lakhdaria,36.43268,3.42773
+1042,Hadjera Zerga,الحجرة الزرقاء,10,Bordj Okhriss,35.95778,3.84944
+1012,Haizer,حيزر,10,Haizer,36.39702,3.99917
+1006,Hanif,حنيف,10,M'Chedallah,36.3348,4.26178
+1005,Kadiria,قادرية,10,Kadiria,36.52002,3.69275
+1013,Lakhdaria,الأخضرية,10,Lakhdaria,36.56448,3.59675
+1037,M Chedallah,أمشدالة,10,M'Chedallah,36.37139,4.2641
+1014,Maala,معلة,10,Lakhdaria,36.49278,3.57361
+1039,Maamora,المعمورة,10,Sour El Ghozlane,36.03306,3.62017
+1011,Mezdour,مزدور,10,Bordj Okhriss,36.07944,4.06826
+1045,Oued El Berdi,وادي البردي,10,El Hachimia,36.26389,3.92665
+1040,Ouled Rached,أولاد راشد,10,Bechloul,36.21525,4.1106
+1010,Raouraoua,روراوة,10,Bir Ghbalou,36.23626,3.64634
+1032,Ridane,ريدان,10,Sour El Ghozlane,36.07389,3.46166
+1030,Saharidj,سحاريج,10,M'Chedallah,36.39749,4.24823
+1004,Souk El Khemis,سوق الخميس,10,Souk El Khemis,36.38806,3.635
+1038,Sour El Ghozlane,سور الغزلان,10,Sour El Ghozlane,36.14766,3.69123
+1009,Taghzout,تاغزوت,10,Haizer,36.40763,3.95877
+1028,Taguedite,تاقديت,10,Bordj Okhriss,36.0175,3.99472
+1024,Z'barbar,زبربر,10,Lakhdaria,36.48473,3.52588
+1102,Abelsa,ابلسة,11,Abalessa,22.89,4.84722
+1109,Ain Amguel,عين امقل,11,Tamanrasset,23.6987,5.1619
+1105,Idles,أدلس,11,Tazrouk,23.8174,5.93437
+1101,Tamanrasset,تمنراست,11,Tamanrasset,22.78882,5.52278
+1106,Tazrouk,تاظروك,11,Tazrouk,23.4133,6.26556
+1223,Ain Zerga,عين الزرقاء,12,Ouenza,35.64861,8.26111
+1226,Bedjene,بجن,12,El Ogla,35.40417,7.47465
+1217,Bekkaria,بكارية,12,El Kouif,35.36667,8.24222
+1214,Bir Dheheb,بئر الذهب,12,Morsott,35.52458,7.9395
+1210,Bir Mokkadem,بئر مقدم,12,Bir Mokkadem,35.3725,7.8096
+1218,Boukhadra,بوخضرة,12,El Aouinet,35.74444,8.0325
+1225,Boulhaf Dyr,بولحاف الدير,12,El Kouif,35.48916,8.07262
+1203,Cheria,الشريعة,12,Cheria,35.26848,7.7471
+1205,El Aouinet,العوينات,12,El Aouinet,35.867,7.88778
+1211,El Kouif,الكويف,12,El Kouif,35.49833,8.32194
+1220,El Ma Labiod,الماء الأبيض,12,El Ma Labiod,35.2056,8.17056
+1224,El Meridj,المريج,12,Ouenza,35.79308,8.22951
+1227,El Mezeraa,المزرعة,12,El Ogla,35.26667,7.58
+1213,El Ogla,العقلة,12,El Ogla,35.18333,7.46762
+1216,Gourrigueur,قريقر,12,Bir Mokkadem,35.42278,7.59333
+1208,Hammamet,الحمامات,12,Bir Mokkadem,35.44929,7.95032
+1206,Lahouidjbet,الحويجبات,12,El Ma Labiod,35.29332,8.27894
+1212,Morsott,مرسط,12,Morsott,35.66944,8.01667
+1219,Ouenza,الونزة,12,Ouenza,35.9533,8.12917
+1221,Oum Ali,أم علي,12,Oum Ali,35.01133,8.30074
+1207,Safsaf El Ouesra,صفصاف الوسرى,12,Oum Ali,34.95659,8.20763
+1204,Stah Guentis,السطح قنتيس,12,El Ogla,34.9984,7.30829
+1222,Thlidjene,ثليجان,12,Cheria,35.11826,7.76836
+1201,Tébessa,تبسة,12,Tébessa,35.40556,8.12417
+1312,Ain Fezza,عين فزة,13,Chetouane,34.87804,-1.23486
+1353,Ain Kebira,العين الكبيرة,13,Fellaoucène,35.03278,-1.66528
+1325,Ain Nehala,عين النحالة,13,Aïn Tallout,35.02733,-0.93222
+1315,Ain Youcef,عين يوسف,13,Remchi,35.04722,-1.3739
+1314,Amieur,عمير,13,Chetouane,35.03528,-1.24
+1321,Azaïls,لعزايل,13,Béni Snous,34.68,-1.4656
+1331,Aïn Fetah,عين فتاح,13,Fellaoucène,34.96556,-1.63861
+1349,Aïn Ghoraba,عين الغرابة,13,Mansourah,34.71389,-1.38917
+1303,Aïn Tallout,عين تالوت,13,Aïn Tallout,34.92999,-0.95427
+1318,Bab El Assa,باب العسة,13,Bab El Assa,34.96032,-2.0318
+1324,Bensekrane,بن سكران,13,Bensekrane,35.07391,-1.22747
+1347,Bouhlou,بوحلو,13,Sabra,34.77389,-1.5731
+1342,Béni Bahdel,بني بحدل,13,Béni Snous,34.69389,-1.5186
+1338,Béni Boussaïd,بني بوسعيد,13,Béni Boussaïd,34.65,-1.75306
+1348,Béni Khellad,بني خلاد,13,Honaïne,35.1725,-1.5572
+1302,Béni Mester,بني مستر,13,Mansourah,34.87045,-1.42319
+1336,Béni Ouarsous,بني ورسوس,13,Remchi,35.08333,-1.55731
+1352,Béni Semiel,بني صميل,13,Ouled Mimoun,34.81667,-1.0267
+1317,Béni Snous,بني سنوس,13,Béni Snous,34.65931,-1.54508
+1350,Chetouane,شتوان,13,Chetouane,34.92033,-1.29753
+1319,Dar Yaghmouracène,دار يغمراسن,13,Ghazaouet,35.10056,-1.80083
+1309,Djebala,جبالة,13,Nédroma,34.97472,-1.79367
+1305,El Fehoul,الفحول,13,Remchi,35.12,-1.29444
+1320,Fellaoucène,فلاوسن,13,Fellaoucène,35.035,-1.60583
+1307,Ghazaouet,الغزوات,13,Ghazaouet,35.09386,-1.86038
+1328,Hammam Boughrara,حمام بوغرارة,13,Maghnia,34.8935,-1.6386
+1326,Hennaya,الحناية,13,Hennaya,34.95139,-1.37104
+1344,Honaïne,حنين,13,Honaïne,35.17893,-1.64935
+1327,Maghnia,مغنية,13,Maghnia,34.85345,-1.73056
+1351,Mansourah,المنصورة,13,Mansourah,34.87111,-1.338
+1339,Marsa Ben M'Hidi,مرسى بن مهيدي,13,Marsa Ben M'Hidi,35.0818,-2.2044
+1330,Msirda Fouaga,مسيردة الفواقة,13,Marsa Ben M'Hidi,35.01972,-2.065
+1340,Nédroma,ندرومة,13,Nédroma,35.01361,-1.748
+1311,Oued Lakhdar,وادي الأخضر,13,Ouled Mimoun,34.87496,-1.13411
+1313,Ouled Mimoun,أولاد ميمون,13,Ouled Mimoun,34.90472,-1.0347
+1346,Ouled Riyah,أولاد رياح,13,Hennaya,34.9625,-1.49722
+1304,Remchi,الرمشي,13,Remchi,35.06196,-1.43362
+1306,Sabra,صبرة,13,Sabra,34.82803,-1.5283
+1322,Sebaa Chioukh,السبعة شيوخ,13,Remchi,35.15611,-1.35583
+1335,Sebdou,سبدو,13,Sebdou,34.63944,-1.32694
+1334,Sidi Abdelli,سيدي العبدلي,13,Bensekrane,35.069,-1.1371
+1337,Sidi Medjahed,سيدي مجاهد,13,Béni Boussaïd,34.77528,-1.6367
+1329,Souahlia,السواحلية,13,Ghazaouet,35.03333,-1.8881
+1308,Souani,السواني,13,Bab El Assa,34.92182,-1.91725
+1333,Souk Thlata,سوق الثلاثاء,13,Bab El Assa,35.0271,-1.99678
+1345,Tianet,تيانت,13,Ghazaouet,35.05226,-1.83875
+1323,Tirni Béni Hediel,تيرني بني هديل,13,Mansourah,34.79583,-1.35812
+1301,Tlemcen,تلمسان,13,Tlemcen,34.88278,-1.31667
+1316,Zenata,زناتة,13,Hennaya,35.0167,-1.4583
+1403,Aïn Bouchekif,عين بوشقيف,14,Dahmouni,35.35583,1.51056
+1406,Aïn Deheb,عين الذهب,14,Aïn Deheb,34.8422,1.54508
+1405,Aïn Dzarit,عين دزاريت,14,Mahdia,35.35339,1.66699
+1418,Aïn El Hadid,عين الحديد,14,Frenda,35.05783,0.88479
+1428,Aïn Kermes,عين كرمس,14,Aïn Kermes,34.90818,1.10807
+1436,Chehaïma,شحيمة,14,Aïn Deheb,34.8959,1.30476
+1413,Dahmouni,الدحموني,14,Dahmouni,35.41571,1.48333
+1419,Djebilet Rosfa,جبيلة الرصفاء,14,Aïn Kermes,34.86486,0.83614
+1424,Djileli Ben Amar,جيلالي بن عمار,14,Mechraa Sfa,35.44444,0.84972
+1441,Faïdja,الفايجة,14,Sougueur,34.87,1.70556
+1427,Frenda,فرندة,14,Frenda,35.05,1.05383
+1422,Guertoufa,قرطوفة,14,Rahouia,35.39306,1.25
+1410,Madna,مادنة,14,Aïn Kermes,34.75306,0.98278
+1415,Mahdia,مهدية,14,Mahdia,35.42709,1.755
+1434,Mechraa Sfa,مشرع الصفا,14,Mechraa Sfa,35.38389,1.03803
+1402,Medroussa,مدروسة,14,Medroussa,35.17721,1.20361
+1421,Meghila,مغيلة,14,Meghila,35.59648,1.4136
+1412,Mellakou,ملاكو,14,Medroussa,35.24979,1.23377
+1408,Médrissa,مدريسة,14,Aïn Kermes,34.8959,1.2407
+1431,Nadorah,الناظورة,14,Mahdia,35.29078,1.88643
+1420,Naïma,النعيمة,14,Aïn Deheb,35.09009,1.47699
+1433,Oued Lili,وادي ليلي,14,Oued Lili,35.5107,1.2713
+1414,Rahouia,الرحوية,14,Rahouia,35.53032,1.02378
+1425,Sebaïne,سبعين,14,Mahdia,35.45539,1.60434
+1411,Sebt,السبت,14,Meghila,35.65611,1.3728
+1417,Sidi Abdelghani,سيدي عبد الغني,14,Sougueur,35.2194,1.63861
+1438,Sidi Abderrahmane,سيدي عبد الرحمان,14,Aïn Kermes,34.79861,1.13028
+1404,Sidi Ali Mellal,سيدي علي ملال,14,Oued Lili,35.56333,1.2256
+1407,Sidi Bakhti,سيدي بختي,14,Medroussa,35.15611,0.9783
+1423,Sidi Hosni,سيدي حسني,14,Meghila,35.4711,1.52158
+1416,Sougueur,السوقر,14,Sougueur,35.18568,1.49612
+1432,Tagdemt,تاقدمت,14,Mechraa Sfa,35.33477,1.22905
+1437,Takhemaret,تخمارت,14,Frenda,35.10729,0.68336
+1401,Tiaret,تيارت,14,Tiaret,35.3667,1.3167
+1442,Tidda,تيدة,14,Oued Lili,35.5825,1.26624
+1426,Tousnina,توسنينة,14,Sougueur,35.11219,1.27627
+1531,Abi-Youcef,أبي يوسف,15,Aïn El Hammam,36.53833,4.34389
+1553,Aghribs,أغريب,15,Azeffoun,36.80222,4.32278
+1561,Agouni-Gueghrane,أقني قغران,15,Ouadhia,36.51522,4.1138
+1502,Ain-El-Hammam,عين الحمام,15,Aïn El Hammam,36.57056,4.31111
+1525,Ain-Zaouia,عين الزاوية,15,Draâ El Mizan,36.55045,3.89416
+1535,Ait Aggouacha,أيت عقواشة,15,Larbaâ Nath Irathen,36.61778,4.23
+1565,Ait Bouaddou,أيت بوادو,15,Ouadhia,36.50833,4.05833
+1530,Ait Boumahdi,أيت بومهدي,15,Ouacif,36.4883,4.1821
+1558,Ait Khellili,أيت خليلي,15,Mekla,36.66647,4.3134
+1556,Ait Yahia Moussa,أيت يحي موسى,15,Draâ El Mizan,36.64111,3.89
+1539,Ait-Aissa-Mimoun,أيت عيسى ميمون,15,Ouaguenoun,36.7487,4.1156
+1513,Ait-Chafaa,أيت شافع,15,Azeffoun,36.81702,4.53358
+1528,Ait-Mahmoud,أيت محمود,15,Beni Douala,36.60841,4.1125
+1542,Ait-Oumalou,أيت أومالو,15,Tizi Rached,36.65864,4.22821
+1567,Ait-Toudert,أيت تودرت,15,Ouacif,36.52031,4.18445
+1527,Ait-Yahia,أيت يحيى,15,Aïn El Hammam,36.60666,4.33028
+1503,Akbil,اقبيل,15,Aïn El Hammam,36.49955,4.30515
+1544,Akerrou,أقرو,15,Azeffoun,36.7992,4.4206
+1566,Assi-Youcef,أسي يوسف,15,Boghni,36.5071,4.0
+1518,Azazga,عزازقة,15,Azazga,36.74472,4.37222
+1537,Azeffoun,أزفون,15,Azeffoun,36.88953,4.42402
+1516,Beni Zmenzer,بني زمنزار,15,Beni Douala,36.64775,4.04202
+1515,Beni-Aissi,بني عيسي,15,Beni Douala,36.66363,4.0938
+1532,Beni-Douala,بني دوالة,15,Beni Douala,36.61954,4.08282
+1552,Beni-Yenni,بني يني,15,Beni Yenni,36.5752,4.20764
+1546,Beni-Zikki,بني زيكي,15,Bouzguène,36.56585,4.5068
+1540,Boghni,بوغني,15,Boghni,36.54222,3.95306
+1555,Boudjima,بوجيمة,15,Makouda,36.802,4.1481
+1512,Bounouh,بونوح,15,Boghni,36.49938,3.93634
+1534,Bouzeguene,بوزقن,15,Bouzguène,36.6167,4.47985
+1547,Draa-Ben-Khedda,ذراع بن خدة,15,Draâ Ben Khedda,36.73096,3.96525
+1510,Draa-El-Mizan,ذراع الميزان,15,Draâ El Mizan,36.536,3.833
+1504,Freha,فريحة,15,Azazga,36.76124,4.3194
+1514,Frikat,فريقات,15,Draâ El Mizan,36.51335,3.88566
+1560,Iboudrarene,إبودرارن,15,Beni Yenni,36.50945,4.24663
+1549,Idjeur,إيجار,15,Bouzguène,36.6664,4.5186
+1517,Iferhounene,إفرحونان,15,Iferhounène,36.53411,4.36935
+1541,Ifigha,إيفيغاء,15,Azazga,36.67149,4.4138
+1554,Iflissen,إفليسن,15,Tigzirt,36.89623,4.22308
+1533,Illilten,إيليلتن,15,Iferhounène,36.51606,4.39442
+1519,Illoula Oumalou,إيلولة أومالو,15,Bouzguène,36.57895,4.44274
+1563,Imsouhal,إمسوحال,15,Iferhounène,36.57444,4.39
+1507,Irdjen,إيرجن,15,Larbaâ Nath Irathen,36.6562,4.14016
+1521,Larbaa Nath Irathen,الأربعاء ناث إيراثن,15,Larbaâ Nath Irathen,36.63667,4.20671
+1526,M'kira,مكيرة,15,Tizi Gheniff,36.62536,3.79333
+1529,Maatkas,معاتقة,15,Mâatkas,36.61944,3.95724
+1509,Makouda,ماكودة,15,Makouda,36.79194,4.063
+1506,Mechtras,مشطراس,15,Boghni,36.54389,4.01109
+1550,Mekla,مقلع,15,Mekla,36.68178,4.2641
+1562,Mizrana,ميزرانة,15,Tigzirt,36.84472,4.09626
+1548,Ouacif,واسيف,15,Ouacif,36.5245,4.20556
+1536,Ouadhias,واضية,15,Ouadhia,36.55611,4.0897
+1524,Ouaguenoun,واقنون,15,Ouaguenoun,36.7589,4.17472
+1559,Sidi Namane,سيدي نعمان,15,Draâ Ben Khedda,36.75862,3.98142
+1505,Souama,صوامع,15,Mekla,36.63755,4.34386
+1557,Souk-El-Tenine,سوق الاثنين,15,Mâatkas,36.5941,4.00855
+1564,Tadmait,تادمايت,15,Draâ Ben Khedda,36.74413,3.90045
+1538,Tigzirt,تيقزيرت,15,Tigzirt,36.89623,4.12142
+1508,Timizart,تيميزار,15,Ouaguenoun,36.8,4.2667
+1543,Tirmitine,تيرمتين,15,Draâ Ben Khedda,36.66181,3.98472
+1551,Tizi N'tleta,تيزي نثلاثة,15,Ouadhia,36.5457,4.057
+1511,Tizi-Gheniff,تيزي غنيف,15,Tizi Gheniff,36.58839,3.77445
+1501,Tizi-Ouzou,تيزي وزو,15,Tizi Ouzou,36.73333,4.05
+1522,Tizi-Rached,تيزي راشد,15,Tizi Rached,36.67995,4.20873
+1520,Yakourene,إعكورن,15,Azazga,36.7305,4.43861
+1545,Yatafene,يطافن,15,Beni Yenni,36.55191,4.25576
+1523,Zekri,زكري,15,Azazga,36.78028,4.5531
+1644,Ain Benian,عين بنيان,16,Chéraga,36.79194,2.93379
+1638,Ain Taya,عين طاية,16,Dar El Beïda,36.78525,3.2869
+1601,Alger Centre,الجزائر الوسطى,16,Sidi M'Hamed,36.77634,3.05821
+1605,Bab El Oued,باب الوادي,16,Bab El Oued,36.7907,3.05
+1621,Bab Ezzouar,باب الزوار,16,Dar El Beïda,36.72063,3.1853
+1655,Baba Hassen,بابا حسن,16,Draria,36.6947,2.972
+1619,Bachedjerah,باش جراح,16,El Harrach,36.72006,3.11264
+1614,Baraki,براقي,16,Baraki,36.6667,3.0961
+1622,Ben Aknoun,ابن عكنون,16,Bouzareah,36.7589,3.01007
+1632,Beni Messous,بني مسوس,16,Bouzareah,36.7801,2.97456
+1609,Bir Mourad Rais,بئر مراد رايس,16,Bir Mourad Raïs,36.73233,3.045
+1634,Bir Touta,بئر توتة,16,Birtouta,36.62815,2.99889
+1612,Birkhadem,بئر خادم,16,Bir Mourad Raïs,36.71499,3.05002
+1606,Bologhine Ibnou Ziri,بولوغين بن زيري,16,Bab El Oued,36.80528,3.04278
+1639,Bordj El Bahri,برج البحري,16,Dar El Beïda,36.79062,3.25016
+1630,Bordj El Kiffan,برج الكيفان,16,Dar El Beïda,36.74871,3.19249
+1616,Bourouba,بوروبة,16,El Harrach,36.71171,3.1165
+1611,Bouzareah,بوزريعة,16,Bouzareah,36.79,3.0177
+1607,Casbah,القصبة,16,Bab El Oued,36.7845,3.05887
+1650,Cheraga,الشراقة,16,Chéraga,36.7677,2.95924
+1620,Dar El Beida,الدار البيضاء,16,Dar El Beïda,36.7133,3.2125
+1623,Dely Ibrahim,دالي ابراهيم,16,Chéraga,36.75285,2.98006
+1626,Djasr Kasentina,جسر قسنطينة,16,Bir Mourad Raïs,36.6969,3.05889
+1654,Douira,الدويرة,16,Draria,36.67,2.92758
+1653,Draria,الدرارية,16,Draria,36.71729,3.00256
+1652,El Achour,العاشور,16,Draria,36.72856,2.98256
+1610,El Biar,الابيار,16,Bouzareah,36.7677,3.0297
+1613,El Harrach,الحراش,16,El Harrach,36.7208,3.13739
+1603,El Madania,المدنية,16,Sidi M'Hamed,36.74118,3.06889
+1631,El Magharia,المغارية,16,Hussein Dey,36.732,3.11149
+1640,El Marsa,المرسى,16,Dar El Beïda,36.81112,3.25472
+1627,El Mouradia,المرادية,16,Sidi M'Hamed,36.74977,3.04886
+1624,Hammamet,الحمامات,16,Chéraga,36.81376,2.97126
+1641,Herraoua,هراوة,16,Rouïba,36.77275,3.3085
+1617,Hussein Dey,حسين داي,16,Hussein Dey,36.74415,3.09201
+1628,Hydra,حيدرة,16,Bir Mourad Raïs,36.74095,3.0251
+1656,Khraissia,الخرايسية,16,Draria,36.68333,2.9821
+1618,Kouba,القبة,16,Hussein Dey,36.73236,3.08748
+1633,Les Eucalyptus,الكاليتوس,16,Baraki,36.6664,3.16793
+1647,Maalma,المعالمة,16,Zéralda,36.68215,2.87787
+1604,Mohamed Belouzdad,محمد بلوزداد,16,Hussein Dey,36.75354,3.06228
+1629,Mohammadia,المحمدية,16,Dar El Beïda,36.73495,3.15287
+1608,Oued Koriche,وادي قريش,16,Bab El Oued,36.78363,3.0427
+1615,Oued Smar,وادي السمار,16,El Harrach,36.70442,3.16816
+1636,Ouled Chebel,اولاد شبل,16,Birtouta,36.60447,2.98756
+1651,Ouled Fayet,اولاد فايت,16,Chéraga,36.7365,2.94944
+1648,Rahmania,الرحمانية,16,Zéralda,36.68083,2.906
+1625,Rais Hamidou,الرايس حميدو,16,Bab El Oued,36.81741,3.01147
+1643,Reghaia,رغاية,16,Rouïba,36.7359,3.3402
+1642,Rouiba,الرويبة,16,Rouïba,36.72591,3.28079
+1657,Sehaoula,السحاولة,16,Bir Mourad Raïs,36.7027,3.0239
+1602,Sidi M'hamed,سيدي امحمد,16,Sidi M'Hamed,36.75634,3.05512
+1637,Sidi Moussa,سيدي موسى,16,Baraki,36.60556,3.088
+1649,Souidania,سويدانية,16,Zéralda,36.70898,2.90262
+1645,Staoueli,سطاوالي,16,Zéralda,36.75333,2.89444
+1635,Tessala El Merdja,تسالة المرجة,16,Birtouta,36.62226,2.92259
+1646,Zeralda,زرالدة,16,Zéralda,36.69461,2.8278
+1723,Aïn Chouhada,عين الشهداء,17,El Idrissia,34.24133,2.52227
+1730,Aïn El Ibel,عين الإبل,17,Aïn El Ibel,34.35472,3.2239
+1705,Aïn Maabed,عين معبد,17,Hassi Bahbah,34.80569,3.13333
+1727,Ben Yaagoub,بن يعقوب,17,Charef,34.46649,2.78408
+1726,Charef,الشارف,17,Charef,34.621,2.80111
+1725,Dar Chioukh,دار الشيوخ,17,Dar Chioukh,34.9,3.4833
+1701,Djelfa,الجلفة,17,Djelfa,34.67279,3.25
+1715,Douis,الدويس,17,El Idrissia,34.36837,2.70108
+1703,El Gueddid,القديد,17,Charef,34.6465,2.61625
+1714,El Idrissia,الإدريسية,17,El Idrissia,34.45485,2.52474
+1704,Hassi Bahbah,حاسي بحبح,17,Hassi Bahbah,35.07823,3.0297
+1716,Hassi El Euch,حاسي العش,17,Hassi Bahbah,35.15201,3.24845
+1713,M'Liliha,المليليحة,17,Dar Chioukh,34.71229,3.76545
+1702,Moudjbara,المجبارة,17,Aïn El Ibel,34.504,3.47044
+1712,Sidi Baïzid,سيدي بايزيد,17,Dar Chioukh,35.05806,3.43056
+1736,Tadmit,تعظميت,17,Aïn El Ibel,34.28667,2.98861
+1728,Zaafrane,زعفران,17,Hassi Bahbah,34.85083,2.85694
+1710,Zaccar,زكار,17,Aïn El Ibel,34.43083,3.32722
+1826,Bordj T'har,برج الطهر,18,Chekfa,36.7558,6.02954
+1822,Boudria Beniyadjis,بودريعة بني ياجيس,18,Djimla,36.59954,5.80713
+1816,Bouraoui Belhadef,بوراوي بلهادف,18,El Ancer,36.69772,6.10433
+1819,Boussif Ouled Askeur,بوسيف أولاد عسكر,18,Taher,36.6383,6.01917
+1808,Chahna,الشحنة,18,Taher,36.67937,5.9572
+1807,Chekfa,الشقفة,18,Chekfa,36.7714,5.9594
+1825,Djemaa Beni Habibi,الجمعة بني حبيبي,18,El Ancer,36.81067,6.12632
+1817,Djimla,جيملة,18,Djimla,36.58,5.88417
+1812,El Ancer,العنصر,18,El Ancer,36.7989,6.15721
+1803,El Aouana,العوانة,18,El Aouana,36.77273,5.61
+1820,El Kennar Nouchfi,القنار نشفي,18,Chekfa,36.82568,5.96277
+1809,El Milia,الميلية,18,El Milia,36.75073,6.2725
+1806,Emir Abdelkader,الامير عبد القادر,18,Taher,36.75194,5.84861
+1802,Erraguene Souissi,أراقن سويسي,18,Ziama Mansouriah,36.58616,5.58065
+1815,Ghebala,غبالة,18,Settara,36.62825,6.38822
+1801,Jijel,جيجل,18,Jijel,36.82055,5.7667
+1814,Kaous,قاوس,18,Texenna,36.7718,5.81362
+1823,Khiri Oued Adjoul,خيري واد عجول,18,El Ancer,36.81,6.14
+1828,Oudjana,وجانة,18,Taher,36.70732,5.89489
+1827,Ouled Rabah,أولاد رابح,18,Sidi Maarouf,36.59926,6.16774
+1821,Ouled Yahia Khadrouch,أولاد يحيى خدروش,18,El Milia,36.71722,6.20083
+1818,Selma Benziada,سلمى بن زيادة,18,El Aouana,36.62722,5.6483
+1811,Settara,السطارة,18,Settara,36.71944,6.33556
+1813,Sidi Abdelaziz,سيدي عبد العزيز,18,Chekfa,36.85,6.05
+1810,Sidi Marouf,سيدي معروف,18,Sidi Maarouf,36.6475,6.2725
+1805,Taher,الطاهير,18,Taher,36.763,5.8979
+1824,Texenna,تاكسنة,18,Texenna,36.66056,5.791
+1804,Ziama Mansouriah,زيامة منصورية,18,Ziama Mansouriah,36.6737,5.48119
+1914,Ain Abessa,عين عباسة,19,Aïn Arnat,36.3,5.295
+1926,Ain Arnat,عين أرنات,19,Aïn Arnat,36.1868,5.31347
+1940,Ain Azel,عين أزال,19,Aïn Azel,35.81848,5.5219
+1902,Ain El Kebira,عين الكبيرة,19,Aïn El Kebira,36.3647,5.5019
+1918,Ain Lahdjar,عين الحجر,19,Aïn Azel,35.93861,5.53917
+1928,Ain Oulmene,عين ولمان,19,Aïn Oulmene,35.91667,5.29604
+1913,Ain-Legradj,عين لقراج,19,Beni Ourtilane,36.40967,4.891
+1906,Ain-Roua,عين الروى,19,Bougaa,36.31299,5.19536
+1949,Ain-Sebt,عين السبت,19,Beni Aziz,36.48339,5.711
+1951,Ait Naoual Mezada,أيت نوال مزادة,19,Bouandas,36.54217,5.09004
+1954,Ait-Tizi,ايت تيزي,19,Bouandas,36.55848,5.1283
+1927,Amoucha,عموشة,19,Amoucha,36.38735,5.4137
+1916,Babor,بابور,19,Babor,36.48994,5.5399
+1931,Bazer-Sakra,بازر سكرة,19,El Eulma,36.11778,5.70972
+1929,Beidha Bordj,بيضاء برج,19,Aïn Azel,35.89167,5.66861
+1925,Bellaa,بلاعة,19,Bir El Arch,36.2025,5.85361
+1909,Beni Chebana,بني شبانة,19,Beni Ourtilane,36.46833,4.8683
+1944,Beni Fouda,بني فودة,19,Djemila,36.28611,5.60722
+1922,Beni Ourtilane,بني ورتيلان,19,Beni Ourtilane,36.44226,4.85574
+1953,Beni Oussine,بني وسين,19,Bougaa,36.27101,5.12679
+1903,Beni-Aziz,بني عزيز,19,Beni Aziz,36.46483,5.65631
+1946,Beni-Mouhli,بني موحلي,19,Beni Ourtilane,36.50739,4.91503
+1934,Bir Haddada,بئر حدادة,19,Aïn Azel,35.96305,5.43086
+1908,Bir-El-Arch,بئر العرش,19,Bir El Arch,36.13039,5.83921
+1930,Bouandas,بوعنداس,19,Bouandas,36.49472,5.1019
+1943,Bougaa,بوقاعة,19,Bougaa,36.33293,5.08843
+1919,Bousselam,بوسلام,19,Bouandas,36.49889,5.0378
+1905,Boutaleb,بوطالب,19,Salah Bey,35.66024,5.32103
+1915,Dehamcha,الدهامشة,19,Aïn El Kebira,36.3821,5.5953
+1921,Djemila,جميلة,19,Djemila,36.31351,5.73697
+1907,Draa-Kebila,ذراع قبيلة,19,Hammam Guergour,36.4629,4.99551
+1920,El Eulma,العلمة,19,El Eulma,36.15645,5.69016
+1937,El Ouricia,أوريسيا,19,Aïn Arnat,36.29245,5.4
+1959,El-Ouldja,الولجة,19,Bir El Arch,36.06371,5.95369
+1948,Guellal,قلال,19,Aïn Oulmene,36.0353,5.328
+1956,Guelta Zerka,قلتة زرقاء,19,El Eulma,36.20459,5.67735
+1941,Guenzet,قنزات,19,Guenzet,36.31667,4.83333
+1917,Guidjel,قجال,19,Guidjel,36.09084,5.48733
+1932,Hamam Soukhna,حمام السخنة,19,Hammam Soukhna,35.97694,5.80889
+1911,Hamma,الحامة,19,Salah Bey,35.68056,5.37277
+1950,Hammam Guergour,حمام قرقور,19,Hammam Guergour,36.32189,5.05352
+1936,Harbil,حربيل,19,Guenzet,36.32488,4.92641
+1952,Kasr El Abtal,قصر الابطال,19,Aïn Oulmene,35.97417,5.2881
+1912,Maaouia,معاوية,19,Beni Aziz,36.38899,5.70995
+1955,Maouaklane,ماوكلان,19,Maoklane,36.3968,5.0752
+1933,Mezloug,مزلوق,19,Aïn Arnat,36.10768,5.3377
+1957,Oued El Bared,واد البارد,19,Amoucha,36.47232,5.4022
+1924,Ouled Addouane,أولاد عدوان,19,Aïn El Kebira,36.33759,5.43748
+1947,Ouled Sabor,أولاد صابر,19,Guidjel,36.16561,5.524
+1904,Ouled Si Ahmed,أولاد سي أحمد,19,Aïn Oulmene,35.90111,5.16406
+1910,Ouled Tebben,أولاد تبان,19,Salah Bey,35.81398,5.10426
+1923,Rosfa,الرصفة,19,Salah Bey,35.81028,5.26528
+1939,Salah Bey,صالح باي,19,Salah Bey,35.855,5.291
+1935,Serdj-El-Ghoul,سرج الغول,19,Babor,36.478,5.58
+1901,Setif,سطيف,19,Sétif,36.19112,5.41509
+1945,Tachouda,تاشودة,19,Bir El Arch,36.26647,5.71305
+1942,Tala-Ifacene,تالة إيفاسن,19,Maoklane,36.45833,5.08889
+1958,Taya,الطاية,19,Hammam Soukhna,35.96,5.9675
+1960,Tella,التلة,19,Hammam Soukhna,36.00827,5.71889
+1938,Tizi N'bechar,تيزي نبشار,19,Amoucha,36.43149,5.3599
+2003,Ain El Hadjar,عين الحجر,20,Aïn El Hadjar,34.75846,0.1444
+2013,Ain Sekhouna,عين السخونة,20,El Hassasna,34.50446,0.84412
+2016,Ain Soltane,عين السلطان,20,Ouled Brahim,34.96647,0.3075
+2002,Doui Thabet,دوي ثابت,20,Youb,34.89306,-0.0842
+2010,El Hassasna,الحساسنة,20,El Hassasna,34.82404,0.3231
+2007,Hounet,هونت,20,Sidi Boubekeur,35.1108,-0.15
+2011,Maamora,المعمورة,20,El Hassasna,34.68092,0.49997
+2005,Moulay Larbi,مولاي العربي,20,Aïn El Hadjar,34.64861,0.0167
+2014,Ouled Brahim,أولاد إبراهيم,20,Ouled Brahim,34.99,0.4772
+2004,Ouled Khaled,أولاد خالد,20,Sidi Boubekeur,34.87667,0.15278
+2001,Saida,سعيدة,20,Saïda,34.83333,0.15
+2012,Sidi Ahmed,سيدي احمد,20,Aïn El Hadjar,34.55,0.25972
+2008,Sidi Amar,سيدي عمر,20,Sidi Boubekeur,35.02528,0.1015
+2009,Sidi Boubekeur,سيدي بوبكر,20,Sidi Boubekeur,35.02889,0.05366
+2015,Tircine,تيرسين,20,Ouled Brahim,34.90139,0.5547
+2006,Youb,يوب,20,Youb,34.92186,-0.20813
+2122,Ain Bouziane,عين بوزيان,21,Sidi Mezghiche,36.60241,6.75139
+2106,Ain Charchar,عين شرشار,21,Azzaba,36.73368,7.22349
+2127,Ain Kechra,عين قشرة,21,Aïn Kechra,36.7483,6.43498
+2102,Ain Zouit,عين زويت,21,El Hadaiek,36.89028,6.7856
+2104,Azzaba,عزابة,21,Azzaba,36.73944,7.10528
+2107,Bekkouche Lakhdar,بكوش لخضر,21,Ben Azzouz,36.7032,7.30404
+2108,Ben Azzouz,بن عزوز,21,Ben Azzouz,36.86,7.29175
+2124,Beni Bechir,بني بشير,21,Ramdane Djamel,36.77467,6.93766
+2121,Beni Oulbane,بني ولبان,21,Sidi Mezghiche,36.62603,6.64006
+2111,Beni Zid,بني زيد,21,Collo,36.80806,6.5056
+2129,Bin El Ouiden,بين الويدان,21,Tamalous,36.8079,6.5656
+2134,Bouchetata,بوشطاطة,21,El Hadaiek,36.7938,6.79722
+2131,Cheraia,الشرايع,21,Collo,37.00194,6.49722
+2110,Collo,القل,21,Collo,37.0072,6.5609
+2105,Djendel Saadi Mohamed,جندل سعدي محمد,21,Azzaba,36.78,7.1709
+2116,El Arrouch,الحروش,21,El Harrouch,36.6514,6.83609
+2133,El Ghedir,الغدير,21,Azzaba,36.68833,6.97778
+2103,El Hadaiek,الحدائق,21,El Hadaiek,36.82598,6.88738
+2138,El Marsa,المرسى,21,Ben Azzouz,37.03,7.2531
+2120,Emjez Edchich,مجاز الدشيش,21,El Harrouch,36.70514,6.80433
+2109,Es Sebt,السبت,21,Azzaba,36.66265,7.07893
+2130,Filfila,فلفلة,21,Skikda,36.8828,7.08212
+2137,Hammadi Krouma,حمادي كرومة,21,Skikda,36.84412,6.92911
+2132,Kanoua,قنواع,21,Zitouna,37.0375,6.40556
+2112,Kerkara,الكركرة,21,Tamalous,36.929,6.586
+2136,Khenag Maoune,خناق مايو,21,Ouled Attia,37.00904,6.28448
+2114,Oued Zhour,وادي الزهور,21,Ouled Attia,36.92214,6.31556
+2135,Ouldja Boulbalout,الولجة بولبلوط,21,Aïn Kechra,36.78611,6.37305
+2113,Ouled Attia,أولاد عطية,21,Ouled Attia,36.99444,6.34139
+2118,Ouled Habbaba,أولاد حبابة,21,El Harrouch,36.50333,6.9575
+2128,Oum Toub,أم الطوب,21,Oum Toub,36.68896,6.57586
+2123,Ramdane Djamel,رمضان جمال,21,Ramdane Djamel,36.75525,6.89272
+2125,Salah Bouchaour,صالح بو الشعور,21,El Harrouch,36.70443,6.85637
+2119,Sidi Mezghiche,سيدي مزغيش,21,Sidi Mezghiche,36.68333,6.7167
+2101,Skikda,سكيكدة,21,Skikda,36.87617,6.9
+2126,Tamalous,تمالوس,21,Tamalous,36.83575,6.6417
+2117,Zerdezas,زردازة,21,El Harrouch,36.59781,6.89672
+2115,Zitouna,الزيتونة,21,Zitouna,36.98807,6.46049
+2228,Ain El Berd,عين البرد,22,Aïn El Berd,35.36395,-0.51278
+2225,Ain Kada,عين قادة,22,Sidi Ali Boussidi,35.13695,-0.85587
+2215,Ain Thrid,عين الثريد,22,Tessala,35.28472,-0.67583
+2224,Ain Tindamine,عين تندمين,22,Moulay Slissen,34.68972,-0.72055
+2230,Ain- Adden,عين أدن,22,Sfisef,35.32944,-0.26139
+2212,Amarnas,العمارنة,22,Sidi Lahcene,35.13556,-0.62278
+2209,Bedrabine El Mokrani,بضرابين المقراني,22,Ben Badis,35.00889,-0.8503
+2242,Belarbi,بلعربي,22,Mostefa Ben Brahim,35.13003,-0.44907
+2245,Ben Badis,بن باديس,22,Ben Badis,34.95234,-0.91609
+2251,Benachiba Chelia,بن عشيبة شلية,22,Tenira,34.96314,-0.56373
+2248,Bir El Hammam,بئر الحمام,22,Marhoum,34.41889,-0.49923
+2238,Boudjebaa El Bordj,بوجبهة البرج,22,Sfisef,35.34988,-0.3247
+2207,Boukhanefis,بوخنفيس,22,Sidi Ali Benyoub,35.06611,-0.72333
+2247,Chetouane Belaila,شيطوان البلايلة,22,Ben Badis,34.95,-0.8364
+2232,Dhaya,الضاية,22,Telagh,34.67585,-0.6208
+2219,El Hacaiba,الحصيبة,22,Moulay Slissen,34.7,-0.7667
+2252,Hassi Dahou,حاسي دحو,22,Tenira,35.07194,-0.5456
+2220,Hassi Zahana,حاسي زهانة,22,Ben Badis,35.02569,-0.88899
+2234,Lamtar,لمطار,22,Sidi Ali Boussidi,35.07055,-0.79806
+2226,M'cid,مسيد,22,Sfisef,35.13889,-0.24608
+2216,Makedra,مكدرة,22,Aïn El Berd,35.44083,-0.4314
+2210,Marhoum,مرحوم,22,Marhoum,34.44675,-0.19503
+2222,Merine,مرين,22,Merine,34.78059,-0.451
+2206,Mezaourou,مزاورو,22,Telagh,34.81733,-0.62332
+2204,Mostefa Ben Brahim,مصطفى بن ابراهيم,22,Mostefa Ben Brahim,35.1925,-0.358
+2218,Moulay Slissen,مولاي سليسن,22,Moulay Slissen,34.8222,-0.76041
+2237,Oued Sebaa,وادي السبع,22,Ras El Ma,34.58667,-0.82417
+2243,Oued Sefioun,وادي سفيون,22,Tenira,35.06672,-0.35741
+2231,Oued Taourira,وادي تاوريرة,22,Merine,34.61972,-0.33889
+2223,Ras El Ma,راس الماء,22,Ras El Ma,34.49736,-0.8056
+2250,Redjem Demouche,رجم دموش,22,Ras El Ma,34.42722,-0.80972
+2239,Sehala Thaoura,السهالة الثورة,22,Tessala,35.222,-0.8317
+2229,Sfisef,سفيزف,22,Sfisef,35.23464,-0.24435
+2246,Sidi Ali Benyoub,سيدي علي بن يوب,22,Sidi Ali Benyoub,34.94556,-0.7194
+2208,Sidi Ali Boussidi,سيدي علي بوسيدي,22,Sidi Ali Boussidi,35.1,-0.83333
+2201,Sidi Bel-Abbes,سيدي بلعباس,22,Sidi Bel Abbès,35.20222,-0.62989
+2203,Sidi Brahim,سيدي ابراهيم,22,Aïn El Berd,35.26056,-0.5675
+2235,Sidi Chaib,سيدي شعيب,22,Marhoum,34.59292,-0.54678
+2236,Sidi Dahou Zairs,سيدي دحو الزاير,22,Sidi Ali Boussidi,35.11714,-0.91001
+2241,Sidi Hamadouche,سيدي حمادوش,22,Aïn El Berd,35.29908,-0.54876
+2227,Sidi Khaled,سيدي خالد,22,Sidi Lahcene,35.11349,-0.71969
+2214,Sidi Lahcene,سيدي لحسن,22,Sidi Lahcene,35.16328,-0.69592
+2240,Sidi Yacoub,سيدي يعقوب,22,Sidi Lahcene,35.13583,-0.78611
+2221,Tabia,طابية,22,Sidi Ali Benyoub,35.01856,-0.73566
+2249,Taoudmout,تاودموت,22,Merine,34.58778,-0.1103
+2211,Tefessour,تفسور,22,Merine,34.69308,-0.20093
+2244,Teghalimet,تغاليمت,22,Telagh,34.88278,-0.55
+2205,Telagh,تلاغ,22,Telagh,34.79496,-0.5722
+2217,Tenira,تنيرة,22,Tenira,35.0197,-0.52897
+2202,Tessala,تسالة,22,Tessala,35.24356,-0.77316
+2213,Tilmouni,تلموني,22,Mostefa Ben Brahim,35.1749,-0.54778
+2233,Zerouala,زروالة,22,Mostefa Ben Brahim,35.24222,-0.522
+2309,Ain El Berda,عين الباردة,23,Aïn Berda,36.65,7.58333
+2301,Annaba,عنابة,23,Annaba,36.9,7.7667
+2302,Berrahal,برحال,23,Berrahal,36.83333,7.45
+2310,Chetaibi,شطايبي,23,Chetaïbi,37.06504,7.37998
+2307,Cheurfa,الشرفة,23,Aïn Berda,36.72361,7.5789
+2305,El Bouni,البوني,23,El Bouni,36.85483,7.74137
+2304,El Eulma,العلمة,23,Aïn Berda,36.73875,7.46163
+2303,El Hadjar,الحجار,23,El Hadjar,36.80377,7.737
+2306,Oued El Aneb,واد العنب,23,Berrahal,36.88333,7.50307
+2308,Seraidi,سرايدي,23,Annaba,36.91129,7.66667
+2311,Sidi Amar,سيدي عمار,23,El Hadjar,36.8175,7.71641
+2312,Treat,التريعات,23,Berrahal,36.8979,7.42752
+2414,Ain Ben Beida,عين بن بيضاء,24,Bouchegouf,36.61667,7.7
+2423,Ain Larbi,عين العربي,24,Houari Boumédiène,36.26583,7.3962
+2413,Ain Makhlouf,عين مخلوف,24,Aïn Makhlouf,36.24333,7.25083
+2432,Ain Regada,عين رقادة,24,Aïn Makhlouf,36.25944,7.0739
+2407,Ain Sandel,عين صندل,24,Aïn Makhlouf,36.24472,7.5125
+2410,Belkheir,بلخير,24,Guelma,36.45879,7.479
+2411,Bendjarah,بن جراح,24,Guelma,36.43222,7.42083
+2416,Beni Mezline,بني مزلين,24,Houari Boumédiène,36.48083,7.6031
+2421,Bordj Sabath,برج صباط,24,Hammam N'Bails,36.4029,7.0485
+2417,Bou Hachana,بوحشانة,24,Guelaât Bou Sbaâ,36.30687,7.5078
+2412,Bou Hamdane,بوحمدان,24,Hammam Debagh,36.46277,7.11667
+2403,Bouati Mahmoud,بوعاتي محمود,24,Héliopolis,36.58333,7.33333
+2425,Bouchegouf,بوشقوف,24,Bouchegouf,36.47193,7.72972
+2431,Boumahra Ahmed,بومهرة أحمد,24,Guelma,36.45801,7.51389
+2409,Dahouara,الدهوارة,24,Hammam Debagh,36.35167,7.73278
+2434,Djeballah Khemissi,جبالة الخميسي,24,Oued Zenati,36.5667,7.63333
+2420,El Fedjoudj,الفجوج,24,Héliopolis,36.50482,7.39972
+2418,Guelaat Bou Sbaa,قلعة بوصبع,24,Guelaât Bou Sbaâ,36.54565,7.47333
+2401,Guelma,قالمة,24,Guelma,36.466,7.4206
+2419,Hammam Debagh,حمام دباغ,24,Hammam Debagh,36.46111,7.26667
+2422,Hammam N'bail,حمام النبايل,24,Hammam N'Bails,36.32552,7.64033
+2426,Heliopolis,هيليوبوليس,24,Héliopolis,36.50361,7.4447
+2427,Houari Boumedienne,هواري بومدين,24,Houari Boumédiène,36.4154,7.28611
+2415,Khezaras,لخزارة,24,Khezarra,36.36944,7.52917
+2424,Medjez Amar,مجاز عمار,24,Bouchegouf,36.4454,7.31056
+2430,Medjez Sfa,مجاز الصفاء,24,Guelaât Bou Sbaâ,36.43337,7.78242
+2402,Nechmaya,نشماية,24,Khezarra,36.61139,7.51333
+2433,Oued Cheham,وادي الشحم,24,Oued Zenati,36.38333,7.76278
+2406,Oued Ferragha,وادي فراغة,24,Hammam Debagh,36.55583,7.71305
+2404,Oued Zenati,وادي الزناتي,24,Oued Zenati,36.3153,7.16389
+2408,Ras El Agba,رأس العقبة,24,Oued Zenati,36.37295,7.22282
+2428,Roknia,الركنية,24,Hammam Debagh,36.5481,7.22861
+2429,Sellaoua Announa,سلاوة عنونة,24,Khezarra,36.38694,7.25056
+2405,Tamlouka,تاملوكة,24,Aïn Makhlouf,36.15,7.14154
+2507,Ain Abid,عين عبيد,25,Aïn Abid,36.2325,6.94405
+2510,Ain Smara,عين السمارة,25,Aïn Smara,36.2675,6.50147
+2503,Ben Badis,ابن باديس,25,Aïn Abid,36.3173,6.83195
+2508,Beni Hamidane,بني حميدان,25,Zighoud Youcef,36.50556,6.54972
+2501,Constantine,قسنطينة,25,Constantine,36.36416,6.60843
+2505,Didouche Mourad,ديدوش مراد,25,Hamma Bouziane,36.4525,6.63639
+2506,El Khroub,الخروب,25,El Khroub,36.26333,6.69361
+2502,Hamma Bouziane,حامة بوزيان,25,Hamma Bouziane,36.41205,6.59603
+2512,Ibn Ziad,ابن زياد,25,Ibn Ziad,36.37917,6.4667
+2511,Messaoud Boudjeriou,بوجريو مسعود,25,Ibn Ziad,36.42444,6.4725
+2509,Ouled Rahmoun,أولاد رحمون,25,El Khroub,36.17148,6.6933
+2504,Zighoud Youcef,زيغود يوسف,25,Zighoud Youcef,36.53307,6.71238
+2636,Al Azizia,العزيزية,26,Al Azizia,36.28656,3.49412
+2605,Aïssaouia,العيساوية,26,Tablat,36.41917,3.21611
+2624,Baata,بعطة,26,El Omaria,36.34639,3.11028
+2630,Benchicao,بن شكاو,26,Ouzera,36.19679,2.8499
+2647,Berrouaghia,البرواقية,26,Berrouaghia,36.13516,2.911
+2656,Bir Ben Abed,بئر بن عابد,26,El Guelb El Kebir,36.19251,3.41975
+2659,Bouaïchoune,بوعيشون,26,Si Mahdjoub,36.1625,2.64871
+2621,Bouchrahil,بوشراحيل,26,Sidi Naâmane,36.25278,3.15861
+2619,Bouskène,بوسكن,26,Béni Slimane,36.19111,3.2361
+2646,Béni Slimane,بني سليمان,26,Béni Slimane,36.22703,3.30596
+2653,Deux Bassins,الحوضان,26,Tablat,36.46947,3.29941
+2637,Djouab,جواب,26,Souagui,36.13821,3.42701
+2654,Draa Essamar,ذراع السمار,26,Médéa,36.27354,2.71695
+2645,Eddouair,الدواير,26,Seghouane,35.98059,2.96374
+2609,El Guelb El Kebir,القلب الكبير,26,El Guelb El Kebir,36.255,3.41658
+2616,El Hamdania,الحمدانية,26,Ouzera,36.36208,2.7671
+2607,El Omaria,العمارية,26,El Omaria,36.26667,3.03333
+2660,Hannacha,حناشة,26,Ouamri,36.18952,2.56661
+2663,Khamsa Djoumaa,خمس جوامع,26,Sidi Naâmane,36.15826,3.14052
+2662,Medjebar,مجبر,26,Seghouane,35.952,2.82221
+2639,Meghraoua,مغراوة,26,Al Azizia,36.35129,3.53528
+2611,Mezghenna,مزغنة,26,Tablat,36.361,3.35808
+2650,Mihoub,ميهوب,26,Al Azizia,36.3527,3.47583
+2601,Médéa,المدية,26,Médéa,36.2675,2.75
+2643,Ouamri,وامري,26,Ouamri,36.2333,2.56667
+2629,Oued Harbil,وادي حربيل,26,Ouamri,36.23333,2.6333
+2627,Ouled Bouachra,أولاد بوعشرة,26,Si Mahdjoub,36.10191,2.71219
+2612,Ouled Brahim,أولاد إبراهيم,26,El Omaria,36.24444,2.93361
+2606,Ouled Deïde,أولاد ذايد,26,Berrouaghia,36.11214,3.01428
+2602,Ouzera,وزرة,26,Ouzera,36.25263,2.8466
+2620,Rebaïa,الربعية,26,Berrouaghia,36.02783,3.13806
+2661,Sedraïa,سدراية,26,El Guelb El Kebir,36.24294,3.52904
+2648,Seghouane,سغوان,26,Seghouane,36.00089,2.90516
+2644,Si Mahdjoub,سي المحجوب,26,Si Mahdjoub,36.16038,2.72221
+2655,Sidi Errabie,سيدي الربيع,26,Béni Slimane,36.27536,3.30694
+2626,Sidi Naamane,سيدي نعمان,26,Sidi Naâmane,36.21506,3.12394
+2628,Sidi Zahar,سيدي زهار,26,Souagui,36.07811,3.33176
+2614,Sidi Ziane,سيدي زيان,26,Souagui,36.00933,3.2556
+2633,Souagui,السواقي,26,Souagui,36.1167,3.26446
+2652,Tablat,تابلاط,26,Tablat,36.41211,3.3101
+2615,Tamezguida,تمزقيدة,26,Médéa,36.32389,2.6894
+2613,Tizi Mahdi,تيزي مهدي,26,Ouzera,36.20283,2.77583
+2634,Zoubiria,الزبيرية,26,Seghouane,36.06667,2.9
+2717,Achaacha,عشعاشة,27,Achaacha,36.2463,0.63558
+2728,Ain-Boudinar,عين بودينار,27,Kheireddine,36.00898,0.18814
+2705,Ain-Nouissy,عين نويسي,27,Aïn Nouïssy,35.80376,0.05
+2721,Ain-Sidi Cherif,عين سيدي الشريف,27,Mesra,35.83306,0.13605
+2707,Ain-Tedles,عين تادلس,27,Aïn Tedles,35.9947,0.2949
+2713,Benabdelmalek Ramdane,بن عبد المالك رمضان,27,Sidi Lakhdar,36.10262,0.2742
+2719,Bouguirat,بوقيراط,27,Bouguirat,35.75023,0.25661
+2703,Fornaka,فرناقة,27,Aïn Nouïssy,35.75243,-0.0169
+2714,Hadjadj,حجاج,27,Sidi Lakhdar,36.09705,0.33333
+2706,Hassi Mameche,حاسي ماماش,27,Hassi Maameche,35.8611,0.10272
+2732,Hassiane,الحسيان (بني ياحي,27,Aïn Nouïssy,35.75139,0.07604
+2718,Khadra,خضرة,27,Achaacha,36.25357,0.5833
+2711,Kheir-Eddine,خير الدين,27,Kheireddine,35.94776,0.17315
+2723,Mansourah,منصورة,27,Mesra,35.84361,0.23167
+2727,Mazagran,مزغران,27,Hassi Maameche,35.89648,0.07295
+2722,Mesra,ماسرة,27,Mesra,35.83722,0.16972
+2701,Mostaganem,مستغانم,27,Mostaganem,35.92466,0.09
+2715,Nekmaria,نكمارية,27,Achaacha,36.16667,0.61667
+2709,Oued El Kheir,وادي الخير,27,Aïn Tedles,35.95028,0.38083
+2725,Ouled Boughalem,أولاد بوغالم,27,Achaacha,36.32028,0.67278
+2726,Ouled-Maalah,أولاد مع الله,27,Sidi Ali,36.00694,0.59194
+2730,Safsaf,صفصاف,27,Bouguirat,35.84398,0.37901
+2702,Sayada,صيادة,27,Kheireddine,35.94776,0.12917
+2712,Sidi Ali,سيدي علي,27,Sidi Ali,36.09678,0.41487
+2710,Sidi Belaattar,سيدي بلعطار,27,Aïn Tedles,36.0267,0.26931
+2716,Sidi-Lakhdar,سيدي لخضر,27,Sidi Lakhdar,36.1428,0.46056
+2720,Sirat,سيرات,27,Bouguirat,35.7804,0.19167
+2724,Souaflia,السوافلية,27,Bouguirat,35.85,0.33333
+2708,Sour,سور,27,Aïn Tedles,35.9994,0.33817
+2704,Stidia,ستيدية,27,Hassi Maameche,35.83072,0.0
+2729,Tazgait,تزقايت,27,Sidi Ali,36.09452,0.54988
+2731,Touahria,الطواهرية,27,Mesra,35.81056,0.20944
+2817,Aïn El Hadjel,عين الحجل,28,Aïn El Hadjel,35.67466,3.88215
+2813,Aïn Khadra,عين الخضراء,28,Magra,35.53937,4.97187
+2815,Belaïba,بلعايبة,28,Magra,35.52777,5.15469
+2812,Berhoum,برهوم,28,Magra,35.65498,5.03444
+2831,Bouti Sayah,بوطي السايح,28,Sidi Aïssa,35.64113,3.69306
+2845,Béni Ilmane,بني يلمان,28,Sidi Aïssa,35.94917,4.11917
+2809,Chellal,الشلال,28,Chellal,35.51667,4.38333
+2830,Dehahna,الدهاهنة,28,Magra,35.73249,5.01093
+2803,Hammam Dhalaa,حمام الضلعة,28,Hammam Dhalaa,35.92812,4.37423
+2832,Khetouti Sed El Djir,خطوطي سد الجير,28,Chellal,35.6876,4.25385
+2801,M'Sila,المسيلة,28,M'Sila,35.71,4.5472
+2806,M'Tarfa,المطارفة,28,Ouled Derradj,35.70444,4.6175
+2802,Maadid,المعاضيد,28,Ouled Derradj,35.81513,4.80151
+2829,Maarif,المعاريف,28,Chellal,35.41528,4.35417
+2811,Magra,مقرة,28,Magra,35.61778,5.1074
+2819,Ouanougha,ونوغة,28,Hammam Dhalaa,35.96823,4.15993
+2814,Ouled Addi Guebala,أولاد عدي القبالة,28,Ouled Derradj,35.67056,4.87281
+2804,Ouled Derradj,أولاد دراج,28,Ouled Derradj,35.69272,4.78333
+2810,Ouled Madhi,أولاد ماضي,28,Chellal,35.57667,4.50833
+2828,Ouled Mansour,أولاد منصور,28,Hammam Dhalaa,35.72944,4.37707
+2816,Sidi Aïssa,سيدي عيسى,28,Sidi Aïssa,35.88639,3.77236
+2818,Sidi Hadjeres,سيدي هجرس,28,Aïn El Hadjel,35.67194,4.03528
+2840,Souamaa,السوامع,28,Ouled Derradj,35.6546,4.66889
+2805,Tarmount,تارمونت,28,Hammam Dhalaa,35.81909,4.286
+2924,Ain Fares,عين فارس,29,Aïn Fares,35.4799,0.2449
+2918,Ain Fekan,عين فكان,29,Aïn Fekan,35.2153,-0.0016
+2911,Ain Ferah,عين فراح,29,Oued El Abtal,35.38111,0.78538
+2925,Ain Frass,عين أفرص,29,Aïn Fekan,35.19528,-0.1575
+2928,Alaimia,العلايمية,29,Oggaz,35.67395,-0.22054
+2923,Aouf,عوف,29,Aouf,35.09717,0.35638
+2919,Benian,بنيان,29,Aouf,35.09907,0.23012
+2937,Bou Henni,بوهني,29,Sig,35.56056,-0.08444
+2902,Bouhanifia,بوحنيفية,29,Bou Hanifia,35.31611,-0.04833
+2943,Chorfa,الشرفاء,29,Sig,35.43194,-0.24528
+2917,El Bordj,البرج,29,El Bordj,35.51583,0.3017
+2929,El Gaada,القعدة,29,Zahana,35.42662,-0.31292
+2934,El Ghomri,الغمري,29,Mohammadia,35.68831,0.20698
+2938,El Gueitena,القطنة,29,Bou Hanifia,35.40844,-0.05243
+2907,El Hachem,الحشم,29,Hachem,35.37543,0.49094
+2940,El Keurt,القرط,29,Tizi,35.38111,0.09167
+2939,El Mamounia,المأمونية,29,Aïn Fares,35.4248,0.14136
+2921,El Menaouer,المنور,29,El Bordj,35.39444,0.37139
+2933,Ferraguig,فراقيق,29,Mohammadia,35.53306,0.15514
+2913,Froha,فروحة,29,Tizi,35.30266,0.12825
+2941,Gharrous,غروس,29,Aouf,35.19583,0.40083
+2912,Ghriss,غريس,29,Ghriss,35.24818,0.16045
+2942,Guerdjoum,قرجوم,29,Oued Taria,35.17992,0.07125
+2904,Hacine,حسين,29,Bou Hanifia,35.45721,-0.00246
+2920,Khalouia,خلوية,29,El Bordj,35.46188,0.29767
+2915,Makhda,ماقضة,29,Ghriss,35.1889,0.27093
+2905,Maoussa,ماوسة,29,Ghriss,35.37829,0.2457
+2901,Mascara,معسكر,29,Mascara,35.4,0.13333
+2914,Matemore,المطمور,29,Ghriss,35.32529,0.21364
+2936,Mocta-Douz,مقطع الدوز,29,Mohammadia,35.6068,-0.04899
+2931,Mohammadia,المحمدية,29,Mohammadia,35.58839,0.0667
+2945,Nesmot,نسمط,29,Hachem,35.25447,0.37873
+2927,Oggaz,عقاز,29,Oggaz,35.56667,-0.25967
+2910,Oued El Abtal,وادي الأبطال,29,Oued El Abtal,35.45595,0.688
+2922,Oued Taria,وادي التاغية,29,Oued Taria,35.11309,0.09103
+2944,Ras El Ain Amirouche,رأس عين عميروش,29,Oggaz,35.5925,-0.2125
+2935,Sedjerara,سجرارة,29,Mohammadia,35.62999,0.21329
+2947,Sehailia,السهايلية,29,Tighennif,35.44708,0.39512
+2946,Sidi Abdeldjebar,سيدي عبد الجبار,29,Oued El Abtal,35.44242,0.52468
+2932,Sidi Abdelmoumene,سيدي عبد المومن,29,Mohammadia,35.65278,0.01389
+2916,Sidi Boussaid,سيدي بوسعيد,29,Ghriss,35.25056,0.29639
+2908,Sidi Kada,سيدي قادة,29,Tighennif,35.33333,0.34389
+2926,Sig,سيق,29,Sig,35.5283,-0.19278
+2906,Tighennif,تيغنيف,29,Tighennif,35.41431,0.32923
+2903,Tizi,تيزي,29,Tizi,35.31614,0.07391
+2930,Zahana,زهانة,29,Zahana,35.51762,-0.41023
+2909,Zelamta,زلامطة,29,Hachem,35.29108,0.47622
+3002,Ain Beida,عين البيضاء,30,Sidi Khouiled,31.9377,5.39954
+3021,El Borma,البرمة,30,El Borma,31.65639,9.17917
+3012,Hassi Ben Abdellah,حاسي بن عبد الله,30,Sidi Khouiled,32.02583,5.46861
+3004,Hassi Messaoud,حاسي مسعود,30,Hassi Messaoud,31.7019,6.073
+3003,N'goussa,انقوسة,30,N'Goussa,32.14111,5.3096
+3001,Ouargla,ورقلة,30,Ouargla,31.95,5.3167
+3005,Rouissat,الرويسات,30,Ouargla,31.91667,5.35
+3011,Sidi Khouiled,سيدي خويلد,30,Sidi Khouiled,31.97972,5.41833
+3126,Ain Biya,عين البية,31,Bethioua,35.81667,-0.28168
+3125,Ain Kerma,عين الكرمة,31,Boutlelis,35.64898,-0.9757
+3109,Ain Turk,عين الترك,31,Aïn El Turk,35.74494,-0.7697
+3106,Arzew,أرزيو,31,Arzew,35.85048,-0.3167
+3120,Ben Freha,بن فريحة,31,Gdyel,35.69372,-0.41865
+3107,Bethioua,بطيوة,31,Bethioua,35.80584,-0.26794
+3103,Bir El Djir,بئر الجير,31,Bir El Djir,35.7368,-0.545
+3114,Boufatis,بوفاتيس,31,Oued Tlelat,35.67914,-0.41177
+3116,Bousfer,بوسفر,31,Aïn El Turk,35.71083,-0.81056
+3124,Boutlelis,بوتليليس,31,Boutlelis,35.57294,-0.89985
+3110,El Ancor,العنصر,31,Aïn El Turk,35.68485,-0.86996
+3118,El Braya,البراية,31,Oued Tlelat,35.61222,-0.51667
+3117,El Kerma,الكرمة,31,Es Senia,35.61868,-0.57861
+3105,Es Senia,السانية,31,Es Senia,35.6478,-0.62418
+3102,Gdyel,قديل,31,Gdyel,35.80527,-0.42375
+3119,Hassi Ben Okba,حاسي بن عقبة,31,Bir El Djir,35.72964,-0.46583
+3104,Hassi Bounif,حاسي بونيف,31,Bir El Djir,35.67928,-0.5
+3121,Hassi Mefsoukh,حاسي مفسوخ,31,Gdyel,35.7861,-0.37417
+3108,Marsat El Hadjadj,مرسى الحجاج,31,Bethioua,35.78333,-0.16667
+3115,Mers El Kebir,المرسى الكبير,31,Aïn El Turk,35.72861,-0.70694
+3123,Messerghin,مسرغين,31,Boutlelis,35.61799,-0.73435
+3101,Oran,وهران,31,Oran,35.70833,-0.6331
+3111,Oued Tlelat,وادي تليلات,31,Oued Tlelat,35.55192,-0.45226
+3122,Sidi Ben Yebka,سيدي بن يبقى,31,Arzew,35.82972,-0.39472
+3113,Sidi Chami,سيدي الشحمي,31,Es Senia,35.65799,-0.52202
+3112,Tafraoui,طفراوي,31,Oued Tlelat,35.48333,-0.51667
+3206,Boualem,بوعلام,32,Boualem,33.72903,1.53297
+3210,Bougtob,بوقطب,32,Bougtob,34.04052,0.08707
+3204,Brézina,بريزينة,32,Brézina,33.08333,1.261
+3217,Cheguig,الشقيق,32,Rogassa,34.16889,1.22806
+3201,El Bayadh,البيض,32,El Bayadh,33.68432,1.01825
+3211,El Kheïther,الخيثر,32,Bougtob,34.14333,0.07333
+3205,Ghassoul,الغاسول,32,Brézina,33.37722,1.20306
+3212,Kef El Ahmar,الكاف الأحمر,32,Rogassa,33.85041,0.63328
+3215,Krakda,كراكدة,32,Brézina,33.31917,0.95722
+3202,Rogassa,روقاصة,32,Rogassa,34.01889,0.92714
+3218,Sidi Amar,سيدي عمر,32,Boualem,33.76833,1.41361
+3221,Sidi Slimane,سيدي سليمان,32,Boualem,33.83212,1.73161
+3222,Sidi Tifour,سيدي طيفور,32,Boualem,33.7172,1.68271
+3203,Stitten,استيتن,32,Boualem,33.75806,1.22333
+3220,Tousmouline,توسمولين,32,Bougtob,33.65167,0.26667
+3304,Bordj Omar Driss,برج عمر إدريس,33,Bordj Omar Driss,28.14639,6.72591
+3303,Debdeb,دبداب,33,Debdeb,29.96711,9.42273
+3301,Illizi,إيليزي,33,Illizi,26.48333,8.48333
+3306,In Amenas,إن أمناس,33,In Amenas,28.03867,9.57615
+3408,Ain Taghrout,عين تاغروت,34,Aïn Taghrout,36.12889,5.07667
+3430,Ain Tesra,عين تسرة,34,Ras El Oued,36.0125,5.00222
+3412,Belimour,بليمور,34,Bordj Ghedir,35.97888,4.87788
+3406,Ben Daoud,بن داود,34,Mansoura,36.05211,4.18161
+3431,Bir Kasdali,بئر قاصد علي,34,Bir Kasdali,36.15,5.03333
+3401,Bordj Bou Arreridj,برج بوعريرج,34,Bordj Bou Arreridj,36.07042,4.76667
+3409,Bordj Ghedir,برج الغدير,34,Bordj Ghedir,35.89919,4.89918
+3403,Bordj Zemmoura,برج زمورة,34,Bordj Zemoura,36.26773,4.85583
+3425,Colla,القلة,34,Djaafra,36.27251,4.67128
+3415,Djaafra,جعافرة,34,Djaafra,36.29227,4.66284
+3407,El Achir,الياشير,34,Medjana,36.06386,4.6167
+3428,El Annasseur,العناصر,34,Bordj Ghedir,36.06421,4.83333
+3427,El Euch,العش,34,El Hamadia,35.94743,4.6874
+3405,El M'hir,المهير,34,Mansoura,36.11938,4.38407
+3416,El Main,الماين,34,Djaafra,36.37183,4.7374
+3411,Elhammadia,الحمادية,34,El Hamadia,35.97694,4.7475
+3432,Ghailasa,غيلاسة,34,Bordj Ghedir,35.87172,4.90793
+3434,Haraza,حرازة,34,Mansoura,36.15639,4.22333
+3419,Hasnaoua,حسناوة,34,Medjana,36.14083,4.7957
+3420,Khelil,خليل,34,Bir Kasdali,36.17556,5.02917
+3422,Ksour,القصور,34,El Hamadia,35.98333,4.59778
+3404,Mansoura,المنصورة,34,Mansoura,36.08725,4.46
+3413,Medjana,مجانة,34,Medjana,36.1319,4.669
+3417,Ouled Brahem,أولاد أبراهم,34,Ras El Oued,35.87338,5.07472
+3418,Ouled Dahmane,أولاد دحمان,34,Bordj Zemoura,36.22149,4.77019
+3423,Ouled Sidi-Brahim,أولاد سيدي ابراهيم,34,Mansoura,36.22806,4.33556
+3433,Rabta,الرابطة,34,El Hamadia,35.92278,4.78119
+3402,Ras El Oued,رأس الوادي,34,Ras El Oued,35.94972,5.03333
+3410,Sidi-Embarek,سيدي أمبارك,34,Bir Kasdali,36.1039,4.91188
+3421,Taglait,تقلعيت,34,Bordj Ghedir,35.77167,4.99972
+3429,Tassamert,تسامرت,34,Bordj Zemoura,36.27131,4.82184
+3424,Tefreg,تفرق,34,Djaafra,36.30094,4.72058
+3414,Teniet En Nasr,ثنية النصر,34,Medjana,36.23124,4.60165
+3426,Tixter,تيكستار,34,Aïn Taghrout,36.04671,5.08204
+3504,Afir,أعفير,35,Dellys,36.84234,3.98715
+3529,Ammal,عمال,35,Thenia,36.63333,3.58611
+3506,Baghlia,بغلية,35,Baghlia,36.81694,3.87571
+3527,Ben Choud,بن شود,35,Dellys,36.86235,3.88058
+3530,Beni Amrane,بني عمران,35,Thenia,36.66774,3.59194
+3505,Bordj Menaiel,برج منايل,35,Bordj Menaiel,36.74167,3.71757
+3502,Boudouaou,بودواو,35,Boudouaou,36.72735,3.40995
+3532,Boudouaou El Bahri,بودواو البحري,35,Boudouaou,36.7732,3.38727
+3501,Boumerdes,بومرداس,35,Boumerdès,36.766,3.477
+3522,Bouzegza Keddara,بوزقزة قدارة,35,Boudouaou,36.62528,3.47944
+3514,Chabet El Ameur,شعبة العامر,35,Isser,36.63709,3.68333
+3519,Corso,قورصو,35,Boumerdès,36.75474,3.44338
+3528,Dellys,دلس,35,Dellys,36.91327,3.91409
+3509,Djinet,جنات,35,Bordj Menaiel,36.87799,3.7205
+3538,El Kharrouba,الخروبة,35,Boudouaou,36.65768,3.40639
+3536,Hammedi,حمادي,35,Khemis El Khechna,36.67694,3.26339
+3510,Isser,يسر,35,Isser,36.70667,3.67139
+3537,Khemis El Khechna,خميس الخشنة,35,Khemis El Khechna,36.65,3.3308
+3521,Larbatache,الاربعطاش,35,Khemis El Khechna,36.63681,3.37188
+3535,Leghata,لقاطة,35,Bordj Menaiel,36.74611,3.68306
+3508,Naciria,الناصرية,35,Naciria,36.7475,3.83333
+3526,Ouled Aissa,أولاد عيسى,35,Naciria,36.80667,3.81431
+3533,Ouled Hedadj,أولاد هداج,35,Boudouaou,36.71305,3.35
+3520,Ouled Moussa,أولاد موسى,35,Khemis El Khechna,36.68574,3.38929
+3512,Si Mustapha,سي مصطفى,35,Isser,36.7247,3.61531
+3507,Sidi Daoud,سيدي داود,35,Baghlia,36.85,3.85
+3531,Souk El Had,سوق الحد,35,Thenia,36.69197,3.59156
+3525,Taourga,تاورقة,35,Baghlia,36.7939,3.95034
+3515,Thenia,الثنية,35,Thenia,36.7254,3.55389
+3513,Tidjelabine,تيجلابين,35,Boumerdès,36.7305,3.49482
+3518,Timezrit,تيمزريت,35,Isser,36.67333,3.80639
+3511,Zemmouri,زموري,35,Bordj Menaiel,36.78333,3.6036
+3606,Ain El Assel,عين العسل,36,El Tarf,36.79475,8.42939
+3621,Ain Kerma,عين الكرمة,36,Bouhadjar,36.56445,8.20111
+3617,Asfour,عصفور,36,Besbes,36.67287,7.97606
+3603,Ben M Hidi,بن مهيدي,36,Ben Mehidi,36.77501,7.90559
+3610,Berrihane,بريحان,36,Ben Mehidi,36.83769,8.12579
+3616,Besbes,البسباس,36,Besbes,36.70222,7.84722
+3604,Bougous,بوقوس,36,El Tarf,36.65823,8.37073
+3602,Bouhadjar,بوحجار,36,Bouhadjar,36.50342,8.11056
+3608,Bouteldja,بوثلجة,36,Bouteldja,36.78558,8.19903
+3615,Chebaita Mokhtar,شبيطة مختار,36,Drean,36.75584,7.74167
+3612,Chefia,الشافية,36,Bouteldja,36.65979,8.10687
+3614,Chihani,شحاني,36,Drean,36.64694,7.77556
+3613,Drean,الذرعان,36,Drean,36.68333,7.75
+3618,Echatt,الشط,36,Ben Mehidi,36.83028,7.872
+3607,El Aioun,العيون,36,El Kala,36.82722,8.6
+3605,El Kala,القالة,36,El Kala,36.8956,8.4433
+3601,El Tarf,الطارف,36,El Tarf,36.76672,8.317
+3623,Hammam Beni Salah,حمام بني صالح,36,Bouhadjar,36.51972,7.98108
+3611,Lac Des Oiseaux,بحيرة الطيور,36,Bouteldja,36.77556,8.11806
+3622,Oued Zitoun,وادي الزيتون,36,Bouhadjar,36.46611,8.0575
+3624,Raml Souk,رمل السوق,36,El Kala,36.78611,8.53556
+3609,Souarekh,السوارخ,36,El Kala,36.88194,8.56417
+3619,Zerizer,زريزر,36,Besbes,36.72722,7.89472
+3620,Zitouna,الزيتونة,36,El Tarf,36.66806,8.2346
+3702,Oum El Assel,أم العسل,37,Tindouf,28.6125,-6.97889
+3701,Tindouf,تندوف,37,Tindouf,27.67056,-8.12724
+3813,Ammari,عماري,38,Ammari,35.5771,1.6623
+3805,Beni Chaib,بني شعيب,38,Bordj Bou Naama,35.82028,1.79953
+3822,Beni Lahcene,بني لحسن,38,Bordj Bou Naama,35.81309,1.68947
+3802,Bordj Bounaama,برج بونعامة,38,Bordj Bou Naama,35.8505,1.61709
+3809,Bordj El Emir Abdelkader,برج الأمير عبد القادر,38,Bordj El Emir Abdelkader,35.8653,2.26743
+3821,Boucaid,بوقائد,38,Lazharia,35.89028,1.61978
+3811,Khemisti,خميستي,38,Khemisti,35.6667,1.95
+3816,Larbaa,الأربعاء,38,Lazharia,35.93722,1.47528
+3806,Lardjem,لرجام,38,Lardjem,35.7495,1.5485
+3810,Layoune,العيون,38,Khemisti,35.6967,1.99664
+3804,Lazharia,الأزهرية,38,Lazharia,35.93722,1.56
+3817,Maacem,المعاصم,38,Ammari,35.65887,1.55315
+3807,Melaab,الملعب,38,Lardjem,35.7495,1.3325
+3812,Ouled Bessam,أولاد بسام,38,Tissemsilt,35.68639,1.86417
+3818,Sidi Abed,سيدي عابد,38,Ammari,35.74528,1.705
+3815,Sidi Boutouchent,سيدي بوتوشنت,38,Theniet El Had,35.82528,1.95139
+3808,Sidi Lantri,سيدي العنتري,38,Lardjem,35.70139,1.40223
+3820,Sidi Slimane,سيدي سليمان,38,Bordj Bou Naama,35.85814,1.68067
+3819,Tamellahet,تملاحت,38,Lardjem,35.71111,1.63194
+3803,Theniet El Had,ثنية الاحد,38,Theniet El Had,35.87111,2.01671
+3801,Tissemsilt,تيسمسيلت,38,Tissemsilt,35.60722,1.8108
+3814,Youssoufia,اليوسفية,38,Bordj El Emir Abdelkader,35.94806,2.11278
+3904,Bayadha,البياضة,39,Bayadha,33.33444,6.88857
+3919,Ben Guecha,بن قشة,39,Taleb Larbi,34.20572,7.61651
+3911,Debila,الدبيلة,39,Debila,33.51667,6.95
+3915,Douar El Maa,دوار الماء,39,Taleb Larbi,33.37222,7.68611
+3925,El Ogla,العقلة,39,Robbah,33.24667,6.95
+3901,El-Oued,الوادي,39,El Oued,33.36111,6.86056
+3906,Guemar,قمار,39,Guemar,33.5,6.79779
+3909,Hamraia,الحمراية,39,Reguiba,34.11083,6.23056
+3912,Hassani Abdelkrim,حساني عبد الكريم,39,Debila,33.47722,6.895
+3913,Hassi Khalifa,حاسي خليفة,39,Hassi Khalifa,33.56222,6.99028
+3907,Kouinine,كوينين,39,El Oued,33.40379,6.82645
+3918,Magrane,المقرن,39,Magrane,33.56256,6.93094
+3926,Mih Ouansa,اميه وانسة,39,Mih Ouansa,33.19955,6.70969
+3905,Nakhla,النخلة,39,Robbah,33.27631,6.95157
+3903,Oued El Alenda,وادي العلندة,39,Mih Ouansa,33.22889,6.75722
+3920,Ourmes,ورماس,39,Guemar,33.40449,6.77903
+3908,Reguiba,الرقيبة,39,Reguiba,33.56391,6.703
+3902,Robbah,الرباح,39,Robbah,33.28943,6.90401
+3916,Sidi Aoun,سيدي عون,39,Magrane,33.54212,6.905
+3910,Taghzout,تغزوت,39,Guemar,33.47548,6.79985
+3914,Taleb Larbi,الطالب العربي,39,Taleb Larbi,33.7275,7.51722
+3917,Trifaoui,الطريفاوي,39,Hassi Khalifa,33.42298,6.93452
+4006,Ain Touila,عين الطويلة,40,Aïn Touila,35.44361,7.46667
+4013,Babar,بابار,40,Babar,35.16918,7.10472
+4004,Baghai,بغاي,40,El Hamma,35.52194,7.11444
+4008,Bouhmama,بوحمامة,40,Bouhmama,35.32028,6.74664
+4011,Chechar,ششار,40,Chechar,35.03833,7.00426
+4021,Chelia,شلية,40,Bouhmama,35.36423,6.77939
+4012,Djellal,جلال,40,Chechar,34.91925,6.9
+4005,El Hamma,الحامة,40,El Hamma,35.46667,7.0825
+4017,El Mahmal,المحمل,40,Ouled Rechache,35.37381,7.21319
+4009,El Oueldja,الولجة,40,Chechar,34.91583,6.68056
+4015,Ensigha,انسيغة,40,El Hamma,35.39722,7.14306
+4003,Kais,قايس,40,Kais,35.49464,6.92431
+4001,Khenchela,خنشلة,40,Khenchela,35.4358,7.1433
+4020,Khirane,خيران,40,Chechar,34.99794,6.76141
+4018,M'sara,مصارة,40,Bouhmama,35.23943,6.57263
+4002,M'toussa,متوسة,40,Aïn Touila,35.59944,7.24497
+4016,Ouled Rechache,أولاد رشاش,40,Ouled Rechache,35.3,7.35306
+4010,Remila,الرميلة,40,Kais,35.56944,6.9
+4014,Tamza,طامزة,40,El Hamma,35.25147,6.99733
+4007,Taouzianat,تاوزيانت,40,Kais,35.51076,6.80871
+4019,Yabous,يابوس,40,Bouhmama,35.40528,6.6418
+4118,Ain Soltane,عين سلطان,41,Sedrata,36.17833,7.36917
+4117,Ain Zana,عين الزانة,41,Ouled Driss,36.40056,8.19111
+4114,Bir Bouhouche,بئر بوحوش,41,Bir Bou Haouch,36.01421,7.42906
+4109,Drea,الدريعة,41,Taoura,36.1167,7.88333
+4110,Haddada,الحدادة,41,Heddada,36.2307,8.33775
+4103,Hanencha,الحنانشة,41,Mechroha,36.26031,7.79307
+4111,Khedara,الخضارة,41,Heddada,36.28261,8.32161
+4123,Khemissa,خميسة,41,Sedrata,36.19306,7.65889
+4115,M'daourouche,مداوروش,41,M'daourouch,36.07731,7.82124
+4104,Machroha,المشروحة,41,Mechroha,36.35651,7.83875
+4112,Merahna,المراهنة,41,Merahna,36.1975,8.155
+4124,Oued Kebrit,وادي الكبريت,41,Oum El Adhaim,35.93333,7.91707
+4119,Ouillen,ويلان,41,Merahna,36.22777,8.06516
+4105,Ouled Driss,أولاد إدريس,41,Ouled Driss,36.35,8.0167
+4113,Ouled Moumen,أولاد مومن,41,Heddada,36.38345,8.31583
+4116,Oum El Adhaim,أم العظايم,41,Oum El Adhaim,36.03389,7.6025
+4122,Ragouba,الراقوبة,41,M'daourouch,36.125,7.66667
+4121,Safel El Ouiden,سافل الويدان,41,Bir Bou Haouch,35.92917,7.49028
+4102,Sedrata,سدراتة,41,Sedrata,36.129,7.534
+4120,Sidi Fredj,سيدي فرج,41,Merahna,36.15371,8.19528
+4101,Souk Ahras,سوق أهراس,41,Souk Ahras,36.28639,7.95083
+4108,Taoura,تاورة,41,Taoura,36.17,8.04028
+4125,Terraguelt,ترقالت,41,Oum El Adhaim,35.8843,7.59807
+4106,Tiffech,تيفاش,41,M'daourouch,36.19167,7.78611
+4107,Zaarouria,الزعرورية,41,Taoura,36.22722,7.95778
+4126,Zouabi,الزوابي,41,Bir Bou Haouch,36.19556,7.44111
+4210,Aghbal,أغبال,42,Gouraya,36.50278,1.84583
+4227,Ahmer El Ain,أحمر العين,42,Ahmar El Ain,36.47688,2.56933
+4217,Ain Tagourait,عين تاقورايت,42,Bou Ismail,36.58689,2.58421
+4236,Attatba,الحطاطبة,42,Kolea,36.57278,2.67694
+4241,Beni Mileuk,بني ميلك,42,Damous,36.44444,1.71667
+4230,Bou Haroun,بوهارون,42,Bou Ismail,36.62503,2.6548
+4226,Bou Ismail,بواسماعيل,42,Bou Ismail,36.64262,2.68994
+4205,Bourkika,بورقيقة,42,Ahmar El Ain,36.48586,2.4764
+4216,Chaiba,الشعيبة,42,Kolea,36.6251,2.72917
+4222,Cherchell,شرشال,42,Cherchell,36.605,2.19083
+4223,Damous,الداموس,42,Damous,36.54874,1.70555
+4204,Douaouda,دواودة,42,Fouka,36.67374,2.78333
+4225,Fouka,فوكة,42,Fouka,36.6667,2.74212
+4214,Gouraya,قوراية,42,Gouraya,36.5675,1.905
+4212,Hadjout,حجوط,42,Hadjout,36.51257,2.41429
+4242,Hadjret Ennous,حجرة النص,42,Cherchell,36.57333,2.05194
+4206,Khemisti,خميستي,42,Bou Ismail,36.62583,2.68083
+4235,Kolea,القليعة,42,Kolea,36.6389,2.768
+4203,Larhat,الأرهاط,42,Damous,36.558,1.80139
+4202,Menaceur,مناصر,42,Sidi Amar,36.492,2.24056
+4224,Merad,مراد,42,Hadjout,36.47477,2.42625
+4233,Messelmoun,مسلمون,42,Gouraya,36.56306,2.0025
+4215,Nador,الناظور,42,Sidi Amar,36.56939,2.39355
+4232,Sidi Ghiles,سيدي غيلاس,42,Cherchell,36.5583,2.11557
+4234,Sidi Rached,سيدي راشد,42,Ahmar El Ain,36.5625,2.53333
+4240,Sidi Semiane,سيدي سميان,42,Cherchell,36.50861,2.06389
+4213,Sidi-Amar,سيدي عامر,42,Sidi Amar,36.53306,2.30639
+4201,Tipaza,تيبازة,42,Tipaza,36.59194,2.443
+4311,Ahmed Rachedi,أحمد راشدي,43,Oued Endja,36.39056,6.125
+4330,Ain Beida Harriche,عين البيضاء أحريش,43,Aïn Beida Harriche,36.39597,5.89333
+4305,Ain Mellouk,عين الملوك,43,Chelghoum Laid,36.2755,6.1785
+4325,Ain Tine,عين التين,43,Mila,36.39785,6.32409
+4322,Amira Arres,اعميرة اراس,43,Terrai Bainen,36.5375,6.06528
+4309,Benyahia Abderrahmane,بن يحي عبد الرحمن,43,Tadjenanet,36.23294,6.0045
+4314,Bouhatem,بوحاتم,43,Bouhatem,36.30389,6.01417
+4303,Chelghoum Laid,شلغوم العيد,43,Chelghoum Laid,36.16056,6.16733
+4332,Chigara,الشيقارة,43,Sidi Merouane,36.56008,6.22167
+4320,Derrahi Bousselah,دراحي بوصلاح,43,Bouhatem,36.3125,5.95806
+4329,El Ayadi Barbes,العياضي برباس,43,Aïn Beida Harriche,36.43578,5.81979
+4326,El Mechira,مشيرة,43,Teleghma,36.01025,6.23127
+4302,Ferdjioua,فرجيوة,43,Ferdjioua,36.40738,5.94196
+4317,Grarem Gouga,القرارم قوقة,43,Grarem Gouga,36.5167,6.33333
+4324,Hamala,حمالة,43,Grarem Gouga,36.56667,6.34
+4301,Mila,ميلة,43,Mila,36.4503,6.2644
+4321,Minar Zarza,مينار زارزة,43,Tassadane Haddada,36.53775,5.9304
+4304,Oued Athmenia,وادي العثمانية,43,Chelghoum Laid,36.24956,6.28706
+4310,Oued Endja,وادي النجاء,43,Oued Endja,36.42962,6.12187
+4307,Oued Seguen,وادي سقان,43,Teleghma,36.18112,6.38831
+4312,Ouled Khalouf,أولاد اخلوف,43,Tadjenanet,36.05556,6.125
+4315,Rouached,الرواشد,43,Rouached,36.45774,6.04267
+4327,Sidi Khelifa,سيدي خليفة,43,Mila,36.34969,6.30038
+4318,Sidi Merouane,سيدي مروان,43,Sidi Merouane,36.52167,6.2625
+4308,Tadjenanet,تاجنانت,43,Tadjenanet,36.12129,5.9867
+4319,Tassadane Haddada,تسدان حدادة,43,Tassadane Haddada,36.50162,5.87873
+4316,Tassala Lematai,تسالة لمطاعي,43,Terrai Bainen,36.5693,5.98846
+4306,Teleghma,التلاغمة,43,Teleghma,36.11802,6.36417
+4323,Terrai Bainen,ترعي باينان,43,Terrai Bainen,36.5481,6.1418
+4313,Tiberguent,تيبرقنت,43,Rouached,36.41027,6.04131
+4331,Yahia Beniguecha,يحي بني قشة,43,Ferdjioua,36.39072,5.99401
+4328,Zeghaia,زغاية,43,Oued Endja,36.46806,6.1725
+4426,Ain-Benian,عين البنيان,44,Aïn Defla,36.35234,2.38995
+4433,Ain-Bouyahia,عين بويحيى,44,Aïn Defla,36.28781,1.76587
+4401,Ain-Defla,عين الدفلى,44,Aïn Defla,36.2652,1.9703
+4414,Ain-Lechiakh,عين الاشياخ,44,Aïn Lechiakh,36.15694,2.40417
+4420,Ain-Soltane,عين السلطان,44,Aïn Defla,36.24832,2.29732
+4423,Ain-Torki,عين التركي,44,Aïn Defla,36.33278,2.30139
+4406,Arib,عريب,44,Djendel,36.29194,2.06833
+4431,Bathia,بطحية,44,Bathia,35.91599,1.8401
+4436,Belaas,بلعاص,44,El Attaf,35.9826,1.85101
+4425,Ben Allal,بن علال,44,Rouina,36.31111,2.164
+4419,Bir-Ould-Khelifa,بئر ولد خليفة,44,Hammam Righa,36.18333,2.23333
+4428,Birbouche,بربوش,44,El Attaf,36.10706,2.48348
+4422,Bordj-Emir-Khaled,برج الأمير خالد,44,Bordj Emir Khaled,36.1222,2.2056
+4403,Boumedfaa,بومدفع,44,Boumedfaa,36.37028,2.47639
+4409,Bourached,بوراشد,44,Djendel,36.1765,1.9341
+4407,Djelida,جليدة,44,Djelida,36.2,2.08333
+4429,Djemaa Ouled Cheikh,جمعة أولاد الشيخ,44,El Amra,36.0786,2.005
+4412,Djendel,جندل,44,Djendel,36.21861,2.4137
+4411,El-Abadia,العبادية,44,El Abadia,36.2706,1.68544
+4408,El-Amra,العامرة,44,El Amra,36.30693,1.84816
+4410,El-Attaf,العطاف,44,El Attaf,36.22393,1.672
+4434,El-Maine,الماين,44,Miliana,36.05079,1.75746
+4405,Hammam-Righa,حمام ريغة,44,Hammam Righa,36.39153,2.39562
+4418,Hassania,الحسانية,44,Khemis Miliana,36.03333,1.93361
+4427,Hoceinia,الحسينية,44,Miliana,36.31667,2.4
+4404,Khemis-Miliana,خميس مليانة,44,Khemis Miliana,36.261,2.22017
+4430,Mekhatria,المخاطرية,44,Rouina,36.30258,1.95975
+4402,Miliana,مليانة,44,Miliana,36.3055,2.23259
+4413,Oued Chorfa,وادي الشرفاء,44,Hammam Righa,36.16555,2.55461
+4415,Oued Djemaa,واد الجمعة,44,Boumedfaa,36.06667,2.3
+4416,Rouina,الروينة,44,Rouina,36.25,1.81667
+4424,Sidi-Lakhdar,سيدي الأخضر,44,Khemis Miliana,36.26528,2.16167
+4432,Tacheta Zegagha,تاشتة زقاغة,44,El Amra,36.35,1.64113
+4421,Tarik-Ibn-Ziad,طارق بن زياد,44,Aïn Lechiakh,35.98861,2.14443
+4435,Tiberkanine,تبركانين,44,Aïn Lechiakh,36.17461,1.62742
+4417,Zeddine,زدين,44,Rouina,36.15621,1.82017
+4509,Ain Ben Khelil,عين بن خليل,45,Mecheria,33.29028,-0.76389
+4503,Ain Sefra,عين الصفراء,45,Aïn Sefra,32.75,-0.5833
+4507,Asla,عسلة,45,Assela,33.01667,-0.08333
+4508,Djenienne Bourezg,جنين بورزق,45,Moghrar,32.37093,-0.80472
+4512,El Biodh,البيوض,45,Mecheria,33.76361,-0.13333
+4511,Kasdir,القصدير,45,Makman Ben Amer,33.70972,-1.35833
+4510,Makmen Ben Amar,مكمن بن عمار,45,Makman Ben Amer,33.71891,-0.72715
+4502,Mecheria,المشرية,45,Mecheria,33.54453,-0.2812
+4506,Moghrar,مغرار,45,Moghrar,32.51229,-0.58816
+4501,Naama,النعامة,45,Naama,33.2667,-0.3167
+4505,Sfissifa,سفيسيفة,45,Sfissifa,32.73333,-0.86889
+4504,Tiout,تيوت,45,Aïn Sefra,32.7667,-0.41667
+4607,Aghlal,أغلال,46,Aïn Kihal,35.2,-1.06917
+4609,Ain El Arbaa,عين الأربعاء,46,Aïn El Arbaa,35.4075,-0.88167
+4603,Ain Kihal,عين الكيحل,46,Aïn Kihal,35.20444,-1.19611
+4601,Ain Temouchent,عين تموشنت,46,Aïn Témouchent,35.297,-1.13333
+4618,Ain Tolba,عين الطلبة,46,Aïn Kihal,35.24893,-1.25049
+4613,Aoubellil,عقب الليل,46,Aïn Kihal,35.1373,-0.99257
+4623,Beni Saf,بني صاف,46,Beni Saf,35.30047,-1.38204
+4605,Bouzedjar,بوزجار,46,El Amria,35.57456,-1.10424
+4602,Chaabat El Ham,شعبة اللحم,46,El Malah,35.33619,-1.1015
+4611,Chentouf,شنتوف,46,Hammam Bou Hadjar,35.29177,-1.02944
+4619,El Amria,العامرية,46,El Amria,35.52473,-1.016
+4614,El Maleh,المالح,46,El Malah,35.38833,-1.09444
+4628,El Messaid,المساعيد,46,El Amria,35.54194,-1.12205
+4627,Emir Abdelkader,الأمير عبد القادر,46,Beni Saf,35.224,-1.403
+4604,Hammam Bou Hadjar,حمام بوحجر,46,Hammam Bou Hadjar,35.37889,-0.97049
+4621,Hassasna,الحساسنة,46,Hammam Bou Hadjar,35.27222,-0.98722
+4620,Hassi El Ghella,حاسي الغلة,46,El Amria,35.45,-1.05
+4606,Oued Berkeche,وادي برقش,46,Hammam Bou Hadjar,35.22222,-0.98361
+4616,Oued Sebbah,وادي الصباح,46,Aïn El Arbaa,35.3725,-0.81139
+4617,Ouled Boudjemaa,أولاد بوجمعة,46,El Amria,35.47306,-1.19267
+4622,Ouled Kihal,أولاد الكيحل,46,El Malah,35.37,-1.2356
+4625,Oulhaca El Gheraba,ولهاصة الغرابة,46,Oulhaca El Gheraba,35.23306,-1.50444
+4612,Sidi Ben Adda,سيدي بن عدة,46,Aïn Témouchent,35.3,-1.18333
+4615,Sidi Boumediene,سيدي بومدين,46,Aïn El Arbaa,35.35417,-0.89306
+4626,Sidi Ouriache,سيدي ورياش,46,Oulhaca El Gheraba,35.18625,-1.50876
+4624,Sidi Safi,سيدي صافي,46,Beni Saf,35.28123,-1.31333
+4610,Tamzoura,تامزورة,46,Aïn El Arbaa,35.40889,-0.65936
+4608,Terga,تارقة,46,El Malah,35.41667,-1.1792
+4704,Berriane,بريان,47,Berriane,32.82648,3.76667
+4710,Bounoura,بونورة,47,Bounoura,32.4825,3.70771
+4703,Dhayet Bendhahoua,ضاية بن ضحوة,47,Daia Ben Dahoua,32.53694,3.60556
+4707,El Atteuf,العطف,47,Bounoura,32.47665,3.74788
+4706,El Guerrara,القرارة,47,El Guerrara,32.79028,4.48829
+4701,Ghardaia,غرداية,47,Ghardaia,32.4833,3.6667
+4713,Mansoura,المنصورة,47,Mansoura,31.97944,3.74597
+4705,Metlili,متليلي,47,Metlili,32.26667,3.63333
+4709,Sebseb,سبسب,47,Metlili,32.15833,3.5889
+4708,Zelfana,زلفانة,47,Zelfana,32.4,4.2167
+4824,Ain Rahma,عين الرحمة,48,Yellel,35.62472,0.39278
+4819,Ain-Tarek,عين طارق,48,Aïn Tarek,35.78139,1.13022
+4811,Ammi Moussa,عمي موسى,48,Ammi Moussa,35.868,1.10813
+4803,Belaassel Bouzagza,بلعسل بوزقزة,48,El Matmar,35.84132,0.50021
+4835,Bendaoud,بن داود,48,Relizane,35.71917,0.52028
+4813,Beni Dergoun,بني درقن,48,Zemmora,35.79334,0.80124
+4830,Beni Zentis,بني زنطيس,48,Sidi M'Hamed Ben Ali,36.11139,0.66361
+4832,Dar Ben Abdelah,دار بن عبد الله,48,Zemmora,35.701,0.68719
+4814,Djidiouia,جديوية,48,Djidioua,35.93,0.81667
+4807,El H'madna,الحمادنة,48,El Hamadna,35.9,0.77468
+4833,El Hassi,الحاسي,48,Ammi Moussa,35.73333,1.0178
+4836,El Ouldja,الولجة,48,Ammi Moussa,35.90926,1.12045
+4815,El-Guettar,القطار,48,Mazouna,36.0879,0.81685
+4817,El-Matmar,المطمر,48,El Matmar,35.73236,0.46115
+4834,Had Echkalla,حد الشكالة,48,Aïn Tarek,35.67917,1.14722
+4816,Hamri,حمري,48,Djidioua,36.01889,0.68953
+4823,Kalaa,القلعة,48,Yellel,35.58056,0.35361
+4829,Lahlef,لحلاف,48,Oued Rhiou,35.89281,0.98333
+4822,Mazouna,مازونة,48,Mazouna,36.12627,0.88019
+4809,Mediouna,مديونة,48,Sidi M'Hamed Ben Ali,36.12445,0.74725
+4828,Mendes,منداس,48,Mendes,35.6625,0.86194
+4837,Merdja Sidi Abed,مرجة سيدي عابد,48,Oued Rhiou,36.00333,1.01028
+4821,Ouarizane,واريزان,48,Oued Rhiou,36.05,0.89908
+4826,Oued El Djemaa,وادي الجمعة,48,El Hamadna,35.79598,0.68164
+4820,Oued Essalem,وادي السلام,48,Mendes,35.58333,0.92461
+4802,Oued-Rhiou,وادي رهيو,48,Oued Rhiou,35.96111,0.9167
+4805,Ouled Aiche,أولاد يعيش,48,Ammi Moussa,35.8266,0.96111
+4838,Ouled Sidi Mihoub,أولاد سيدي الميهوب,48,Djidioua,35.97389,0.69167
+4827,Ramka,الرمكة,48,Ramka,35.86667,1.28333
+4801,Relizane,غليزان,48,Relizane,35.7333,0.55888
+4810,Sidi Khettab,سيدي خطاب,48,El Matmar,35.9111,0.51
+4806,Sidi Lazreg,سيدي لزرق,48,Mendes,35.6462,0.775
+4808,Sidi M'hamed Benali,سيدي أمحمد بن علي,48,Sidi M'Hamed Ben Ali,36.14472,0.84306
+4818,Sidi M'hamed Benaouda,سيدي امحمد بن عودة,48,El Matmar,35.60409,0.58874
+4804,Sidi Saada,سيدي سعادة,48,Yellel,35.67778,0.34222
+4831,Souk El Had,سوق الحد,48,Ramka,35.91667,1.24806
+4825,Yellel,يلل,48,Yellel,35.71667,0.35361
+4812,Zemmoura,زمورة,48,Zemmora,35.7225,0.75
+4908,Aougrout,أوقروت,49,Aougrout,28.70744,0.34061
+4902,Charouine,شروين,49,Charouine,29.01861,-0.25778
+4906,Deldoul,دلدول,49,Aougrout,28.77022,0.05181
+4903,Ksar Kaddour,قصر قدور,49,Tinerkouk,29.57849,0.37397
+4907,Metarfa,المطارفة,49,Aougrout,28.58917,-0.14972
+4910,Ouled Aissa,أولاد عيسى,49,Charouine,29.41833,-0.08917
+4904,Ouled Said,أولاد السعيد,49,Timimoun,29.415,0.24444
+4909,Talmine,طالمين,49,Charouine,29.3296,-0.49863
+4901,Timimoun,تيميمون,49,Timimoun,29.25,0.22859
+4905,Tinerkouk,تنركوك,49,Tinerkouk,29.0,0.1567
+5001,Bordj Badji Mokhtar,برج باجي مختار,50,Bordj Badji Mokhtar,21.32924,0.95417
+5002,Timiaouine,تيمياوين,50,Bordj Badji Mokhtar,20.43722,1.79861
+5103,Besbes,بسباس,51,Sidi Khaled,34.15,4.98333
+5106,Chaiba,الشعيبة,51,Ouled Djellal,34.8408,4.92218
+5105,Doucen,الدوسن,51,Ouled Djellal,34.59574,5.10227
+5101,Ouled Djellal,أولاد جلال,51,Ouled Djellal,34.42541,5.06443
+5102,Ras El Miad,رأس الميعاد,51,Sidi Khaled,34.1856,4.4514
+5104,Sidi Khaled,سيدي خالد,51,Sidi Khaled,34.387,4.98333
+5201,Beni-Abbes,بني عباس,52,Beni Abbes,30.13174,-2.16903
+5204,Beni-Ikhlef,بن يخلف,52,El Ouata,29.575,-1.60917
+5207,El Ouata,الواتة,52,El Ouata,29.86224,-1.82751
+5205,Igli,إقلي,52,Igli,30.45285,-2.29083
+5208,Kerzaz,كرزاز,52,Kerzaz,29.45,-1.41667
+5209,Ksabi,القصابي,52,Ouled Khoudir,29.12703,-0.98566
+5202,Ouled-Khodeir,أولاد خضير,52,Ouled Khoudir,29.24889,-1.05748
+5206,Tabelbala,تبلبالة,52,Tabelbala,29.41005,-3.25261
+5210,Tamtert,تامترت,52,Beni Abbes,29.91028,-1.89028
+5203,Timoudi,تيمودي,52,Kerzaz,29.32134,-1.12881
+5301,Ain Salah,عين صالح,53,In Salah,27.1935,2.48333
+5303,Foggaret Ezzoua,فقارة الزوى,53,In Salah,27.36333,2.8475
+5302,Inghar,إينغر,53,In Ghar,27.10183,1.90653
+5401,Ain Guezzam,عين قزام,54,In Guezzam,19.56967,5.76806
+5402,Tin Zouatine,تين زواتين,54,Tin Zaouatine,19.95333,2.96667
+5510,Benaceur,بن ناصر,55,Taibet,33.11059,6.44269
+5502,Blidet Amor,بلدة اعمر,55,Tamacine,32.95139,5.98056
+5513,El Alia,العالية,55,El Hadjira,32.69997,5.42556
+5507,El-Hadjira,الحجيرة,55,El Hadjira,32.61305,5.51259
+5511,M'naguer,المنقر,55,Taibet,33.12639,6.35194
+5512,Megarine,المقارين,55,Megarine,33.18333,6.08333
+5504,Nezla,النزلة,55,Touggourt,33.09602,6.06305
+5506,Sidi Slimane,سيدي سليمان,55,Megarine,33.28886,6.09254
+5508,Taibet,الطيبات,55,Taibet,33.08295,6.39975
+5503,Tebesbest,تبسبست,55,Touggourt,33.12,6.08333
+5509,Temacine,تماسين,55,Tamacine,33.02194,6.02278
+5501,Touggourt,تقرت,55,Touggourt,33.1,6.05796
+5505,Zaouia El Abidia,الزاوية العابدية,55,Touggourt,33.1375,6.08222
+5602,Bordj El Haouass,برج الحواس,56,Djanet,24.88278,8.43444
+5601,Djanet,جانت,56,Djanet,24.55271,9.48419
+5706,Djamaa,جامعة,57,Djamaa,33.53043,5.98924
+5701,El-M'ghaier,المغير,57,El M'Ghair,33.953,5.9242
+5703,M'rara,المرارة,57,Djamaa,33.47623,5.66068
+5707,Oum Touyour,أم الطيور,57,El M'Ghair,34.15333,5.83333
+5708,Sidi Amrane,سيدي عمران,57,Djamaa,33.49885,6.01175
+5704,Sidi Khelil,سيدي خليل,57,El M'Ghair,33.8369,5.95889
+5702,Still,سطيل,57,El M'Ghair,34.25919,5.91497
+5705,Tenedla,تندلة,57,Djamaa,33.67528,6.03389
+5801,El Meniaa,المنيعة,58,El Meniaa,30.57556,2.88583
+5802,Hassi Fehal,حاسي الفحل,58,El Meniaa,31.60528,3.67627
+5803,Hassi Gara,حاسي القارة,58,El Meniaa,30.55222,2.915
+319,Aflou,آفلو,59,Aflou,34.11279,2.1019
+311,Aïn Sidi Ali,عين سيدي علي,59,Gueltat Sidi Saad,34.15687,1.54239
+313,Brida,بريدة,59,Brida,33.90611,1.78444
+312,El Beïdha,البيضاء,59,Gueltat Sidi Saad,34.47475,2.17408
+314,El Ghicha,الغيشة,59,El Ghicha,33.93015,2.1407
+310,Gueltat Sidi Saad,قلتة سيدي سعد,59,Gueltat Sidi Saad,34.2961,1.94667
+315,Hadj Mechri,الحاج المشري,59,Brida,33.95713,1.59921
+322,Oued M'Zi,وادي مزي,59,Oued Morra,33.92422,2.4369
+321,Oued Morra,وادي مرة,59,Oued Morra,34.16667,2.31667
+316,Sebgag,سبقاق,59,Aflou,34.02958,1.92798
+324,Sidi Bouzid,سيدي بوزيد,59,Aflou,34.34278,2.26139
+317,Taouiala,تاويالة,59,Brida,33.87186,1.8606
+515,Abdelkader Azil,عبد القادر عزيل,60,Djezzar,35.3667,5.1833
+542,Barika,بريكة,60,Barika,35.3972,5.3658
+514,Bitam,بيطام,60,Barika,35.0333,5.3
+543,Djezzar,الجزار,60,Djezzar,35.50956,5.26679
+555,M'Doukal,امدوكال,60,Barika,35.12166,5.18212
+556,Ouled Ammar,أولاد عمار,60,Djezzar,35.46226,5.15602
+529,Seggana,سقانة,60,Seggana,35.36556,5.575
+518,Tilatou,تيلاطو,60,Seggana,35.32922,5.79312
+718,Aïn Zaatout,عين زعطوط,61,El Kantara,35.14637,5.83737
+703,Branis,البرانيس,61,Djemourah,34.99338,5.775
+720,Djemourah,جمورة,61,Djemourah,35.06898,5.84486
+717,El Kantara,القنطرة,61,El Kantara,35.22311,5.70928
+719,El Outaya,الوطاية,61,El Outaya,35.03412,5.59517
+1202,Bir El Ater,بئر العاتر,62,Bir El Ater,34.74488,8.06
+1215,El Ogla El Melha,العقلة المالحة,62,Bir El Ater,35.12194,7.94022
+1228,Ferkane,فركان,62,Negrine,34.56233,7.41222
+1209,Negrine,نقرين,62,Negrine,34.48593,7.51931
+1332,El Aricha,العريشة,63,El Aricha,34.22259,-1.257
+1343,El Bouihi,البويهي,63,Sidi Djillali,34.41389,-1.68583
+1310,El Gor,القور,63,El Aricha,34.63797,-1.15296
+1341,Sidi Djillali,سيدي الجيلالي,63,Sidi Djillali,34.4609,-1.5664
+1440,Bougara,بوقرة,64,Hamadia,35.55335,1.96728
+1435,Hamadia,حمادية,64,Hamadia,35.45918,1.87316
+1429,Ksar Chellala,قصر الشلالة,64,Ksar Chellala,35.21222,2.3189
+1430,Rechaiga,الرشايقة,64,Hamadia,35.4081,1.9739
+1439,Serguine,سرقين,64,Ksar Chellala,35.25435,2.48567
+1409,Zmalet El Emir Abdelkader,زمالة الأمير عبد القادر,64,Ksar Chellala,34.89336,2.31
+1735,Aïn Fekka,عين فقة,65,Had Sahary,35.43333,3.58333
+1731,Aïn Ouessara,عين وسارة,65,Aïn Ouessara,35.45427,2.90444
+1732,Benhar,بنهار,65,Birine,35.48491,3.00944
+1708,Birine,البيرين,65,Birine,35.63374,3.2244
+1709,Bouira Lahdab,بويرة الأحدب,65,Had Sahary,35.24375,3.14397
+1711,El Khemis,الخميس,65,Sidi Ladjel,35.28893,2.59561
+1721,Guernini,قرنيني,65,Aïn Ouessara,35.1997,2.6829
+1720,Had Sahary,حد الصحاري,65,Had Sahary,35.35056,3.3609
+1733,Hassi Fedoul,حاسي فدول,65,Sidi Ladjel,35.43667,2.2142
+1719,Sidi Ladjel,سيدي لعجال,65,Sidi Ladjel,35.43805,2.5
+1734,Amourah,عمورة,66,Faïdh El Botma,34.35444,3.87083
+1729,Deldoul,دلدول,66,Messaad,34.20519,3.25311
+1707,Faïdh El Botma,فيض البطمة,66,Faïdh El Botma,34.52778,3.78194
+1718,Guettara,قطارة,66,Messaad,33.15861,4.68528
+1717,Messaad,مسعد,66,Messaad,34.15429,3.50309
+1724,Oum Laadham,أم العظام,66,Faïdh El Botma,33.72028,4.53056
+1706,Sed Rahal,سد رحال,66,Messaad,33.94833,3.23111
+1722,Selmana,سلمانة,66,Messaad,34.1644,3.56201
+2632,Aziz,عزيز,67,Aziz,35.81667,2.45
+2604,Aïn Boucif,عين بوسيف,67,Aïn Boucif,35.89123,3.1585
+2641,Aïn Ouksir,عين القصير,67,Chelalet El Adhaoura,35.81865,3.47056
+2625,Boghar,بوغار,67,Ouled Antar,35.91139,2.71667
+2610,Bouaiche,البواعيش,67,Chahbounia,35.55381,2.35851
+2651,Boughezoul,بوغزول,67,Chahbounia,35.70303,2.84317
+2638,Chahbounia,الشهبونية,67,Chahbounia,35.54472,2.60333
+2618,Chelalet El Adhaoura,شلالة العذاورة,67,Chelalet El Adhaoura,35.94,3.4139
+2640,Cheniguel,شنيقل,67,Chelalet El Adhaoura,35.92222,3.5667
+2608,Derrag,دراق,67,Aziz,35.90861,2.38778
+2657,El Ouinet,العوينات,67,Aïn Boucif,35.89329,3.03587
+2617,Kef Lakhdar,الكاف الأخضر,67,Aïn Boucif,35.92333,3.2875
+2635,Ksar El Boukhari,قصر البخاري,67,Ksar El Boukhari,35.88889,2.74905
+2649,M'Fatha,المفاتحة,67,Ksar El Boukhari,35.88318,2.93469
+2658,Ouled Antar,أولاد عنتر,67,Ouled Antar,35.99518,2.60231
+2622,Ouled Hellal,أولاد هلال,67,Ouled Antar,35.93701,2.49802
+2603,Ouled Maaref,أولاد معرف,67,Aïn Boucif,35.81561,3.03361
+2642,Oum El Djallil,أم الجليل,67,Aziz,35.8275,2.6239
+2664,Saneg,السانق,67,Ksar El Boukhari,35.8514,2.83907
+2631,Sidi Damed,سيدي دمد,67,Aïn Boucif,35.87064,3.25315
+2623,Tafraout,تافراوت,67,Chelalet El Adhaoura,35.97212,3.35279
+2841,Aïn El Meleh,عين الملح,68,Aïn El Meleh,34.84705,4.1635
+2844,Aïn Errich,عين الريش,68,Aïn El Meleh,34.68079,4.09696
+2837,Aïn Farès,عين فارس,68,Aïn El Meleh,34.70151,4.4289
+2824,Ben Srour,بن سرور,68,Ben Srour,35.04044,4.56338
+2835,Benzouh,بنزوه,68,Ouled Sidi Brahim,35.42403,4.02629
+2836,Bir Foda,بئر الفضة,68,Aïn El Meleh,34.82,3.89944
+2820,Bou Saada,بوسعادة,68,Bou Saada,35.21917,4.17402
+2847,Djebel Messaad,جبل مساعد,68,Djebel Messaad,34.99112,4.09249
+2827,El Hamel,الهامل,68,Bou Saada,35.1283,4.08333
+2826,El Houamed,الحوامد,68,Khoubana,35.21545,4.29922
+2807,Khoubana,الخبانة,68,Khoubana,35.31444,4.56694
+2808,M'Cif,امسيف,68,Khoubana,35.3281,4.8
+2842,Medjedel,امجدل,68,Medjedel,35.14671,3.67939
+2839,Menaâ,مناعة,68,Medjedel,35.14444,3.69444
+2834,Mouhamed Boudiaf,محمد بوضياف,68,Ben Srour,34.89417,4.42861
+2821,Ouled Sidi Brahim,أولاد سيدي إبراهيم,68,Ouled Sidi Brahim,35.29924,4.16962
+2825,Ouled Slimane,أولاد سليمان,68,Ben Srour,34.91609,4.73694
+2846,Oultem,ولتام,68,Bou Saada,35.11865,4.37436
+2822,Sidi Ameur,سيدي عامر,68,Sidi Ameur,35.367,3.9
+2838,Sidi M'Hamed,سيدي امحمد,68,Aïn El Meleh,34.73583,4.28583
+2843,Slim,سليم,68,Djebel Messaad,34.93889,3.73472
+2823,Tamsa,تامسة,68,Sidi Ameur,35.17361,3.92556
+2833,Zarzour,الزرزور,68,Ben Srour,35.08489,4.83418
+3209,Arbaouat,أربوات,69,El Abiodh Sidi Cheikh,33.08833,0.5823
+3208,Aïn El Orak,عين العراك,69,El Abiodh Sidi Cheikh,33.41006,0.73853
+3213,Boussemghoun,بوسمغون,69,Boussemghoun,32.8643,0.0201
+3214,Chellala,الشلالة,69,Chellala,33.03271,0.05868
+3207,El Abiodh Sidi Cheikh,الأبيض سيدي الشيخ,69,El Abiodh Sidi Cheikh,32.89861,0.54444
+3216,El Bnoud,البنود,69,El Abiodh Sidi Cheikh,32.31222,0.24444
+3219,El Meharra,المحرة,69,Chellala,33.31167,0.36444

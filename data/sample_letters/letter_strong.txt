@@ -1,0 +1,18 @@
+Madame, Monsieur,
+
+
+En analysant l'an dernier les données de fréquentation de la bibliothèque de ma faculté, j'ai découvert que les pics d'affluence n'avaient presque rien à voir avec le calendrier des examens, contrairement à ce que tout le monde pensait. Ce petit projet en Python et pandas, mené seule sur deux mois, m'a appris que la valeur d'une analyse tient autant à la qualité des données qu'aux modèles. C'est cette conviction qui me conduit à candidater en première année du Master Informatique de l'Université Claude Bernard Lyon 1.
+
+
+Ma licence à l'Université d'Oran Nord m'a donné des bases que je veux maintenant approfondir : algorithmique, bases de données (15/20) et programmation orientée objet. Mes moyennes ont progressé de 13,20 en L1 à 13,85 en L2. Mon stage d'un mois dans un bureau d'études m'a confrontée au nettoyage de données réelles, une tâche ingrate mais formatrice.
+
+
+Je vise votre master pour sa première année commune, qui me permettra de renforcer les fondamentaux avant de me spécialiser en science des données en deuxième année. Je compte aussi améliorer mon français académique : mon niveau actuel (B1) est un point que je travaille avec des cours hebdomadaires, avec l'objectif d'atteindre le niveau B2 avant juin 2027.
+
+
+À terme, je souhaite appliquer l'analyse de données à des problèmes de mobilité urbaine, un sujet très concret à Oran comme à Lyon.
+
+
+Je vous remercie de l'attention que vous porterez à ma candidature.
+
+Sara BELKACEM
