@@ -1,0 +1,73 @@
+{
+  "items": [
+    {
+      "agency_id": "ag-01",
+      "name": "Horizon Études",
+      "wilaya": "Sétif",
+      "trust_score": 86,
+      "signals_ok": 7,
+      "outcomes": "41 étudiants",
+      "full_file_dzd": 85000,
+      "flags": { "label": "Aucun", "tone": "success" }
+    },
+    {
+      "agency_id": "ag-02",
+      "name": "Atlas Campus",
+      "wilaya": "Sétif",
+      "trust_score": 74,
+      "signals_ok": 5,
+      "outcomes": "3 étudiants",
+      "full_file_dzd": 98000,
+      "flags": { "label": "1 confirmé", "tone": "warning" }
+    },
+    {
+      "agency_id": "ag-03",
+      "name": "Nour Conseil",
+      "wilaya": "BBA",
+      "trust_score": 71,
+      "signals_ok": 6,
+      "outcomes": "22 étudiants",
+      "full_file_dzd": 90000,
+      "flags": { "label": "Aucun", "tone": "success" }
+    },
+    {
+      "agency_id": "ag-04",
+      "name": "Sahel Orientation",
+      "wilaya": "Batna",
+      "trust_score": 68,
+      "signals_ok": 5,
+      "outcomes": "12 étudiants",
+      "full_file_dzd": 80000,
+      "flags": { "label": "Aucun", "tone": "success" }
+    },
+    {
+      "agency_id": "ag-05",
+      "name": "Études Plus",
+      "wilaya": "Alger",
+      "trust_score": 52,
+      "signals_ok": 4,
+      "outcomes": "8 étudiants",
+      "full_file_dzd": 120000,
+      "flags": { "label": "1 en attente", "tone": "brand" }
+    },
+    {
+      "agency_id": "ag-06",
+      "name": "Campus Express",
+      "wilaya": "Oran",
+      "trust_score": 38,
+      "signals_ok": 3,
+      "outcomes": "—",
+      "full_file_dzd": 70000,
+      "flags": { "label": "Masquée < 40", "tone": "neutral" }
+    }
+  ],
+  "red_flags": [
+    { "id": "f-1", "agency": "Études Plus", "quote": "« Visa garanti à 100 % »", "reason": "Visa garanti" },
+    {
+      "id": "f-2",
+      "agency": "Études Plus",
+      "quote": "« Inscription assurée dans toutes les universités »",
+      "reason": "Admission garantie"
+    }
+  ]
+}

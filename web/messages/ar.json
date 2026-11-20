@@ -1,0 +1,1040 @@
+{
+  "meta": {
+    "title": "مسار — طريقك للدراسة في الخارج",
+    "description": "ملف من سيرتك الذاتية، فرص حقيقية، التكلفة الكاملة بالدينار وكل المواعيد النهائية في مكان واحد."
+  },
+  "common": {
+    "close": "إغلاق",
+    "switchLanguage": "تغيير اللغة",
+    "mainNav": "التنقل الرئيسي",
+    "profile": "ملفي",
+    "logout": "تسجيل الخروج",
+    "openMenu": "فتح القائمة",
+    "searchProgrammes": "ابحث عن تكوين",
+    "notifications": "الإشعارات"
+  },
+  "nav": {
+    "section": "الطالب",
+    "dashboard": "لوحة التحكم",
+    "programmes": "التكوينات",
+    "compare": "المقارنة",
+    "file": "ملف الترشح",
+    "letter": "رسالة التحفيز",
+    "agencies": "الوكالات",
+    "plans": "العروض",
+    "profile": "الملف والبيانات",
+    "planStandard": "العرض القياسي",
+    "planPremium": "العرض المميز",
+    "planStandardHint": "افتح ميزة ترشيح الوكالات الموثوقة",
+    "planPremiumHint": "ميزة ترشيح الوكالات مفعّلة",
+    "seePlans": "عرض العروض",
+    "userSubtitle": "طالب · {wilaya}"
+  },
+  "landing": {
+    "nav": {
+      "how": "كيف يعمل",
+      "features": "المزايا",
+      "costs": "التكاليف",
+      "agencies": "الوكالات",
+      "plans": "العروض",
+      "start": "ابدأ"
+    },
+    "hero": {
+      "new": "جديد",
+      "pill": "للطلبة الجزائريين، من البكالوريا إلى مقعد في الخارج",
+      "title": "ادرس في الخارج بوضوح، لا بالصدفة.",
+      "subtitle": "ينشئ مسار ملفك من سيرتك الذاتية، يرتب التكوينات حسب فرصك الحقيقية، يعرض التكلفة الكاملة للسنة الأولى بالدينار، يفحص وثائقك ولا يدع أي أجل يفوتك.",
+      "emailPlaceholder": "بريدك الإلكتروني",
+      "cta": "أرسل لي الرمز",
+      "t1": "مجاني للبدء",
+      "t2": "مطابق للقانون 18-07",
+      "t3": "ترتيب حسب الملاءمة، لا بالإعلانات",
+      "chipAi": "ملف مملوء من سيرتك في 18 ثانية",
+      "bestMatch": "أفضل اختيار لك",
+      "highChance": "فرصة عالية",
+      "average": "المعدل",
+      "language": "اللغة",
+      "budget": "الميزانية",
+      "firstYear": "تكلفة السنة الأولى",
+      "fits": "ضمن ميزانيتك",
+      "reminder": "تذكير بالأجل",
+      "reminderSub": "أُرسل بريد · بقي 14 يومًا",
+      "strip": "تكوينات يتم التحقق منها أسبوعيًا في"
+    },
+    "countries": {
+      "FR": "فرنسا",
+      "DE": "ألمانيا",
+      "BE": "بلجيكا",
+      "IT": "إيطاليا",
+      "ES": "إسبانيا"
+    },
+    "features": {
+      "badge": "المزايا",
+      "title": "كل ما تحتاجه بين البكالوريا و<hl>مقعدك في الخارج</hl>",
+      "sub": "ست أدوات تجيب عن أسئلة العائلات الأولى: هل نستطيع تحمّل التكلفة، أين لدي فرصة، وما الذي ينقصني؟",
+      "profile": {
+        "title": "ملف ذكي من سيرتك الذاتية",
+        "text": "حمّل سيرة ذاتية أو كشف نقاط البكالوريا. كل حقل يبيّن مصدره — وتؤكد قبل أي حفظ."
+      },
+      "chances": {
+        "title": "فرص حقيقية",
+        "text": "درجة ملاءمة من 0 إلى 100 وتصنيف واضح، مع الأسباب بلغة بسيطة."
+      },
+      "cost": {
+        "title": "التكلفة الكاملة بالدينار",
+        "text": "الدراسة، التأشيرة، الطيران، السكن، المعيشة والتأمين — ثمانية بنود، ثلاثة سيناريوهات، وسعر صرف محدّث."
+      },
+      "documents": {
+        "title": "فحص الوثائق",
+        "text": "اكتشاف اختلاف الأسماء وتواريخ الانتهاء قبل دفع أي رسوم رسمية."
+      },
+      "letter": {
+        "title": "ملاحظات على رسالتك، لا إعادة كتابتها",
+        "text": "درجات على أربعة معايير وأسئلة مرتبطة بجملك أنت."
+      },
+      "deadlines": {
+        "title": "مواعيد تراسلك بنفسها",
+        "text": "تنبيهات قبل 14 و7 و2 يوم من كل أجل تتابعه.",
+        "d14": "ي−14",
+        "d7": "ي−7",
+        "d2": "ي−2",
+        "sent": "أُرسل البريد",
+        "scheduled": "مجدول"
+      }
+    },
+    "how": {
+      "badge": "كيف يعمل",
+      "title": "من السيرة الذاتية إلى ملف مُرسل في <hl>أربع خطوات</hl>",
+      "sub": "حوالي ثلاث دقائق للوصول إلى ملف مؤكد، ثم خطوة واحدة واضحة في كل مرة.",
+      "step": "الخطوة {n}",
+      "s1": {
+        "title": "حمّل سيرتك الذاتية",
+        "text": "يستخرج الذكاء الاصطناعي بكالوريتك ومعدلاتك ولغاتك. وتؤكد كل حقل."
+      },
+      "s2": {
+        "title": "اطّلع على تكويناتك",
+        "text": "تكوينات مرتبة حسب الملاءمة مع فرص حقيقية وأسبابها."
+      },
+      "s3": {
+        "title": "اعرف التكلفة الحقيقية",
+        "text": "مبلغ سنوي واحد بالدينار، مع المصادر وتاريخ سعر الصرف."
+      },
+      "s4": {
+        "title": "حضّر وترشّح",
+        "text": "قائمة الوثائق، فحصها، ملاحظات على الرسالة وتذكيرات بالبريد."
+      }
+    },
+    "trust": {
+      "badge": "المميز · ترشيح الوكالات",
+      "title": "اختر وكالة بالأدلة، لا بالكلام المتداول.",
+      "text": "تحصل كل وكالة على درجة ثقة من إشارات موثقة: السجل التجاري، المكتب، العقد المكتوب، سياسة الاسترداد، الأسعار المنشورة والنتائج الحقيقية. لا أحد يدفع ليُرتَّب أعلى.",
+      "s1n": "7",
+      "s1": "إشارات ثقة موثقة لكل وكالة",
+      "s2n": "≥ 5",
+      "s2": "طلاب على الأقل قبل عرض نسبة النجاح",
+      "s3n": "0 دج",
+      "s3": "للترتيب المدفوع — أبدًا"
+    },
+    "plans": {
+      "badge": "العروض",
+      "title": "<hl>دفعة واحدة</hl> لكل مشروع دراسي",
+      "sub": "بدون اشتراك. ابدأ مجانًا ولا تنتقل لعرض أعلى إلا عند الحاجة.",
+      "oneTime": "دفعة واحدة",
+      "note": "الأسعار تقريبية بينما نتحقق منها مع الطلبة. لا يوجد دفع في هذه النسخة — يفعّل فريق مسار العروض.",
+      "free": {
+        "name": "مجاني",
+        "tag": "للاكتشاف",
+        "f1": "ملف من سيرتك الذاتية",
+        "f2": "أفضل 3 تكوينات",
+        "f3": "تكلفة تكوين واحد",
+        "cta": "ابدأ مجانًا"
+      },
+      "standard": {
+        "name": "قياسي",
+        "tag": "الأكثر اختيارًا",
+        "f1": "كل التكوينات، التصفية، المقارنة",
+        "f2": "التكلفة الكاملة، 3 سيناريوهات",
+        "f3": "فحص الوثائق ومراجعة الرسالة",
+        "f4": "تذكير بالمواعيد",
+        "cta": "اختر القياسي"
+      },
+      "premium": {
+        "name": "مميز",
+        "tag": "للمرور عبر وكالة",
+        "f1": "كل مزايا القياسي",
+        "f2": "ترشيح وكالات موثوقة",
+        "f3": "درجة الثقة والسعر مقارنة بالمتوسط",
+        "f4": "قارن الوكالات واطّلع على معلوماتها",
+        "cta": "اختر المميز"
+      }
+    },
+    "final": {
+      "title": "مقعدك في الخارج يبدأ بتحميل واحد.",
+      "sub": "مجاني للبدء. متوفر بالعربية والفرنسية.",
+      "cta": "حمّل سيرتي الذاتية",
+      "secondary": "شاهد كيف يعمل"
+    },
+    "footer": {
+      "tagline": "نرافق الطلبة الجزائريين من البكالوريا إلى جامعة في الخارج.",
+      "copy": "© 2026 مسار · بيانات عرض وهمية",
+      "product": "المنتج",
+      "company": "مسار",
+      "about": "من نحن",
+      "contact": "اتصل بنا",
+      "privacy": "حماية البيانات (القانون 18-07)",
+      "language": "اللغة"
+    }
+  },
+  "auth": {
+    "panel": {
+      "title": "طريقك للدراسة في الخارج، بكل وضوح.",
+      "text": "ملف من سيرتك الذاتية، فرص حقيقية، التكلفة الكاملة بالدينار وكل المواعيد — في مكان واحد.",
+      "s1": "لملء ملفك",
+      "s2": "درجة ملاءمة مشروحة",
+      "s3": "دج للسنة الأولى",
+      "law": "بياناتك محمية بموجب القانون 18-07"
+    },
+    "backHome": "العودة للرئيسية",
+    "footer": "© 2026 مسار · بيانات عرض وهمية",
+    "signin": {
+      "badge": "بدون كلمة مرور",
+      "title": "مرحبًا بك في مسار",
+      "subtitle": "سجّل الدخول أو أنشئ حسابك ببريدك الإلكتروني. سنرسل لك رمزًا من 6 أرقام.",
+      "email": "البريد الإلكتروني",
+      "error": "أدخل بريدًا إلكترونيًا صحيحًا.",
+      "sending": "جارٍ الإرسال…",
+      "cta": "أرسل لي الرمز",
+      "or": "أو",
+      "admin": "المتابعة كمسؤول المنصة",
+      "terms": "بالمتابعة، أنت توافق على الشروط ومعالجة بياناتك وفق القانون 18-07."
+    },
+    "verify": {
+      "change": "تغيير البريد",
+      "title": "تحقق من بريدك",
+      "subtitle": "أدخل الرمز المكوّن من 6 أرقام المرسل إلى",
+      "digit": "الرقم {n}",
+      "error": "الرمز ناقص أو غير صحيح.",
+      "resendIn": "إعادة الإرسال بعد {s} · صالح لمدة 10 دقائق",
+      "resend": "إعادة إرسال الرمز",
+      "cta": "تحقق وتابع"
+    }
+  },
+  "onboarding": {
+    "saveExit": "احفظ واخرج",
+    "stepOf": "الخطوة {step} من {total}",
+    "back": "رجوع",
+    "continue": "متابعة",
+    "steps": {
+      "about": "معلوماتك",
+      "upload": "وثائقك",
+      "review": "المراجعة",
+      "questions": "معلومات ناقصة"
+    },
+    "about": {
+      "title": "عرّفنا بنفسك",
+      "subtitle": "اكتب اسمك تمامًا كما هو في جواز سفرك — سنقارنه لاحقًا بوثائقك.",
+      "fullName": "الاسم الكامل (كما في الجواز)",
+      "dob": "تاريخ الميلاد",
+      "wilaya": "الولاية",
+      "commune": "البلدية",
+      "language": "لغة الواجهة",
+      "consentData": "أوافق على معالجة بياناتي الشخصية (القانون 18-07).",
+      "consentAi": "أسمح للذكاء الاصطناعي بقراءة ملفاتي لملء ملفي تلقائيًا.",
+      "required": "إلزامي"
+    },
+    "upload": {
+      "title": "وداعًا للكتابة اليدوية",
+      "subtitle": "حمّل سيرتك الذاتية وسيملأ الذكاء الاصطناعي ملفك الدراسي. تراجع كل حقل قبل أي حفظ.",
+      "uploaded": "{size} ميغابايت · تم التحميل",
+      "reading": "الذكاء الاصطناعي يقرأ سيرتك…",
+      "transcript": {
+        "title": "لا تملك سيرة ذاتية؟ استعمل كشف نقاط البكالوريا",
+        "text": "السنة والشعبة والمعدل"
+      },
+      "manual": {
+        "title": "املأ يدويًا",
+        "text": "حوالي 3 دقائق"
+      },
+      "errorType": "صيغة غير مقبولة. استعمل PDF أو DOCX أو صورة.",
+      "errorSize": "الملف كبير جدًا (10 ميغابايت كحد أقصى).",
+      "drop": "ضع سيرتك الذاتية هنا",
+      "dropHint": "أو اضغط للتصفح · PDF أو DOCX أو صورة · حتى 10 ميغابايت"
+    },
+    "review": {
+      "title": "راجع ما وجده الذكاء الاصطناعي",
+      "subtitle": "كل حقل يبيّن مصدره. أكّد أو عدّل أو أكمل الناقص.",
+      "cta": "أكمل {n} حقول ناقصة",
+      "completeness": "اكتمال الملف",
+      "confirmed": "{n} من {total} مؤكدة",
+      "fields": {
+        "bac_year": "سنة البكالوريا",
+        "bac_stream": "شعبة البكالوريا",
+        "bac_avg": "معدل البكالوريا",
+        "lang_fr": "مستوى الفرنسية",
+        "budget_dzd": "الميزانية السنوية",
+        "target_countries": "البلدان المستهدفة"
+      },
+      "status": {
+        "extracted": "مستخرج",
+        "to_confirm": "للتأكيد",
+        "missing": "ناقص",
+        "confirmed": "مؤكد"
+      },
+      "edit": "تعديل",
+      "fromCv": "من سيرتك:"
+    },
+    "questions": {
+      "title": "ما هي ميزانيتك السنوية للدراسة في الخارج؟",
+      "subtitle": "احسب مساهمة عائلتك أيضًا. نقارنها بالتكلفة الكاملة للسنة الأولى لكل تكوين.",
+      "cta": "أكّد ملفي واعرض تكويناتي",
+      "progress": "السؤال {n} من {total} · ثم: البلدان المستهدفة",
+      "unit": "دج / سنة",
+      "quickPicks": "اختيارات سريعة",
+      "guarantor": "لدي كفيل مالي",
+      "guarantorHint": "مطلوب لإثبات الموارد في ملف التأشيرة"
+    }
+  },
+  "dashboard": {
+    "greeting": "صباح الخير، {name}",
+    "subtitle": "تتابع {n} تكوينات · أقرب أجل بعد {days} يومًا",
+    "nextStep": "خطوتك التالية",
+    "openFile": "افتح ملف الترشح",
+    "stats": {
+      "matches": "تكوينات مناسبة",
+      "daysValue": "{n} يومًا",
+      "deadline": "قبل أقرب أجل",
+      "cost": "أقل تكلفة للسنة الأولى",
+      "alertsValue": "{n} تنبيهات",
+      "alerts": "مجدولة هذا الشهر"
+    },
+    "profile": {
+      "title": "الملف مؤكد",
+      "sub": "100% · حُذف ملف السيرة الذاتية",
+      "bac": "البكالوريا",
+      "languages": "اللغات",
+      "budget": "الميزانية",
+      "edit": "تعديل الملف"
+    },
+    "deadlines": {
+      "alerts": "تنبيهات بالبريد ي−14 · ي−7 · ي−2",
+      "title": "المواعيد القادمة",
+      "ready": "الملف جاهز بنسبة {n}%"
+    },
+    "status": {
+      "not_started": "لم يبدأ",
+      "preparing": "قيد التحضير",
+      "submitted": "أُرسل",
+      "accepted": "مقبول",
+      "refused": "مرفوض"
+    },
+    "matches": {
+      "all": "عرض الكل",
+      "title": "أفضل التكوينات"
+    },
+    "agency": {
+      "title": "تفضّل المرور عبر وكالة؟",
+      "text": "{n} وكالات موثوقة تغطي فرنسا من سطيف. قارن الثقة والسعر والنتائج الحقيقية.",
+      "cta": "معاينة الوكالات"
+    }
+  },
+  "programmes": {
+    "title": "تكويناتك",
+    "subtitle": "{n} نتيجة · مرتبة حسب الملاءمة، لا بالإعلانات",
+    "country": "البلد",
+    "all": "الكل",
+    "countries": {
+      "FR": "فرنسا",
+      "DE": "ألمانيا",
+      "BE": "بلجيكا"
+    },
+    "sortScore": "الترتيب: درجة الملاءمة",
+    "locked": "{n} تكوينات أخرى مع العرض القياسي.",
+    "chance": {
+      "high": "فرصة عالية",
+      "medium": "فرصة متوسطة",
+      "low": "فرصة ضعيفة"
+    },
+    "perYear": "{cost} / سنة",
+    "why": "لماذا هذا الاختيار؟",
+    "compare": "قارن",
+    "details": "التكلفة والتفاصيل",
+    "filters": {
+      "title": "التصفية",
+      "country": "البلد",
+      "language": "لغة التدريس",
+      "chance": "الفرصة",
+      "maxCost": "أقصى تكلفة للسنة الأولى",
+      "countryOptions": {
+        "FR": "فرنسا",
+        "DE": "ألمانيا",
+        "BE": "بلجيكا"
+      },
+      "languageOptions": {
+        "fr": "الفرنسية",
+        "en": "الإنجليزية",
+        "de": "الألمانية"
+      },
+      "chanceOptions": {
+        "high": "عالية",
+        "medium": "متوسطة",
+        "low": "ضعيفة"
+      }
+    },
+    "tray": {
+      "selected": "{n} تكوينات مختارة",
+      "cta": "قارن الآن"
+    }
+  },
+  "cost": {
+    "subtitle": "{institution} · {city} · آخر أجل {deadline} · مصدر تم التحقق منه في {verified}",
+    "back": "العودة للتكوينات",
+    "breakdown": "تفاصيل التكلفة",
+    "cols": {
+      "item": "البند",
+      "source": "المصدر"
+    },
+    "aiEstimate": "تقدير ذكي",
+    "fit": "الملاءمة {n} / 100",
+    "chance": {
+      "high": "فرصة عالية",
+      "medium": "فرصة متوسطة",
+      "low": "فرصة ضعيفة"
+    },
+    "components": {
+      "average": "المعدل",
+      "language": "اللغة",
+      "budget": "الميزانية",
+      "field": "المجال"
+    },
+    "fx": "خدمة سعر الصرف · تحديث اليوم على الساعة {time}. السكن والتأمين تقديرات ذكية من مواقع موثوقة، تُحدَّث شهريًا.",
+    "proofTitle": "إثبات الموارد",
+    "proofText": "{amount} € شهريًا للتأشيرة · المصدر: {source}",
+    "follow": "تابع هذا التكوين",
+    "startFile": "ابدأ ملفي",
+    "compare": "قارن مع غيره",
+    "totalLabel": "إجمالي السنة الأولى · سيناريو {scenario}",
+    "scenarios": {
+      "budget": "اقتصادي",
+      "standard": "قياسي",
+      "comfortable": "مريح"
+    },
+    "ofBudget": "{n}% من ميزانيتك ({budget} م دج)",
+    "afford": {
+      "ok": "في المتناول",
+      "tight": "على الحد",
+      "over": "فوق الميزانية"
+    },
+    "scenario": "السيناريو",
+    "overAlert": "التكلفة تتجاوز ميزانيتك. إليك ثلاثة تكوينات أرخص بفرصة متوسطة على الأقل."
+  },
+  "compare": {
+    "title": "مقارنة التكوينات",
+    "subtitle": "حتى 3 جنبًا إلى جنب · نفس القواعد لكل تكوين",
+    "add": "أضف تكوينًا",
+    "criteria": "المعايير",
+    "remove": "إزالة",
+    "best": "الأكثر ملاءمة",
+    "rows": {
+      "score": "درجة الملاءمة",
+      "chance": "الفرصة",
+      "cost": "تكلفة السنة الأولى",
+      "tuition": "رسوم الدراسة",
+      "required": "اللغة المطلوبة",
+      "level": "مستواك",
+      "minAvg": "المعدل الأدنى",
+      "deadline": "آخر أجل",
+      "housing": "السكن (شهريًا)"
+    },
+    "chance": {
+      "high": "فرصة عالية",
+      "medium": "فرصة متوسطة",
+      "low": "فرصة ضعيفة"
+    },
+    "meets": "مطابق",
+    "below": "أقل بمستوى",
+    "viewCost": "عرض التكلفة",
+    "follow": "تابع",
+    "note": "لا يتأثر الترتيب أبدًا بأي مصلحة تجارية. تعتمد الدرجات على ملفك المؤكد وبنفس الأوزان لكل تكوين."
+  },
+  "dialogs": {
+    "upload": {
+      "title": "تحميل وثيقة",
+      "type": "نوع الوثيقة",
+      "types": {
+        "transcript": "كشف نقاط البكالوريا",
+        "passport": "جواز السفر",
+        "tcf": "شهادة TCF"
+      },
+      "drop": "ضع الملف أو اضغط للتصفح",
+      "hint": "PDF أو صورة · حتى 10 ميغابايت · فحص في حوالي 30 ثانية",
+      "checks": "نتحقق من الاسم وتاريخ الميلاد وتاريخ الانتهاء مقارنة بملفك ووثائقك الأخرى.",
+      "cancel": "إلغاء",
+      "submit": "حمّل وافحص"
+    },
+    "preview": {
+      "title": "شهادة البكالوريا",
+      "signed": "bac_certificate.pdf · مفتوح عبر رابط موقّع لمدة 10 دقائق",
+      "replace": "استبدال الملف",
+      "close": "إغلاق"
+    },
+    "translation": {
+      "title": "الترجمات المعتمدة",
+      "text": "تطلب Campus France وثائق بالفرنسية. يجب ترجمة كشف النقاط وشهادة البكالوريا بالعربية لدى مترجم معتمد قبل الإرسال.",
+      "i1": "ترجمة كشف نقاط البكالوريا",
+      "i2": "ترجمة شهادة البكالوريا",
+      "i3": "الاحتفاظ بالأصول مع الترجمات",
+      "ok": "فهمت"
+    },
+    "contact": {
+      "office": "المكتب",
+      "email": "البريد الإلكتروني",
+      "hours": "أوقات العمل",
+      "fullFile": "ملف كامل",
+      "cta": "معلومات الاتصال",
+      "verified": "موثوقة · الثقة {n}/100",
+      "note": "القرار لك. لا يأخذ مسار أي عمولة ويسجّل أنك اطّلعت على هذه المعلومات.",
+      "close": "إغلاق",
+      "copy": "نسخ المعلومات"
+    },
+    "delete": {
+      "title": "حذف حسابك؟",
+      "trigger": "حذف حسابي",
+      "text": "يحذف هذا ملفك ووثائقك في الخزنة ورسائلك وكل تذكيرات المواعيد. لا يمكن التراجع عن ذلك.",
+      "keep": "الإبقاء على حسابي",
+      "confirm": "حذف نهائي"
+    },
+    "export": {
+      "title": "تنزيل بياناتي",
+      "trigger": "تنزيل بياناتي",
+      "text": "نحضّر نسخة من ملفك ووثائقك ورسائلك. ستتلقى رابط التنزيل على {email} خلال 5 دقائق.",
+      "done": "تم"
+    }
+  },
+  "file": {
+    "title": "ملف الترشح",
+    "subtitle": "{program} · آخر أجل {deadline} (بعد {days} يومًا)",
+    "changeProgramme": "تغيير التكوين",
+    "mismatchTitle": "اختلاف في كتابة الاسم",
+    "uploadCorrected": "حمّل الكشف المصحّح",
+    "checklistTitle": "قائمة الوثائق · فرنسا · ليسانس · {procedure}",
+    "accepted": "{n} من {total} مقبولة",
+    "status": {
+      "issue": "مشكلة",
+      "accepted": "مقبول",
+      "reviewed": "تمت المراجعة",
+      "missing": "للتحميل",
+      "reminder": "تذكير",
+      "checking": "جارٍ الفحص…"
+    },
+    "replace": "استبدال",
+    "upload": "تحميل",
+    "openReview": "فتح المراجعة",
+    "learnMore": "اعرف المزيد",
+    "view": "عرض",
+    "preview": {
+      "name": "الاسم",
+      "birth": "تاريخ الميلاد",
+      "bac": "سنة وشعبة البكالوريا"
+    },
+    "readiness": "درجة الجاهزية",
+    "readinessHint": "صحّح مشكلتين وحمّل وثيقة واحدة لتصل إلى 100% قبل الأجل.",
+    "vault": "خزنة الوثائق",
+    "private": "خاص",
+    "vaultNote": "الملفات خاصة ولا تُفتح إلا عبر روابط موقّعة لمدة 10 دقائق. يُسجَّل كل وصول.",
+    "reviewLetter": "مراجعة رسالة التحفيز"
+  },
+  "letter": {
+    "title": "مراجعة رسالة التحفيز",
+    "subtitle": "{program} · النسخة {version} · بقيت {left} مراجعات من {max} لهذا التكوين",
+    "newVersion": "حمّل نسخة جديدة",
+    "yourText": "نصك أنت — لا يُعاد كتابته أبدًا",
+    "total": "المجموع {n} / 100",
+    "delta": "+{n} منذ النسخة السابقة",
+    "dims": {
+      "clarity": "الوضوح",
+      "consistency": "الانسجام",
+      "specificity": "الدقة",
+      "language": "اللغة"
+    },
+    "noRewrite": "لا نعيد كتابة رسالتك أبدًا — تبقى أنت كاتبها.",
+    "backToFile": "العودة لملفي"
+  },
+  "plans": {
+    "title": "العروض",
+    "subtitle": "دفعة واحدة لكل مشروع دراسي · بدون اشتراك · يفعّلها فريق مسار",
+    "names": {
+      "free": "مجاني",
+      "standard": "قياسي",
+      "premium": "مميز"
+    },
+    "yourPlan": "عرضك",
+    "agencyPath": "للمرور عبر وكالة",
+    "oneTime": "دفعة واحدة",
+    "features": {
+      "cv_profile": "ملف من سيرتك الذاتية",
+      "top3": "أفضل 3 تكوينات",
+      "cost1": "تكلفة تكوين واحد",
+      "all_matches": "كل التكوينات، التصفية، المقارنة",
+      "full_cost": "التكلفة الكاملة، 3 سيناريوهات",
+      "doc_letter": "فحص الوثائق ومراجعة الرسالة",
+      "deadline_emails": "تذكير بالمواعيد عبر البريد",
+      "everything_standard": "كل مزايا القياسي",
+      "agency_recommender": "ترشيح وكالات موثوقة",
+      "trust_price": "درجة الثقة والسعر مقارنة بالمتوسط",
+      "compare_contacts": "قارن الوكالات واطّلع على معلوماتها"
+    },
+    "current": "العرض الحالي",
+    "included": "مشمول",
+    "requestDemo": "اطلب {plan} · عرض تجريبي: فوري",
+    "request": "اطلب {plan}",
+    "note": "لا يوجد دفع في هذه النسخة. يُسجَّل طلبك ويفعّل المسؤول عرضك؛ في الوضع التجريبي يتم التفعيل فورًا. الأسعار تقريبية.",
+    "resetDemo": "العودة إلى القياسي (تجريبي)"
+  },
+  "agencies": {
+    "title": "وكالات موثوقة",
+    "subtitle": "مرتبة بالأدلة: الثقة، السعر، النتائج والمسافة",
+    "subtitlePremium": "ترتيب شخصي لفرنسا · ملف كامل · من سطيف",
+    "filters": "التصفية",
+    "chips": {
+      "france": "فرنسا",
+      "fullFile": "ملف كامل",
+      "near": "سطيف · 150 كم",
+      "lowTrust": "إظهار الثقة < 40 ({n})"
+    },
+    "rank": "رقم {n} لك · درجة الثقة {score}/100",
+    "compare": "قارن",
+    "contacts": "معلومات الاتصال",
+    "signals": "إشارات الثقة",
+    "signalNames": {
+      "rc_verified": "السجل التجاري",
+      "physical_office": "مكتب فعلي",
+      "written_contract": "عقد مكتوب",
+      "refund_policy": "الاسترداد",
+      "published_prices": "أسعار منشورة",
+      "verified_outcomes": "نتائج موثقة",
+      "no_misleading_ads": "لا إعلانات مضللة"
+    },
+    "vsMedian": "{n}% مقارنة بالمتوسط",
+    "price": "السعر، ملف كامل",
+    "distance": "المسافة",
+    "success": "{pct}% · {n} طالبًا",
+    "successHidden": "غير معروض · {n} طلاب",
+    "successLabel": "نسبة النجاح المعدّلة",
+    "warning": "تنبيه: {label} · أكّده فريق مسار",
+    "how": "كيف نرتّب",
+    "weights": {
+      "trust": "الثقة",
+      "results": "النتائج",
+      "price": "السعر",
+      "distance": "المسافة"
+    },
+    "howNote": "لا تدفع أي وكالة لتُرتَّب أعلى. لا تظهر نسب النجاح إلا ابتداءً من 5 طلاب موثقين.",
+    "locked": {
+      "title": "{n} وكالات موثوقة",
+      "text": "تغطي فرنسا من سطيف. يعرض العرض المميز درجة ثقتها بالأدلة، وسعرها مقارنة بمتوسط السوق، ونسب نجاحها الحقيقية.",
+      "cta": "انتقل إلى المميز",
+      "hint": "ميزانيتك تسمح بالمرور عبر وكالة"
+    },
+    "compareTitle": "مقارنة الوكالات",
+    "compareSubtitle": "جنبًا إلى جنب · نفس قواعد الإثبات لكل وكالة · القرار لك",
+    "backRanking": "العودة للترتيب",
+    "criteria": "المعايير",
+    "bestForYou": "الأنسب لك",
+    "trust": "درجة الثقة",
+    "verified": "موثق",
+    "notVerified": "غير موثق",
+    "median": "مقارنة بمتوسط السوق",
+    "warnings": "التنبيهات",
+    "none": "لا شيء"
+  },
+  "profile": {
+    "title": "الملف والبيانات",
+    "subtitle": "ملفك المؤكد وتذكيراتك وحقوقك على بياناتك (القانون 18-07)",
+    "fields": {
+      "fullName": "الاسم الكامل",
+      "dob": "تاريخ الميلاد",
+      "place": "الولاية · البلدية",
+      "bac": "البكالوريا",
+      "languages": "اللغات",
+      "languagesValue": "الفرنسية {fr} · الإنجليزية {en}",
+      "budget": "الميزانية",
+      "budgetValue": "{amount} دج / سنة · كفيل: نعم",
+      "targets": "الأهداف"
+    },
+    "profileTitle": "الملف الدراسي والشخصي",
+    "recheck": "إعادة الفحص بسيرة ذاتية جديدة",
+    "confirmed": "مؤكد",
+    "emailsTitle": "تذكيرات البريد · ي−14 · ي−7 · ي−2",
+    "mute": "تذكيرات {name}",
+    "plan": {
+      "free": "العرض المجاني",
+      "standard": "العرض القياسي",
+      "premium": "العرض المميز"
+    },
+    "planSince": "مفعّل منذ {date} · دفعة واحدة",
+    "changePlan": "تغيير العرض",
+    "rightsTitle": "حقوقك على بياناتك",
+    "cvDeleted": "حُذفت سيرتك الذاتية بعد التأكيد. تبقى وثائقك في خزنتك الخاصة حتى تحذفها.",
+    "cvKept": "ستُحذف سيرتك الذاتية فور تأكيد ملفك.",
+    "consents": {
+      "data_processing": "معالجة البيانات (القانون 18-07)",
+      "cv_ai": "قراءة الذكاء الاصطناعي للملفات"
+    },
+    "granted": "ممنوح"
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "import": "Import hebdomadaire",
+      "programmes": "Formations",
+      "costs": "Coûts et change",
+      "checklists": "Listes de pièces",
+      "matching": "Matching",
+      "agencies": "Agences",
+      "students": "Étudiants et offres",
+      "audit": "Audit et tâches",
+      "role": "Administratrice"
+    },
+    "dialogs": {
+      "saved": {
+        "title": "Modification enregistrée",
+        "text": "Votre modification est visible par les étudiants et inscrite au journal d'audit avec l'ancienne et la nouvelle valeur.",
+        "audit": "Voir le journal",
+        "done": "Terminé"
+      },
+      "program": {
+        "title": "Formation · Licence Mathématiques",
+        "institution": "Établissement",
+        "city": "Ville · pays",
+        "titleField": "Intitulé",
+        "level": "Niveau",
+        "language": "Langue d'enseignement",
+        "langLevel": "Niveau de langue requis",
+        "minAvg": "Moyenne minimale",
+        "streams": "Filières du bac éligibles",
+        "tuition": "Scolarité (EUR / an)",
+        "fee": "Frais de dossier (EUR)",
+        "deadline": "Date limite",
+        "intake": "Rentrée",
+        "source": "URL de la source",
+        "verified": "Vérifiée le",
+        "mandatory": "La source et la date de vérification sont obligatoires",
+        "archive": "Archiver",
+        "draft": "Enregistrer le brouillon",
+        "publish": "Publier"
+      },
+      "cost": {
+        "title": "Corriger le coût · {city}",
+        "housing": "Logement, standard (EUR / mois)",
+        "note": "Source ou note",
+        "verifiedNote": "Enregistré comme « vérifié admin ». Le rafraîchissement mensuel par IA ne l'écrasera jamais.",
+        "cancel": "Annuler",
+        "save": "Enregistrer la correction"
+      },
+      "sources": {
+        "title": "Liste blanche des sources",
+        "add": "Ajouter un domaine",
+        "done": "Terminé"
+      }
+    },
+    "dashboard": {
+      "greeting": "Bonjour, Nadia",
+      "subtitle": "{date}",
+      "import": "Importer les offres de la semaine",
+      "kpi": {
+        "signups": "Inscriptions",
+        "signupsWeek": "+{n} cette semaine",
+        "completion": "Profils complétés",
+        "completionTarget": "Objectif 80 %",
+        "extraction": "Extraction réussie",
+        "extractionSample": "10 CV d'exemple",
+        "freshness": "Fraîcheur du catalogue",
+        "freshnessHint": "vérifiées < 7 jours",
+        "ai": "Dépense IA du jour",
+        "aiCap": "sur {cap} DZD de plafond"
+      },
+      "weekly": {
+        "title": "À traiter cette semaine",
+        "sub": "Dates limites sous 30 jours d'abord, puis formations non vérifiées depuis 7 jours",
+        "catalogue": "Ouvrir le catalogue",
+        "cols": {
+          "programme": "Formation",
+          "country": "Pays",
+          "deadline": "Date limite",
+          "verified": "Vérifiée",
+          "status": "Statut"
+        },
+        "deadlineValue": "{date} · {n} j"
+      },
+      "countries": {
+        "FR": "France",
+        "DE": "Allemagne",
+        "BE": "Belgique",
+        "IT": "Italie"
+      },
+      "status": {
+        "published": "Publiée",
+        "draft": "Brouillon",
+        "archived": "Archivée",
+        "deadline_soon": "Limite proche",
+        "verify_now": "À vérifier",
+        "needs_verification": "Vérification requise",
+        "draft_error": "Brouillon · erreur"
+      },
+      "fx": {
+        "label": "Taux de change · EUR → DZD",
+        "source": "Référence officielle · API · aujourd'hui {time}",
+        "override": "Saisie manuelle"
+      },
+      "readiness": {
+        "title": "État du système",
+        "count": "{n} / {total} prêts"
+      },
+      "jobs": {
+        "title": "Tâches récentes",
+        "all": "Tout voir",
+        "status": {
+          "done": "Terminé",
+          "thin": "Peu de données",
+          "review": "À relire",
+          "queued": "En file",
+          "failed": "Échec",
+          "running": "En cours"
+        }
+      }
+    },
+    "import": {
+      "breadcrumb": "Fil d'Ariane",
+      "crumb": "Import hebdomadaire",
+      "title": "Relire les formations extraites",
+      "subtitle": "Rien n'est publié tant que vous n'avez pas sélectionné les lignes et cliqué sur Publier.",
+      "rerun": "Relancer l'extraction",
+      "steps": {
+        "upload": "Import",
+        "extract": "Extraction IA",
+        "review": "Relecture",
+        "publish": "Publication"
+      },
+      "summary": {
+        "rows": "{n} lignes trouvées",
+        "new": "{n} nouvelles",
+        "update": "{n} mises à jour",
+        "errors": "{n} avec erreurs",
+        "accuracy": "{type} · colonnes associées par l'IA · {n} % des champs corrects"
+      },
+      "cols": {
+        "action": "Action",
+        "institution": "Établissement",
+        "programme": "Formation",
+        "level": "Niveau",
+        "lang": "Langue",
+        "minAvg": "Moy. min.",
+        "tuition": "Scolarité €",
+        "deadline": "Date limite",
+        "source": "Source",
+        "validation": "Validation"
+      },
+      "actions": {
+        "new": "Nouvelle",
+        "update": "Mise à jour",
+        "skip": "Ignorer"
+      },
+      "row": "ligne {n}",
+      "publishBar": {
+        "title": "{n} lignes sélectionnées · {ready} prêtes au total",
+        "text": "La publication fixe verified_at = maintenant. Nouvelles villes ({cities}) : la recherche de coûts IA démarrera automatiquement.",
+        "draft": "Enregistrer le brouillon",
+        "publish": "Publier les lignes sélectionnées"
+      }
+    },
+    "programmes": {
+      "title": "Formations",
+      "subtitle": "{published} publiées · {verify} à vérifier · dates limites sous 30 jours d'abord",
+      "import": "Importer le fichier de la semaine",
+      "new": "Nouvelle formation",
+      "filter": "Filtrer",
+      "chips": {
+        "all": "Toutes · {n}",
+        "published": "Publiées · {n}",
+        "draft": "Brouillons · {n}",
+        "verify": "À vérifier · {n}",
+        "archived": "Archivées · {n}"
+      },
+      "cols": {
+        "programme": "Formation",
+        "institution": "Établissement · ville",
+        "country": "Pays",
+        "level": "Niveau",
+        "deadline": "Date limite",
+        "verified": "Vérifiée",
+        "status": "Statut"
+      },
+      "countries": {
+        "FR": "France",
+        "DE": "Allemagne",
+        "BE": "Belgique",
+        "IT": "Italie"
+      },
+      "status": {
+        "published": "Publiée",
+        "draft": "Brouillon",
+        "archived": "Archivée",
+        "deadline_soon": "Limite proche",
+        "verify_now": "À vérifier",
+        "needs_verification": "Vérification requise",
+        "draft_error": "Brouillon · erreur"
+      },
+      "edit": "Modifier"
+    },
+    "costs": {
+      "title": "Coûts et taux de change",
+      "subtitle": "Logement et assurance recherchés par l'IA par ville · sources de la liste blanche uniquement · ≥ 5 offres par chiffre",
+      "sources": "Gérer les sources de confiance",
+      "refreshAll": "Rafraîchir toutes les villes",
+      "fx": {
+        "label": "EUR → DZD · référence officielle",
+        "history": "Historique sur 7 jours",
+        "source": "API · récupéré aujourd'hui à {time} · dernière valeur valide en secours",
+        "override": "Saisie manuelle · les étudiants voient « fixé par l'admin »"
+      },
+      "kpi": {
+        "cities": "villes avec données",
+        "queued": "nouvelles villes en file",
+        "thin": "résultat maigre à revoir",
+        "jumps": "écarts de plus de 30 %"
+      },
+      "thin": {
+        "title": "Logement à {city} : seulement {n} offres trouvées",
+        "text": "Les chiffres précédents sont conservés, tâche marquée « maigre ». Ajoutez une source ou saisissez le chiffre vous-même.",
+        "cta": "Corriger le chiffre"
+      },
+      "cols": {
+        "city": "Ville",
+        "housing": "Logement / mois",
+        "range": "Fourchette P10–P90",
+        "sources": "Sources",
+        "insurance": "Assurance / an",
+        "origin": "Origine",
+        "refreshed": "Rafraîchi"
+      },
+      "origin": {
+        "ai": "Estimation IA",
+        "admin_verified": "Vérifié admin",
+        "thin": "Maigre · précédent conservé",
+        "jump": "Écart +34 % · à revoir",
+        "queued": "En file"
+      },
+      "edit": "Modifier"
+    },
+    "rules": {
+      "title": "Listes de pièces et matching",
+      "subtitle": "Pièces requises par pays, procédure et niveau · pondérations du matching · chaque changement est journalisé",
+      "log": "Voir le journal des changements",
+      "checklists": "Listes de pièces",
+      "cols": {
+        "country": "Pays",
+        "procedure": "Procédure",
+        "level": "Niveau",
+        "documents": "Pièces",
+        "updated": "Mise à jour"
+      },
+      "docs": "{n} pièces",
+      "edit": "Modifier",
+      "add": "Ajouter une exigence",
+      "weightsTitle": "Pondérations du matching",
+      "weights": {
+        "average": "Moyenne",
+        "language": "Langue",
+        "budget": "Budget",
+        "field": "Domaine",
+        "preferences": "Préférences",
+        "invalid": "Les pondérations totalisent {n} au lieu de 100."
+      },
+      "thresholds": {
+        "high": "Élevée ≥",
+        "medium": "Moyenne ≥",
+        "margin": "Marge agence"
+      },
+      "sum": "Les pondérations totalisent 100",
+      "save": "Enregistrer la configuration"
+    },
+    "agencies": {
+      "title": "Agences",
+      "subtitle": "15 agences · score de confiance calculé sur preuves · alertes affichées uniquement avec preuve",
+      "scan": "Analyser les publicités (IA)",
+      "add": "Ajouter une agence",
+      "cols": {
+        "agency": "Agence",
+        "wilaya": "Wilaya",
+        "trust": "Confiance",
+        "signals": "Signaux",
+        "outcomes": "Résultats",
+        "price": "Dossier complet",
+        "flags": "Alertes"
+      },
+      "edit": "Modifier",
+      "flags": {
+        "title": "Détection IA des alertes",
+        "text": "Les alertes restent invisibles pour les étudiants tant que vous ne les confirmez pas avec une preuve.",
+        "confirm": "Confirmer",
+        "dismiss": "Rejeter"
+      }
+    },
+    "students": {
+      "title": "Étudiants et offres",
+      "subtitle": "{n} étudiants · les changements d'offre sont journalisés et immédiats",
+      "export": "Exporter en CSV",
+      "kpi": {
+        "students": "Étudiants",
+        "standard": "Standard",
+        "premium": "Premium",
+        "upgrade_requests": "Demandes d'offre",
+        "data_requests": "Demandes de données"
+      },
+      "cols": {
+        "student": "Étudiant",
+        "wilaya": "Wilaya",
+        "profile": "Profil",
+        "plan": "Offre",
+        "request": "Demande"
+      },
+      "plans": {
+        "free": "Gratuit",
+        "standard": "Standard",
+        "premium": "Premium"
+      },
+      "actions": {
+        "approve_premium": "Valider Premium",
+        "approve_standard": "Valider",
+        "process_deletion": "Traiter"
+      },
+      "edit": "Modifier"
+    },
+    "audit": {
+      "title": "Audit et tâches",
+      "subtitle": "Imports, recherche de coûts, envois d'e-mails et chaque action sensible",
+      "runDaily": "Lancer la tâche quotidienne",
+      "ai": {
+        "label": "Dépense IA du jour",
+        "cap": "/ {cap} DZD de plafond",
+        "detail": "{calls} appels LLM · cache {cache} % · crédit restant {left} DZD"
+      },
+      "jobs": "Tâches",
+      "status": {
+        "done": "Terminé",
+        "thin": "Peu de données",
+        "review": "À relire",
+        "queued": "En file",
+        "failed": "Échec",
+        "running": "En cours"
+      },
+      "log": "Journal d'audit",
+      "cols": {
+        "when": "Quand",
+        "who": "Qui",
+        "action": "Action",
+        "target": "Cible"
+      }
+    }
+  }
+}

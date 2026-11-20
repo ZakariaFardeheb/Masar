@@ -1,0 +1,125 @@
+{
+  "counts": { "all": 300, "published": 248, "draft": 12, "needs_verification": 9, "archived": 31 },
+  "items": [
+    {
+      "program_id": "p-11",
+      "title": "Master Data Science",
+      "institution": "Univ. Grenoble Alpes",
+      "city": "Grenoble",
+      "country": "FR",
+      "level": "M1",
+      "deadline": "2026-12-05",
+      "deadline_days": 15,
+      "verified_at": "2026-11-02",
+      "status": "deadline_soon"
+    },
+    {
+      "program_id": "p-01",
+      "title": "Licence Mathématiques",
+      "institution": "Université Lyon 1",
+      "city": "Lyon",
+      "country": "FR",
+      "level": "L1",
+      "deadline": "2027-01-15",
+      "deadline_days": 56,
+      "verified_at": "2026-11-13",
+      "status": "published"
+    },
+    {
+      "program_id": "p-02",
+      "title": "B.Sc. Computer Science",
+      "institution": "TU Dresden",
+      "city": "Dresden",
+      "country": "DE",
+      "level": "L1",
+      "deadline": "2027-01-31",
+      "deadline_days": 72,
+      "verified_at": "2026-11-04",
+      "status": "verify_now"
+    },
+    {
+      "program_id": "p-12",
+      "title": "M.Sc. Mechanical Eng.",
+      "institution": "RWTH Aachen",
+      "city": "Aachen",
+      "country": "DE",
+      "level": "M1",
+      "deadline": "2027-01-15",
+      "deadline_days": 56,
+      "verified_at": "2026-10-27",
+      "status": "needs_verification"
+    },
+    {
+      "program_id": "p-03",
+      "title": "Bachelier Ingénieur civil",
+      "institution": "Université de Liège",
+      "city": "Liège",
+      "country": "BE",
+      "level": "L1",
+      "deadline": "2027-03-01",
+      "deadline_days": 101,
+      "verified_at": "2026-11-18",
+      "status": "published"
+    },
+    {
+      "program_id": "p-04",
+      "title": "Licence Économie",
+      "institution": "Université de Lille",
+      "city": "Lille",
+      "country": "FR",
+      "level": "L1",
+      "deadline": "2027-01-20",
+      "deadline_days": 61,
+      "verified_at": "2026-11-19",
+      "status": "published"
+    },
+    {
+      "program_id": "p-05",
+      "title": "B.Sc. Informatics",
+      "institution": "TU München",
+      "city": "Munich",
+      "country": "DE",
+      "level": "L1",
+      "deadline": "2027-01-15",
+      "deadline_days": 56,
+      "verified_at": "2026-11-20",
+      "status": "draft"
+    },
+    {
+      "program_id": "p-13",
+      "title": "Bachelor Engineering",
+      "institution": "KU Leuven",
+      "city": "Louvain",
+      "country": "BE",
+      "level": "L1",
+      "deadline": "2027-03-01",
+      "deadline_days": 101,
+      "verified_at": "2026-11-20",
+      "status": "draft"
+    },
+    {
+      "program_id": "p-06",
+      "title": "Licence Physique",
+      "institution": "Université de Bordeaux",
+      "city": "Bordeaux",
+      "country": "FR",
+      "level": "L1",
+      "deadline": "2027-01-20",
+      "deadline_days": 61,
+      "verified_at": "2026-11-20",
+      "status": "draft_error"
+    },
+    {
+      "program_id": "p-14",
+      "title": "Master Finance",
+      "institution": "Université Paris-Dauphine",
+      "city": "Paris",
+      "country": "FR",
+      "level": "M1",
+      "deadline": "2026-11-10",
+      "deadline_days": -10,
+      "verified_at": "2026-09-12",
+      "status": "archived"
+    }
+  ]
+}

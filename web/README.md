@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Masar — web
 
-## Getting Started
+Student area (S1–S9, FR/AR + RTL) and admin area (AD1–AD8, FR) of Masar Barra, built from the Figma
+design "Masar — UI/UX" (page "07 · Web app — all actors"). Task FE-01. Read `AGENTS.md` and the team plan first.
 
-First, run the development server:
+## Run
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd web
+npm install
+npm run dev            # http://localhost:3000 → redirects to /fr
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+No environment variable is needed to try it: data comes from `mocks/*.json` and sign-in falls back to a mock
+when the Supabase keys are empty. Before a PR:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint && npm run typecheck && npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Stack
 
-## Learn More
+| Concern | Choice |
+|---|---|
+| Framework | Next.js 16 (App Router, Turbopack, Cache Components), React 19, TypeScript strict |
+| Styling | Tailwind 4 — design tokens (colours, type scale, glass and glow shadows, motion) are CSS variables in `app/globals.css` |
+| i18n | `next-intl` 4 — `messages/fr.json` (default) and `messages/ar.json` (`dir="rtl"`); keys type-checked against `fr.json` |
+| Fonts | Montserrat + Inter (Latin), Cairo + Noto Sans Arabic (Arabic) |
+| Data | `lib/api.ts` typed client for `/api/v1` (plan §9), mock-first while `NEXT_PUBLIC_USE_MOCKS` is not `false` |
+| Auth | `lib/supabase.ts` — email OTP only |
 
-To learn more about Next.js, take a look at the following resources:
+## Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+app/[locale]/                       thin routes: set the locale, render a feature page inside <Suspense>
+  (student)/                        landing, sign-in, onboarding, (app)/ signed-in student area
+  admin/                            AD1–AD8 (French only, /ar/admin redirects to /fr/admin)
+features/<name>/                    landing, auth, onboarding, dashboard, programmes, application,
+  components/  index.ts             agencies, plans, profile, admin — each exports its pages from index.ts
+components/layout/                  app shell (sidebar + mobile drawer), page header, student/admin layouts
+components/shared/                  icon, button, badge/card/ring/progress, form fields, dialog, brand
+lib/                                api.ts, api-types.ts, format.ts, supabase.ts, plan.ts
+messages/  mocks/  i18n/  proxy.ts
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Notes for the team
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `components/ui/` stays reserved for shadcn (not installed yet); the Figma kit lives in `components/shared/`.
+- `lib/api-types.ts` is hand-written from plan §9 until the API exists — replace it with `npm run gen:api` output.
+- `DEMO_MODE`: **Offres → Demander Premium** sets a cookie that unlocks the agency recommender instantly
+  (`features/plans/actions.ts`). The real plan check stays server-side in the API (rule R9).
+- Mock data is French and synthetic; in Arabic the UI is translated and API data will follow `Accept-Language`.
+- Wiring the API: set `NEXT_PUBLIC_USE_MOCKS=false`, `NEXT_PUBLIC_API_URL`, and pass the Supabase JWT to `api.*`.

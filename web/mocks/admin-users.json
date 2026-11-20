@@ -1,0 +1,53 @@
+{
+  "counts": { "students": 1284, "standard": 412, "premium": 96, "upgrade_requests": 7, "data_requests": 2 },
+  "items": [
+    {
+      "id": "u-amine-0001",
+      "full_name": "Amine Belkacem",
+      "wilaya": "Sétif",
+      "completeness": 100,
+      "plan": "standard",
+      "request": { "label": "Premium demandé", "tone": "warning", "action": "approve_premium" }
+    },
+    {
+      "id": "u-sara-0002",
+      "full_name": "Sara Meziane",
+      "wilaya": "Oran",
+      "completeness": 100,
+      "plan": "premium",
+      "request": null
+    },
+    {
+      "id": "u-yacine-0003",
+      "full_name": "Yacine Haddad",
+      "wilaya": "Alger",
+      "completeness": 80,
+      "plan": "free",
+      "request": { "label": "Standard demandé", "tone": "warning", "action": "approve_standard" }
+    },
+    {
+      "id": "u-lina-0004",
+      "full_name": "Lina Bouzid",
+      "wilaya": "Constantine",
+      "completeness": 100,
+      "plan": "standard",
+      "request": null
+    },
+    {
+      "id": "u-karim-0005",
+      "full_name": "Karim Saadi",
+      "wilaya": "Batna",
+      "completeness": 60,
+      "plan": "free",
+      "request": null
+    },
+    {
+      "id": "u-meriem-0006",
+      "full_name": "Meriem Aït",
+      "wilaya": "Tizi Ouzou",
+      "completeness": 90,
+      "plan": "free",
+      "request": { "label": "Demande de suppression", "tone": "danger", "action": "process_deletion" }
+    }
+  ]
+}

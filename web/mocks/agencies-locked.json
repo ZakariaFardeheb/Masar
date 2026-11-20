@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "PLAN_REQUIRED",
+    "message": "Disponible avec le plan Premium.",
+    "details": { "required_plan": "premium", "agencies_count": 6 }
+  }
+}

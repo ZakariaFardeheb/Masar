@@ -1,0 +1,10 @@
+{
+  "name": "Masar",
+  "short_name": "Masar",
+  "description": "Study abroad, clearly mapped — for Algerian students.",
+  "start_url": "/fr",
+  "display": "standalone",
+  "background_color": "#F5F7FC",
+  "theme_color": "#2453FF",
+  "icons": [{ "src": "/brand/masar-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

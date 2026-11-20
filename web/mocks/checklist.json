@@ -1,0 +1,100 @@
+{
+  "program_id": "p-01",
+  "program": "Université Lyon 1 · Licence Mathématiques",
+  "procedure": "Campus France",
+  "deadline": "2027-01-15",
+  "days_left": 56,
+  "readiness": 64,
+  "accepted": 4,
+  "total": 7,
+  "items": [
+    {
+      "doc_type": "passport",
+      "label": "Passeport",
+      "detail": "Expire en mars 2027 — doit être valide jusqu'en juil. 2027 (limite + 6 mois)",
+      "required": true,
+      "translation_needed": false,
+      "status": "issue",
+      "document_id": "d-1",
+      "issues": [
+        {
+          "code": "EXPIRES_TOO_SOON",
+          "message": "Le passeport expire avant la date limite + 6 mois.",
+          "fix": "Renouvelez votre passeport."
+        }
+      ]
+    },
+    {
+      "doc_type": "bac_certificate",
+      "label": "Attestation du bac",
+      "detail": "Vérifiée · nom et date de naissance conformes",
+      "required": true,
+      "translation_needed": true,
+      "status": "accepted",
+      "document_id": "d-2",
+      "issues": []
+    },
+    {
+      "doc_type": "transcript",
+      "label": "Relevé de notes du bac",
+      "detail": "Nom orthographié BELKASSEM — diffère du passeport",
+      "required": true,
+      "translation_needed": true,
+      "status": "issue",
+      "document_id": "d-3",
+      "issues": [
+        {
+          "code": "NAME_MISMATCH",
+          "message": "Le nom diffère entre le passeport (BELKACEM) et le relevé (BELKASSEM).",
+          "fix": "Demandez un relevé corrigé ou une attestation de concordance."
+        }
+      ]
+    },
+    {
+      "doc_type": "motivation_letter",
+      "label": "Lettre de motivation",
+      "detail": "Version 2 · score 68 / 100",
+      "required": true,
+      "translation_needed": false,
+      "status": "reviewed",
+      "document_id": "l-1",
+      "issues": []
+    },
+    {
+      "doc_type": "language_certificate",
+      "label": "Certificat de français (TCF B2)",
+      "detail": "Niveau requis B2 · pas encore importé",
+      "required": true,
+      "translation_needed": false,
+      "status": "missing",
+      "document_id": null,
+      "issues": []
+    },
+    {
+      "doc_type": "translations",
+      "label": "Traductions certifiées",
+      "detail": "Le relevé et l'attestation doivent être traduits en français",
+      "required": true,
+      "translation_needed": true,
+      "status": "reminder",
+      "document_id": null,
+      "issues": []
+    },
+    {
+      "doc_type": "proof_of_funds",
+      "label": "Justificatif de ressources",
+      "detail": "615 € par mois · lettre de garant acceptée",
+      "required": true,
+      "translation_needed": false,
+      "status": "accepted",
+      "document_id": "d-4",
+      "issues": []
+    }
+  ],
+  "vault": [
+    { "name": "passport_amine.pdf", "private": true },
+    { "name": "bac_certificate.pdf", "private": true },
+    { "name": "transcript_2025.pdf", "private": true },
+    { "name": "letter_v2.docx", "private": true }
+  ]
+}

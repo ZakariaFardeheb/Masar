@@ -1,0 +1,41 @@
+{
+  "upload_id": "a71f-0001",
+  "status": "done",
+  "file_name": "CV_Amine_Belkacem.pdf",
+  "size_mb": 1.2,
+  "progress": 72,
+  "completeness": 70,
+  "fields": [
+    {
+      "field": "bac_year",
+      "value": 2025,
+      "status": "extracted",
+      "confidence": 0.95,
+      "excerpt": "Baccalauréat 2025 — Mathématiques"
+    },
+    {
+      "field": "bac_stream",
+      "value": "Mathématiques",
+      "status": "extracted",
+      "confidence": 0.93,
+      "excerpt": "Série Mathématiques"
+    },
+    {
+      "field": "bac_avg",
+      "value": "14.20 / 20",
+      "status": "to_confirm",
+      "confidence": 0.7,
+      "excerpt": "Moyenne générale : 14,20"
+    },
+    {
+      "field": "lang_fr",
+      "value": "B1",
+      "status": "to_confirm",
+      "confidence": 0.55,
+      "excerpt": "Français : bon niveau"
+    },
+    { "field": "budget_dzd", "value": null, "status": "missing", "confidence": 0, "excerpt": null },
+    { "field": "target_countries", "value": null, "status": "missing", "confidence": 0, "excerpt": null }
+  ],
+  "missing": ["budget_dzd", "target_countries"]
+}

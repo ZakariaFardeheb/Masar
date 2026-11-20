@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "j-1",
+      "label": "Tâche quotidienne · change, e-mails, archivage",
+      "detail": "Aujourd'hui 06:00 · 42 e-mails envoyés · 2 formations archivées",
+      "status": "done"
+    },
+    {
+      "id": "j-2",
+      "label": "Recherche de coûts · Grenoble",
+      "detail": "07:12 · 4 offres trouvées",
+      "status": "thin"
+    },
+    {
+      "id": "j-3",
+      "label": "Import · offres_semaine_47.xlsx",
+      "detail": "08:31 · 48 lignes · 43 prêtes",
+      "status": "review"
+    },
+    {
+      "id": "j-4",
+      "label": "Recherche de coûts · Louvain, Milan",
+      "detail": "En file après publication",
+      "status": "queued"
+    }
+  ]
+}

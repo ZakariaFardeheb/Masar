@@ -1,0 +1,106 @@
+{
+  "plan": "standard",
+  "total": 24,
+  "locked_count": 0,
+  "items": [
+    {
+      "program_id": "p-01",
+      "title": "Licence Mathématiques",
+      "institution": "Université Lyon 1",
+      "country": "FR",
+      "city": "Lyon",
+      "level": "L1",
+      "language": "fr",
+      "deadline": "2027-01-15",
+      "score": 86,
+      "chance": "high",
+      "cost_year_dzd": 1624000,
+      "reasons": {
+        "plus": ["Votre moyenne (14,2) dépasse le minimum (12).", "Le coût total entre dans votre budget."],
+        "minus": ["Votre français (B1) est sous le B2 requis."]
+      }
+    },
+    {
+      "program_id": "p-02",
+      "title": "B.Sc. Computer Science",
+      "institution": "TU Dresden",
+      "country": "DE",
+      "city": "Dresden",
+      "level": "L1",
+      "language": "en",
+      "deadline": "2027-01-31",
+      "score": 71,
+      "chance": "medium",
+      "cost_year_dzd": 1380000,
+      "reasons": {
+        "plus": ["Votre anglais (B2) correspond au niveau requis.", "Pas de frais de scolarité."],
+        "minus": ["Votre moyenne est proche du minimum (13)."]
+      }
+    },
+    {
+      "program_id": "p-03",
+      "title": "Bachelier Ingénieur civil",
+      "institution": "Université de Liège",
+      "country": "BE",
+      "city": "Liège",
+      "level": "L1",
+      "language": "fr",
+      "deadline": "2027-03-01",
+      "score": 58,
+      "chance": "medium",
+      "cost_year_dzd": 1910000,
+      "reasons": {
+        "plus": ["La formation correspond à votre filière."],
+        "minus": ["Le coût dépasse votre budget de 6 %.", "Votre français (B1) est sous le B2 requis."]
+      }
+    },
+    {
+      "program_id": "p-04",
+      "title": "Licence Économie",
+      "institution": "Université de Lille",
+      "country": "FR",
+      "city": "Lille",
+      "level": "L1",
+      "language": "fr",
+      "deadline": "2027-01-20",
+      "score": 77,
+      "chance": "high",
+      "cost_year_dzd": 1550000,
+      "reasons": {
+        "plus": ["Votre moyenne dépasse le minimum (11,5)."],
+        "minus": ["Domaine voisin de votre filière."]
+      }
+    },
+    {
+      "program_id": "p-05",
+      "title": "B.Sc. Informatics",
+      "institution": "TU München",
+      "country": "DE",
+      "city": "Munich",
+      "level": "L1",
+      "language": "en",
+      "deadline": "2027-01-15",
+      "score": 64,
+      "chance": "medium",
+      "cost_year_dzd": 1740000,
+      "reasons": { "plus": ["Pas de frais de scolarité."], "minus": ["Logement cher à Munich."] }
+    },
+    {
+      "program_id": "p-06",
+      "title": "Licence Physique",
+      "institution": "Université de Bordeaux",
+      "country": "FR",
+      "city": "Bordeaux",
+      "level": "L1",
+      "language": "fr",
+      "deadline": "2027-01-20",
+      "score": 74,
+      "chance": "medium",
+      "cost_year_dzd": 1490000,
+      "reasons": {
+        "plus": ["Coût inférieur à votre budget."],
+        "minus": ["Votre français (B1) est sous le B2 requis."]
+      }
+    }
+  ]
+}

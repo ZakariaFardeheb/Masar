@@ -1,0 +1,106 @@
+{
+  "hidden_low_trust": 2,
+  "weights": { "trust": 35, "results": 25, "price": 20, "distance": 20 },
+  "items": [
+    {
+      "agency_id": "ag-01",
+      "name": "Horizon Études (fictive)",
+      "wilaya": "Sétif",
+      "commune": "El Eulma",
+      "rank": 84,
+      "trust_score": 86,
+      "trust_breakdown": [
+        { "signal": "rc_verified", "status": "ok", "points": 20, "evidence_url": "https://example.org/rc" },
+        {
+          "signal": "physical_office",
+          "status": "ok",
+          "points": 15,
+          "evidence_url": "https://example.org/office"
+        },
+        { "signal": "written_contract", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "refund_policy", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "published_prices", "status": "ok", "points": 10, "evidence_url": null },
+        { "signal": "verified_outcomes", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "no_misleading_ads", "status": "ok", "points": 10, "evidence_url": null }
+      ],
+      "price": { "service": "full_file", "price_dzd": 85000, "median_dzd": 96600, "vs_median_pct": -12 },
+      "distance": { "label": "same_commune", "km": 4, "place": "El Eulma" },
+      "success": { "rate_adjusted": 0.78, "accepted": 32, "students": 41, "shown": true },
+      "warnings": [],
+      "reasons": [
+        "Registre de commerce vérifié",
+        "12 % moins cher que la médiane",
+        "78 % d'admission sur 41 étudiants"
+      ],
+      "contacts": {
+        "address": "12 rue des Frères Bouadou, El Eulma, Sétif",
+        "email": "contact@horizon-etudes.example",
+        "hours": "Dim–Jeu · 9:00–17:00",
+        "full_file": "85 000 DZD · contrat écrit · politique de remboursement"
+      }
+    },
+    {
+      "agency_id": "ag-02",
+      "name": "Atlas Campus (fictive)",
+      "wilaya": "Sétif",
+      "commune": "Sétif",
+      "rank": 70,
+      "trust_score": 74,
+      "trust_breakdown": [
+        { "signal": "rc_verified", "status": "ok", "points": 20, "evidence_url": null },
+        { "signal": "physical_office", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "written_contract", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "refund_policy", "status": "missing", "points": 0, "evidence_url": null },
+        { "signal": "published_prices", "status": "ok", "points": 10, "evidence_url": null },
+        { "signal": "verified_outcomes", "status": "missing", "points": 0, "evidence_url": null },
+        {
+          "signal": "no_misleading_ads",
+          "status": "warning",
+          "points": 0,
+          "evidence_url": "https://example.org/ad"
+        }
+      ],
+      "price": { "service": "full_file", "price_dzd": 98000, "median_dzd": 93300, "vs_median_pct": 5 },
+      "distance": { "label": "same_wilaya", "km": 28, "place": "Sétif" },
+      "success": { "rate_adjusted": 0, "accepted": 2, "students": 3, "shown": false },
+      "warnings": [
+        { "code": "MISLEADING_AD", "label": "Publicité trompeuse", "evidence_url": "https://example.org/ad" }
+      ],
+      "reasons": ["Bureau physique vérifié", "Proche de chez vous"],
+      "contacts": {
+        "address": "Cité 1000 logements, Sétif",
+        "email": "contact@atlas-campus.example",
+        "hours": "Dim–Jeu · 9:00–16:30",
+        "full_file": "98 000 DZD · contrat écrit"
+      }
+    },
+    {
+      "agency_id": "ag-03",
+      "name": "Nour Conseil (fictive)",
+      "wilaya": "Bordj Bou Arréridj",
+      "commune": "BBA",
+      "rank": 68,
+      "trust_score": 71,
+      "trust_breakdown": [
+        { "signal": "rc_verified", "status": "ok", "points": 20, "evidence_url": null },
+        { "signal": "physical_office", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "written_contract", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "refund_policy", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "published_prices", "status": "ok", "points": 10, "evidence_url": null },
+        { "signal": "verified_outcomes", "status": "ok", "points": 15, "evidence_url": null },
+        { "signal": "no_misleading_ads", "status": "ok", "points": 10, "evidence_url": null }
+      ],
+      "price": { "service": "full_file", "price_dzd": 90000, "median_dzd": 92800, "vs_median_pct": -3 },
+      "distance": { "label": "near", "km": 96, "place": "Bordj Bou Arréridj" },
+      "success": { "rate_adjusted": 0.64, "accepted": 14, "students": 22, "shown": true },
+      "warnings": [],
+      "reasons": ["Tous les signaux vérifiés", "64 % d'admission sur 22 étudiants"],
+      "contacts": {
+        "address": "Bd du 1er Novembre, Bordj Bou Arréridj",
+        "email": "contact@nour-conseil.example",
+        "hours": "Dim–Jeu · 8:30–16:00",
+        "full_file": "90 000 DZD · contrat écrit · remboursement"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "signups": 1284,
+  "signups_week": 86,
+  "completion_pct": 82,
+  "extraction_success_pct": 94,
+  "freshness_pct": 91,
+  "ai_spend_today_dzd": 1240,
+  "ai_cap_dzd": 4000,
+  "ai_calls_today": 38,
+  "cache_hit_pct": 61,
+  "ai_credit_left_dzd": 31400
+}

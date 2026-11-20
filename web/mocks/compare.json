@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "program_id": "p-01",
+      "country": "FR",
+      "title": "Licence Mathématiques",
+      "institution": "Université Lyon 1",
+      "city": "Lyon",
+      "score": 86,
+      "chance": "high",
+      "cost_year_dzd": 1620000,
+      "tuition_eur": 170,
+      "required_lang": "Français B2",
+      "student_lang": "B1",
+      "lang_ok": false,
+      "min_avg": 12.0,
+      "deadline": "2027-01-15",
+      "housing_month_eur": 430,
+      "best": true
+    },
+    {
+      "program_id": "p-02",
+      "country": "DE",
+      "title": "B.Sc. Computer Science",
+      "institution": "TU Dresden",
+      "city": "Dresden",
+      "score": 71,
+      "chance": "medium",
+      "cost_year_dzd": 1380000,
+      "tuition_eur": 0,
+      "required_lang": "Anglais B2",
+      "student_lang": "B2",
+      "lang_ok": true,
+      "min_avg": 13.0,
+      "deadline": "2027-01-31",
+      "housing_month_eur": 380,
+      "best": false
+    },
+    {
+      "program_id": "p-04",
+      "country": "FR",
+      "title": "Licence Économie",
+      "institution": "Université de Lille",
+      "city": "Lille",
+      "score": 77,
+      "chance": "high",
+      "cost_year_dzd": 1550000,
+      "tuition_eur": 170,
+      "required_lang": "Français B2",
+      "student_lang": "B1",
+      "lang_ok": false,
+      "min_avg": 11.5,
+      "deadline": "2027-01-20",
+      "housing_month_eur": 410,
+      "best": false
+    }
+  ]
+}

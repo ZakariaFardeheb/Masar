@@ -1,0 +1,14 @@
+{
+  "id": "u-amine-0001",
+  "role": "student",
+  "plan": "standard",
+  "full_name": "Amine Belkacem",
+  "email": "amine.b@gmail.com",
+  "date_of_birth": "2007-03-14",
+  "wilaya": "Sétif",
+  "commune": "El Eulma",
+  "ui_language": "fr",
+  "completeness": 100,
+  "consents": ["data_processing", "cv_ai"],
+  "plan_activated_at": "2026-11-12"
+}

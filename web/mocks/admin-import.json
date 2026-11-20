@@ -1,0 +1,187 @@
+{
+  "import_id": "im-47",
+  "status": "done",
+  "file_name": "offres_semaine_47.xlsx",
+  "file_type": "xlsx",
+  "rows_found": 48,
+  "summary": { "new": 31, "update": 12, "errors": 5, "field_accuracy_pct": 94 },
+  "new_cities": ["Grenoble", "Louvain", "Milan"],
+  "rows": [
+    {
+      "row_id": "r-4",
+      "row_index": 4,
+      "action": "new",
+      "selected": true,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "OK", "tone": "success" },
+      "sources": { "deadline": "ligne 4, colonne H" },
+      "values": {
+        "institution": "Univ. Grenoble Alpes",
+        "country": "FR",
+        "city": "Grenoble",
+        "title": "Master Data Science",
+        "level": "M1",
+        "language": "EN",
+        "min_avg": 13.0,
+        "tuition_eur": 243,
+        "deadline": "05/12/2026",
+        "source_url": "https://www.univ-grenoble-alpes.fr"
+      }
+    },
+    {
+      "row_id": "r-7",
+      "row_index": 7,
+      "action": "update",
+      "selected": true,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "Date limite modifiée", "tone": "brand" },
+      "sources": { "deadline": "ligne 7, colonne H" },
+      "values": {
+        "institution": "Université Lyon 1",
+        "country": "FR",
+        "city": "Lyon",
+        "title": "Licence Mathématiques",
+        "level": "L1",
+        "language": "FR",
+        "min_avg": 12.0,
+        "tuition_eur": 170,
+        "deadline": "15/01/2027",
+        "source_url": "https://www.univ-lyon1.fr"
+      }
+    },
+    {
+      "row_id": "r-9",
+      "row_index": 9,
+      "action": "new",
+      "selected": true,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "OK", "tone": "success" },
+      "sources": {},
+      "values": {
+        "institution": "TU München",
+        "country": "DE",
+        "city": "Munich",
+        "title": "B.Sc. Informatics",
+        "level": "L1",
+        "language": "DE",
+        "min_avg": 14.0,
+        "tuition_eur": 0,
+        "deadline": "15/01/2027",
+        "source_url": "https://www.tum.de"
+      }
+    },
+    {
+      "row_id": "r-12",
+      "row_index": 12,
+      "action": "new",
+      "selected": false,
+      "edited_fields": [],
+      "errors": ["min_avg"],
+      "validation": { "label": "Moyenne minimale manquante", "tone": "danger" },
+      "sources": {},
+      "values": {
+        "institution": "Univ. de Bordeaux",
+        "country": "FR",
+        "city": "Bordeaux",
+        "title": "Licence Physique",
+        "level": "L1",
+        "language": "FR",
+        "min_avg": null,
+        "tuition_eur": 170,
+        "deadline": "20/01/2027",
+        "source_url": "https://www.u-bordeaux.fr"
+      }
+    },
+    {
+      "row_id": "r-15",
+      "row_index": 15,
+      "action": "new",
+      "selected": true,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "Nouvelle ville · Louvain", "tone": "warning" },
+      "sources": {},
+      "values": {
+        "institution": "KU Leuven",
+        "country": "BE",
+        "city": "Louvain",
+        "title": "Bachelor Engineering",
+        "level": "L1",
+        "language": "EN",
+        "min_avg": 13.5,
+        "tuition_eur": 1084,
+        "deadline": "01/03/2027",
+        "source_url": "https://www.kuleuven.be"
+      }
+    },
+    {
+      "row_id": "r-18",
+      "row_index": 18,
+      "action": "update",
+      "selected": true,
+      "edited_fields": ["tuition_eur"],
+      "errors": [],
+      "validation": { "label": "Frais modifiés", "tone": "brand" },
+      "sources": {},
+      "values": {
+        "institution": "Univ. de Liège",
+        "country": "BE",
+        "city": "Liège",
+        "title": "Bachelier Ingénieur civil",
+        "level": "L1",
+        "language": "FR",
+        "min_avg": 12.5,
+        "tuition_eur": 835,
+        "deadline": "01/03/2027",
+        "source_url": "https://www.uliege.be"
+      }
+    },
+    {
+      "row_id": "r-21",
+      "row_index": 21,
+      "action": "skip",
+      "selected": false,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "Aucun changement", "tone": "neutral" },
+      "sources": {},
+      "values": {
+        "institution": "Université Lille",
+        "country": "FR",
+        "city": "Lille",
+        "title": "Licence Économie",
+        "level": "L1",
+        "language": "FR",
+        "min_avg": 12.0,
+        "tuition_eur": 170,
+        "deadline": "20/01/2027",
+        "source_url": "https://www.univ-lille.fr"
+      }
+    },
+    {
+      "row_id": "r-24",
+      "row_index": 24,
+      "action": "new",
+      "selected": true,
+      "edited_fields": [],
+      "errors": [],
+      "validation": { "label": "Nouveau pays · à vérifier", "tone": "warning" },
+      "sources": {},
+      "values": {
+        "institution": "Politecnico di Milano",
+        "country": "IT",
+        "city": "Milan",
+        "title": "B.Sc. Architecture",
+        "level": "L1",
+        "language": "IT",
+        "min_avg": 14.5,
+        "tuition_eur": 3900,
+        "deadline": "28/02/2027",
+        "source_url": "https://www.polimi.it"
+      }
+    }
+  ]
+}
