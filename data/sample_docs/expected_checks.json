@@ -1,0 +1,59 @@
+{
+ "note": "Ground truth for the document checker (AI-04). Rule: passport must be valid ≥ 6 months after the programme deadline; names must match across documents (normalised, transliteration-tolerant but BELKACEM ≠ BELKASSEM must be flagged as a probable mismatch).",
+ "files": {
+  "passport_ok_sara": {
+   "doc_type": "passport",
+   "fields": {
+    "surname": "BELKACEM",
+    "given_names": "SARA",
+    "date_of_birth": "2004-03-12",
+    "number": "TEST00001",
+    "expires_at": "2032-05-09"
+   },
+   "issues": []
+  },
+  "passport_expiring_amine": {
+   "doc_type": "passport",
+   "fields": {
+    "surname": "HADDAD",
+    "given_names": "AMINE",
+    "date_of_birth": "2008-02-07",
+    "number": "TEST00002",
+    "expires_at": "2027-04-10"
+   },
+   "issues": [
+    {
+     "code": "PASSPORT_EXPIRES_TOO_EARLY",
+     "against": "FR10 Lyon 1 Licence Informatique, deadline 2026-12-15 → must be valid until ≥ 2027-06-15"
+    }
+   ]
+  },
+  "transcript_name_mismatch_sara": {
+   "doc_type": "transcript",
+   "fields": {
+    "full_name": "BELKASSEM Sara",
+    "date_of_birth": "2004-03-12",
+    "year_avg": 13.85,
+    "level": "L2"
+   },
+   "issues": [
+    {
+     "code": "NAME_MISMATCH",
+     "against": "passport_ok_sara (BELKACEM)",
+     "fix": "Ask the university for a corrected transcript or a certificate of name concordance."
+    }
+   ]
+  },
+  "bac_certificate_sara": {
+   "doc_type": "bac_certificate",
+   "fields": {
+    "full_name": "BELKACEM Sara",
+    "date_of_birth": "2004-03-12",
+    "bac_year": 2024,
+    "bac_stream": "maths",
+    "bac_avg": 15.1
+   },
+   "issues": []
+  }
+ }
+}

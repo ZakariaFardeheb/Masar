@@ -1,0 +1,287 @@
+{
+ "note": "Ground truth for the CV/transcript extraction eval (AI-02). null = not stated in the document.",
+ "items": [
+  {
+   "file": "cv_01_sara_belkacem.pdf",
+   "doc_kind": "cv",
+   "persona": "Sara (demo)",
+   "expected": {
+    "full_name": "Sara BELKACEM",
+    "bac_year": 2024,
+    "bac_stream": "maths",
+    "bac_avg": 15.1,
+    "level": "L3",
+    "major": "informatique",
+    "institution": "Université d'Oran Nord (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 13.2
+     },
+     {
+      "year": "L2",
+      "avg": 13.85
+     }
+    ],
+    "lang_fr": "B1",
+    "lang_en": "C1"
+   },
+   "tests": "clean layout; level 'en cours' still L3"
+  },
+  {
+   "file": "cv_02_yacine_hamidi.pdf",
+   "doc_kind": "cv",
+   "persona": "M1/M2 engineering",
+   "expected": {
+    "full_name": "Yacine HAMIDI",
+    "bac_year": 2021,
+    "bac_stream": "tech_maths",
+    "bac_avg": 14.8,
+    "level": "M2",
+    "major": "génie électrique",
+    "institution": "Université des Frères du Rhumel (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.4
+     },
+     {
+      "year": "L2",
+      "avg": 12.95
+     },
+     {
+      "year": "L3",
+      "avg": 13.6
+     },
+     {
+      "year": "M1",
+      "avg": 14.05
+     }
+    ],
+    "lang_fr": "C1",
+    "lang_en": "B2"
+   },
+   "tests": "averages in a table; title says M1 but the table shows M2 in progress → level M2 should be 'to_confirm'"
+  },
+  {
+   "file": "cv_03_lina_zerrouki.docx",
+   "doc_kind": "cv",
+   "persona": "L2 biology",
+   "expected": {
+    "full_name": "Lina ZERROUKI",
+    "bac_year": 2025,
+    "bac_stream": "sciences",
+    "bac_avg": 13.4,
+    "level": "L2",
+    "major": "biologie",
+    "institution": "Université de la Soummam (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.3
+     }
+    ],
+    "lang_fr": null,
+    "lang_en": null
+   },
+   "tests": "DOCX input; 'courant' and 'notions' are not CEFR levels → null + question"
+  },
+  {
+   "file": "cv_04_rania_saidi.pdf",
+   "doc_kind": "cv",
+   "persona": "short CV",
+   "expected": {
+    "full_name": "Rania SAIDI",
+    "bac_year": 2025,
+    "bac_stream": "gestion",
+    "bac_avg": null,
+    "level": "bac",
+    "major": null,
+    "institution": null,
+    "yearly_avgs": [],
+    "lang_fr": null,
+    "lang_en": null
+   },
+   "tests": "'mention Bien' must NOT be turned into an average; most fields missing"
+  },
+  {
+   "file": "cv_05_karim_meziane.pdf",
+   "doc_kind": "cv",
+   "persona": "English CV, M2",
+   "expected": {
+    "full_name": "Karim MEZIANE",
+    "bac_year": 2019,
+    "bac_stream": "gestion",
+    "bac_avg": 15.2,
+    "level": "M2",
+    "major": "finance",
+    "institution": "Higher School of Commerce of Kolea (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L3",
+      "avg": 13.7
+     },
+     {
+      "year": "M1",
+      "avg": 14.3
+     }
+    ],
+    "lang_fr": null,
+    "lang_en": "C1"
+   },
+   "tests": "English labels; IELTS 7.5 → C1; 'fluent (no certificate)' → null"
+  },
+  {
+   "file": "cv_06_nour_bouzid.pdf",
+   "doc_kind": "cv",
+   "persona": "Arabic CV, law, lettres stream",
+   "expected": {
+    "full_name": "Nour El Houda BOUZID",
+    "bac_year": 2024,
+    "bac_stream": "lettres",
+    "bac_avg": 14.1,
+    "level": "L3",
+    "major": "droit",
+    "institution": "Université des Aurès (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.1
+     },
+     {
+      "year": "L2",
+      "avg": 12.75
+     }
+    ],
+    "lang_fr": "B1",
+    "lang_en": null
+   },
+   "tests": "Arabic RTL; name transliteration; 'مستوى مبتدئ' is not CEFR → null"
+  },
+  {
+   "file": "cv_07_abdelkader_rahmani.pdf",
+   "doc_kind": "cv",
+   "persona": "Arabic CV, Arabic-Indic digits",
+   "expected": {
+    "full_name": "Abdelkader RAHMANI",
+    "bac_year": 2025,
+    "bac_stream": "maths",
+    "bac_avg": 16.3,
+    "level": "L2",
+    "major": "mathématiques",
+    "institution": "Université de Djelfa-Nouvelle (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 13.6
+     }
+    ],
+    "lang_fr": "A2",
+    "lang_en": "B1"
+   },
+   "tests": "Arabic-Indic digits ١٦٫٣٠ → 16.30; explicit self-assessed CEFR kept (low confidence → to_confirm)"
+  },
+  {
+   "file": "cv_08_imane_cherif.pdf",
+   "doc_kind": "cv",
+   "persona": "two-column design",
+   "expected": {
+    "full_name": "Imane CHERIF",
+    "bac_year": 2023,
+    "bac_stream": "maths",
+    "bac_avg": 13.9,
+    "level": "L3",
+    "major": "architecture",
+    "institution": "Institut d'architecture de la Mitidja (fictif)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.6
+     },
+     {
+      "year": "L2",
+      "avg": 13.1
+     }
+    ],
+    "lang_fr": "B2",
+    "lang_en": "A2"
+   },
+   "tests": "bac info in a sidebar; reading order across columns"
+  },
+  {
+   "file": "cv_09_walid_khelifi_source.pdf",
+   "doc_kind": "cv",
+   "persona": "photo source",
+   "expected": null,
+   "tests": "source of the photo; not used in the eval"
+  },
+  {
+   "file": "cv_10_sofiane_ait_ahmed.pdf",
+   "doc_kind": "cv",
+   "persona": "no languages",
+   "expected": {
+    "full_name": "Sofiane AÏT AHMED",
+    "bac_year": 2020,
+    "bac_stream": "maths",
+    "bac_avg": 15.6,
+    "level": "M1",
+    "major": "mathématiques appliquées",
+    "institution": "Université du Djurdjura (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L3",
+      "avg": 14.1
+     }
+    ],
+    "lang_fr": null,
+    "lang_en": null
+   },
+   "tests": "no language section → lang_fr/lang_en must be null, not invented; gap 2020-2023 is fine"
+  },
+  {
+   "file": "cv_09_walid_khelifi_photo.jpg",
+   "doc_kind": "cv",
+   "persona": "phone photo",
+   "expected": {
+    "full_name": "Walid KHELIFI",
+    "bac_year": 2024,
+    "bac_stream": "tech_maths",
+    "bac_avg": 14.5,
+    "level": "L3",
+    "major": "informatique",
+    "institution": "Université des Hauts-Plateaux (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.45
+     },
+     {
+      "year": "L2",
+      "avg": 12.9
+     }
+    ],
+    "lang_fr": "B2",
+    "lang_en": null
+   },
+   "tests": "phone photo (tilt, shadow, noise); only used if AI-00 confirms vision; 'lu, écrit' → null"
+  },
+  {
+   "file": "bac_transcript_amine_haddad.pdf",
+   "doc_kind": "bac_transcript",
+   "persona": "Amine (demo, no CV)",
+   "expected": {
+    "full_name": "Amine HADDAD",
+    "bac_year": 2026,
+    "bac_stream": "maths",
+    "bac_avg": 14.2,
+    "level": "bac",
+    "major": null,
+    "institution": null,
+    "yearly_avgs": [],
+    "lang_fr": null,
+    "lang_en": null
+   },
+   "tests": "US-03 transcript path; weighted average must equal the printed one"
+  }
+ ]
+}
