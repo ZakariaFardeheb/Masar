@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Étude de marché – Masar Barra v2.0</title>
+<style>
+@page { size: A4; margin: 20mm 22mm 20mm 22mm;
+  @bottom-center { content: "Étude de marché – Masar Barra · v2.0 · page " counter(page) " / " counter(pages); font: 8pt Calibri, 'Segoe UI', sans-serif; color: #777; } }
+body { font: 11.5pt/1.5 Calibri, 'Segoe UI', Arial, sans-serif; color: #111; margin: 0; }
+table.keep { break-inside: avoid; }
+h1 { font-size: 17pt; margin: 0 0 3mm; }
+h2 { font-size: 13pt; margin: 7mm 0 2.5mm; break-after: avoid; }
+h3 { font-size: 11pt; margin: 5mm 0 2mm; break-after: avoid; }
+p { margin: 0 0 2.5mm; }
+.sub { font-weight: bold; margin-bottom: 3mm; }
+ul, ol { margin: 0 0 3mm; padding-left: 9mm; } li { margin-bottom: 1.2mm; }
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; font-size: 10.5pt; }
+th, td { border: 1px solid #999; padding: 1.3mm 1.8mm; vertical-align: top; text-align: left; }
+th { font-weight: normal; }
+tr { break-inside: avoid; }
+td.n { text-align: right; white-space: nowrap; } th.n { text-align: right; }
+tr.tot td { font-weight: bold; }
+.note { font-size: 9.8pt; margin-bottom: 3mm; }
+.box { border: 1px solid #999; padding: 2.5mm 3.5mm; margin: 2mm 0 3mm; background: #f6f6f6; break-inside: avoid; }
+.box p:last-child, .box ul:last-child { margin-bottom: 0; }
+.src li { font-size: 9pt; word-break: break-all; margin-bottom: 0.8mm; }
+</style></head><body>
+
+<h1>Étude de marché – Masar Barra</h1>
+<div class="sub">Accompagnement des étudiants algériens vers les études à l'étranger (France en priorité)</div>
+<p>Version 2.0 · 20 novembre 2026 · Document pour le jury du hackathon · Alignée sur le plan d'équipe v1.0 et le cahier des charges v2.1 · Périmètre : Algérie (étudiants et familles algériens) · Monnaie : dinar algérien (DZD). Chaque chiffre précise sa portée (national, France, international) et renvoie à une source numérotée [n] en fin de document. Les changements par rapport à la v1.0 sont listés au chapitre 15.</p>
+
+<h2>Résumé exécutif</h2>
+<ul>
+<li><b>Un marché réel et récurrent.</b> 34 758 Algériens étaient inscrits en France en 2024/25, 2ᵉ nationalité étrangère [1]. 8 351 visas d'études ont été délivrés pour la rentrée 2025 [2]. Environ 87 % des candidats acceptés via Études en France obtiennent leur visa [3], soit <b>≈ 9 600 admis par an</b> (calcul).</li>
+<li><b>La demande paie déjà.</b> Frais Campus France 20 000 DZD, non remboursables [10] ; TCF DAP 19 500 DZD [13] ; visa 50 € + ≈ 29 € de frais Capago [14]. Total <b>≈ 51 500 DZD sans aucune garantie</b>, soit ≈ 2,1 fois le SNMG de 24 000 DZD [27].</li>
+<li><b>Le problème est documenté.</b> Intermédiaires non habilités et fraudes [10][19][20][21] ; écart d'environ 80 % entre taux officiel (≈ 151 DZD/€) et parallèle (≈ 277 DZD/€) [17][18] ; droits universitaires français pour non-européens portés à 2 895 € en licence contre 178 € [15].</li>
+<li><b>Un modèle payé par l'étudiant, sans commission.</b> Gratuit · Standard <b>3 000 – 6 000 DZD</b> · Premium <b>8 000 – 15 000 DZD</b>, paiement unique par projet d'études. Premium ajoute la recommandation d'agences de confiance. Aucun partenariat ni commission avec les universités ou les écoles : le classement reste neutre.</li>
+<li><b>Prévision 3 ans (recettes, hors coûts), scénario de base :</b> 1,17 → 2,81 → 5,16 M DZD (≈ 34 000 € en année 3 au taux officiel). Année 3 entre <b>0,90 et 17,40 M DZD</b> selon le scénario.</li>
+<li><b>Limites assumées.</b> Le nombre de candidats, le consentement à payer et les prix des agences ne sont pas publics. Ils sont traités comme hypothèses à valider par l'enquête du hackathon puis le pilote.</li>
+</ul>
+
+<h2>1. Méthodologie et qualité des données</h2>
+<ul>
+<li><b>Approche :</b> triangulation de sources publiques. Aucune enquête primaire n'a été possible avant le hackathon ; les hypothèses correspondantes sont signalées et un plan de validation figure au chapitre 12.</li>
+<li><b>Étiquettes :</b> [FAIT] chiffre sourcé · [CALCUL] arithmétique sur des faits sourcés · [HYPOTHÈSE] à tester · [PLAN] issu du plan d'équipe v1.0 et du cahier des charges v2.1.</li>
+<li><b>Niveaux de source :</b> A officielle (Campus France, ministère, Banque d'Algérie, décrets) · B presse algérienne et économique · C benchmarks internationaux non algériens.</li>
+<li><b>Dates :</b> données arrêtées au 20 novembre 2026. Taux de change du 16 novembre 2026 : 151 DZD/€ (officiel) et 277 DZD/€ (parallèle) [17]. Tous les montants en DZD sont convertis à ces taux.</li>
+</ul>
+
+<h2>2. Contexte macroéconomique et numérique (Algérie)</h2>
+<table>
+<tr><th>Indicateur</th><th>Valeur</th><th>Portée</th><th>Source</th></tr>
+<tr><td>SNMG (salaire minimum)</td><td>24 000 DZD/mois depuis le 1er janvier 2026</td><td>National</td><td>[27]</td></tr>
+<tr><td>Salaire moyen</td><td>43 500 DZD (public 61 300 ; privé 35 200), année 2022</td><td>National (ONS)</td><td>[28]</td></tr>
+<tr><td>Taux de l'euro</td><td>≈ 151 DZD officiel ; ≈ 277 DZD parallèle ; écart ≈ 80 %</td><td>National</td><td>[17][18]</td></tr>
+<tr><td>Internautes</td><td>33,49 M (janvier 2024, 72,9 %)</td><td>National</td><td>[29]</td></tr>
+<tr><td>Identités sur les réseaux sociaux</td><td>29,4 M (octobre 2026, 61,1 % de la population)</td><td>National</td><td>[29]</td></tr>
+<tr><td>Facebook / Instagram</td><td>≈ 35,2 M / ≈ 14,9 M (2026, estimations publicitaires)</td><td>National</td><td>[30]</td></tr>
+<tr><td>Bac 2026</td><td>876 201 candidats ; ≈ 327 029 admis scolarisés + ≈ 97 000 candidats libres</td><td>National</td><td>[7][8]</td></tr>
+<tr><td>Étudiants 2026-27</td><td>1 884 839</td><td>National</td><td>[9]</td></tr>
+</table>
+
+<h2>3. Taille et dynamique du marché</h2>
+<h3>3.1 Stock et flux Algérie → France</h3>
+<table>
+<tr><th>Indicateur</th><th>Valeur</th><th>Portée</th><th>Source</th></tr>
+<tr><td>Visas d'études 2019 / 2020 / 2021 / 2022</td><td>5 687 / 6 195 / 7 837 / 9 566</td><td>Algérie → France</td><td>[4]</td></tr>
+<tr><td>Visas d'études 2024</td><td>−23 % vs 2023</td><td>Algérie → France</td><td>[5]</td></tr>
+<tr><td>Visas d'études 2025</td><td>8 351 (≈ −12,7 % vs 2022, calcul)</td><td>Algérie → France</td><td>[2]</td></tr>
+<tr><td>Étudiants algériens en France 2022-23</td><td>32 147</td><td>France</td><td>[4]</td></tr>
+<tr><td>Étudiants algériens en France 2023/24 → 2024/25</td><td>34 269 → 34 758 (+1 %) ; +18 % en 5 ans (≈ +3,4 %/an, calcul)</td><td>France</td><td>[1]</td></tr>
+</table>
+<p class="note">Notes : la série de visas 2019-2022 (Campus France) et le chiffre 2025 (ambassade) peuvent différer par leur définition. En 2025, tous visas confondus, la France a délivré 204 243 visas aux Algériens (−18,3 %) [6], mais les étudiants ont été épargnés par les restrictions [33].</p>
+
+<h3>3.2 Population cible nationale</h3>
+<ul>
+<li>≈ 424 000 nouveaux bacheliers en 2026 (327 029 scolarisés + ≈ 97 000 libres, calcul) [8] ; 1 884 839 étudiants inscrits [9] ; 331 827 nouveaux bacheliers orientés à l'université en 2025 [42].</li>
+<li>[CALCUL] Les 34 758 étudiants en France représentent ≈ 1,8 % des étudiants inscrits en Algérie, cohérent avec les ≈ 2 % de mobilité de Campus France [4]. Les années et périmètres étant mélangés, c'est un ordre de grandeur.</li>
+</ul>
+
+<h3>3.3 Segments à budget élevé (cibles naturelles du plan Premium)</h3>
+<ul>
+<li>2 234 Algériens en écoles de commerce (année non précisée dans l'extrait, probablement 2023/24) [1], en hausse de 166 % sur cinq ans [5] (≈ +21,6 %/an, calcul). Frais moyens ≈ 15 568 €/an [16].</li>
+<li>1 059 Algériens en écoles d'ingénieurs en 2023/24 [5].</li>
+<li>[CALCUL] Écoles de commerce ≈ 6,4 % et écoles d'ingénieurs ≈ 3,0 % des 34 758 étudiants, soit ≈ 9,5 % au total. Près de 60 % des Algériens en France suivent des formations en sciences, santé ou voisines [41].</li>
+<li>[HYPOTHÈSE] Ces familles, capables de financer des frais élevés, sont aussi celles qui recourent le plus aux agences : c'est le cœur de cible du plan Premium (recommandation d'agences vérifiées).</li>
+</ul>
+
+<h3>3.4 Autres destinations</h3>
+<p>Selon l'UNESCO via Campus France (2021) : France 72 % (23 177), Turquie 1 095, Canada 1 053 [4]. Russie : 2 194 Algériens en 2026 contre 200 à 220 il y a dix ans (source secondaire) [26]. Allemagne : aucune donnée récente trouvée. Le MVP couvre la France, l'Allemagne et la Turquie [PLAN].</p>
+
+<h3>3.5 TAM / SAM / SOM</h3>
+<table>
+<tr><th>Niveau</th><th>Définition</th><th>Valeur</th><th>Statut</th></tr>
+<tr><td>TAM (personnes/an)</td><td>Algériens admis via Études en France</td><td>≈ 9 600 admis ; 8 351 visas</td><td>CALCUL / FAIT</td></tr>
+<tr><td>TAM (valeur, plancher)</td><td>9 600 × 20 000 DZD de frais Campus France</td><td>≈ 192 M DZD (≈ 1,27 M€) ; dépense existante, non captable</td><td>CALCUL</td></tr>
+<tr><td>SAM (plans, plafond)</td><td>9 600 admis × prix moyen payé 4 250 – 8 250 DZD</td><td>≈ 40,8 – 79,2 M DZD (≈ 270 000 – 525 000 €)</td><td>CALCUL</td></tr>
+<tr><td>SAM (plans, réaliste)</td><td>Même base × conversion payante 5 – 10 %</td><td>≈ 2,0 – 7,9 M DZD/an</td><td>HYPOTHÈSE</td></tr>
+<tr><td>SOM année 3</td><td>Scénarios prudent – base – ambitieux (chapitre 9)</td><td>0,90 – 5,16 – 17,40 M DZD</td><td>HYPOTHÈSE</td></tr>
+</table>
+<p class="note">Prix moyen payé : 75 % Standard et 25 % Premium, aux bornes basse (3 000 / 8 000 DZD) et haute (6 000 / 15 000 DZD) des intervalles de prix. Le nombre de candidats (dénominateur réel, admis et non admis, toutes destinations) n'est pas publié : il doit être demandé à Campus France Algérie. Il est plus grand que 9 600, ce qui rend le SAM ci-dessus prudent.</p>
+
+<h2>4. Analyse de la demande : les clients</h2>
+<h3>4.1 Segments</h3>
+<table>
+<tr><th>Segment</th><th>Besoin principal</th><th>Taille indicative</th><th>Plan visé</th><th>Statut</th></tr>
+<tr><td>Nouveaux bacheliers (L1)</td><td>Choisir, chiffrer, préparer le dossier et le TCF</td><td>≈ 424 000 admis/an</td><td>Gratuit → Standard</td><td>FAIT / CALCUL</td></tr>
+<tr><td>Étudiants L3/M1 vers un master</td><td>Programmes, lettre de motivation, dossier hors-DAP</td><td>Fraction de 1,88 M étudiants</td><td>Standard</td><td>HYPOTHÈSE</td></tr>
+<tr><td>Candidats à budget élevé (écoles privées, recours à une agence)</td><td>Choisir une agence fiable, éviter les arnaques</td><td>≈ 745 entrants/an en écoles de commerce</td><td>Premium</td><td>CALCUL / HYPOTHÈSE</td></tr>
+<tr><td>Parents / financeurs</td><td>Un coût total clair en DZD</td><td>Un par candidat</td><td>Prescripteurs (pas de compte dans le MVP)</td><td>HYPOTHÈSE</td></tr>
+</table>
+<p class="note">Les personas Amine (18 ans, bachelier, budget limité, plan Standard) et Sara (22 ans, L3, budget confortable, plan Premium) viennent du plan [PLAN] ; ils n'ont pas été validés par des données. Le MVP n'a que deux acteurs, l'étudiant et l'administrateur : les parents consultent le coût avec l'étudiant.</p>
+
+<h3>4.2 Accessibilité financière</h3>
+<table>
+<tr><th>Poste</th><th class="n">DZD (taux officiel 151)</th><th class="n">DZD (taux parallèle 277)</th><th class="n">Mois de SNMG (officiel)</th><th class="n">Mois de SNMG (parallèle)</th></tr>
+<tr><td>Frais non récupérables (Campus France + TCF DAP + visa)</td><td class="n">≈ 51 500</td><td class="n">≈ 51 500</td><td class="n">2,1</td><td class="n">2,1</td></tr>
+<tr><td>Licence publique (2 895 €)</td><td class="n">≈ 437 000</td><td class="n">≈ 802 000</td><td class="n">18,2</td><td class="n">33,4</td></tr>
+<tr><td>Master public (3 941 €)</td><td class="n">≈ 595 000</td><td class="n">≈ 1,09 M</td><td class="n">24,8</td><td class="n">45,5</td></tr>
+<tr><td>École de commerce (15 568 €)</td><td class="n">≈ 2,35 M</td><td class="n">≈ 4,31 M</td><td class="n">97,9</td><td class="n">179,7</td></tr>
+<tr><td><b>Plan Standard Masar Barra</b></td><td class="n" colspan="2">3 000 – 6 000 DZD</td><td class="n" colspan="2">0,13 – 0,25</td></tr>
+<tr><td><b>Plan Premium Masar Barra</b></td><td class="n" colspan="2">8 000 – 15 000 DZD</td><td class="n" colspan="2">0,33 – 0,63</td></tr>
+</table>
+<p class="note">Sources : droits de 2 895 € et 3 941 € [15] ; moyenne de 15 568 € par an sur 23 écoles de commerce [16]. Les frais non récupérables valent aussi ≈ 1,2 fois le salaire moyen de 2022. Logement et vie courante ne sont pas inclus ici (non sourcés dans cette étude) ; dans le produit, ils sont estimés par ville à partir de sites étudiants de confiance, avec sources et date [PLAN]. Les plans sont payés en dinars : ils ne dépendent pas du taux de change. [HYPOTHÈSE] La demande est concentrée sur des ménages disposant d'épargne ou d'un soutien familial, ce qui rend les erreurs de choix particulièrement coûteuses ; un plan Standard coûte entre 6 % et 12 % des seuls frais non récupérables.</p>
+
+<h3>4.3 Comportement et canaux</h3>
+<ul>
+<li>Étude sociologique à Alger : attitudes favorables et intentions de départ surtout vers la France [34] (enquête locale, non nationale). Étude de l'université Constantine 3 sur l'influence des créateurs YouTube sur la motivation à étudier à l'étranger [35].</li>
+<li>Facebook ≈ 35,2 M d'utilisateurs et Instagram ≈ 14,9 M en 2026 [30] ; Campus France Algérie y est déjà actif et conduit ses entretiens en présentiel dans ses espaces d'Alger, Oran, Constantine et Annaba [12].</li>
+<li>Aucun chiffre algérien fiable n'a été trouvé sur le budget typique des familles ni sur les canaux d'information dominants : voir chapitre 12.</li>
+</ul>
+
+<h2>5. Cadre réglementaire et procédural</h2>
+<table>
+<tr><th>Étape</th><th>Détail</th><th>Coût</th><th>Source</th></tr>
+<tr><td>1. Dossier Études en France (obligatoire)</td><td>Campagne ouverte le 1er octobre 2026 ; date limite hors-DAP repoussée au 22 décembre 2026</td><td>–</td><td>[11][39]</td></tr>
+<tr><td>2. Frais Campus France</td><td>Non remboursables</td><td>20 000 DZD (10 000 DZD demi-tarif) ; 9 000 (2020) → 12 000 (2022) → 20 000</td><td>[10][12]</td></tr>
+<tr><td>3. Certification de français</td><td>Obligatoire en hors-DAP</td><td>TCF DAP 19 500 DZD ; expression orale ou écrite 7 000 DZD chacune</td><td>[11][13]</td></tr>
+<tr><td>4. Entretien</td><td>En présentiel dans les espaces Campus France</td><td>–</td><td>[12]</td></tr>
+<tr><td>5. Visa</td><td>Capago, prestataire unique depuis le 8 avril 2025 (4 centres)</td><td>50 € + ≈ 29 €</td><td>[14]</td></tr>
+</table>
+<ul>
+<li>Aucun intermédiaire n'est habilité à traiter un dossier [10] ; Campus France met en garde contre agences et cybercafés [19]. Masar Barra est un outil de préparation : il ne dépose aucun dossier, ne détient jamais les identifiants de l'étudiant, et sa recommandation d'agences s'appuie sur des preuves vérifiées (registre de commerce, contrat écrit, politique de remboursement, prix publiés, résultats vérifiés) [PLAN].</li>
+<li>Change : l'allocation touristique (750 € adulte, 300 € mineur) est strictement personnelle [32]. Un droit de change pour scolarité à l'étranger existe (instruction 09-96) mais montants et pratique actuels n'ont pas été vérifiés.</li>
+<li>Paiement des plans : aucun paiement dans le MVP ; le plan est attribué par l'administrateur ou par un interrupteur de démonstration. Paiement en ligne en V1 (CIB, Edahabia, BaridiMob) [PLAN] ; le prestataire de paiement reste à choisir.</li>
+<li>Frais en France : décret de 2026 : 2 895 € (licence) et 3 941 € (master) contre 178 € et 254 € [15] ; exonérations plafonnées à 30 % (2026-27), 25 % (2027-28), 20 % (2028) [37] ; certaines universités refusent la hausse [38].</li>
+<li>Données personnelles : le cahier s'appuie sur la loi 18-07 (consentements explicites, CV supprimé après confirmation du profil) [PLAN] ; son application n'a pas été vérifiée juridiquement ici.</li>
+</ul>
+
+<h2>6. Concurrence et alternatives</h2>
+<table>
+<tr><th>Alternative</th><th>Apport</th><th>Limites constatées ou supposées</th><th>Source</th></tr>
+<tr><td>Campus France Algérie / Institut français</td><td>Officiel ; procédure obligatoire</td><td>N'affiche pas de budget global en DZD ni de comparaison (HYPOTHÈSE) ; aucun intermédiaire habilité</td><td>[10]</td></tr>
+<tr><td>Agences privées</td><td>Accompagnement personnalisé</td><td>Prix non publics ; mises en garde officielles ; un réseau démantelé a escroqué 75 personnes</td><td>[19][21]</td></tr>
+<tr><td>Groupes Facebook / Telegram, YouTube</td><td>Gratuit, témoignages</td><td>Non vérifié ; aucun inventaire disponible</td><td>[35]</td></tr>
+<tr><td>Plateformes mondiales (ex. ApplyBoard)</td><td>Large réseau</td><td>Ni dinar ni arabe ni procédure algérienne (HYPOTHÈSE ; non vérifié)</td><td>[PLAN]</td></tr>
+<tr><td>IA généraliste</td><td>Réponses générales</td><td>Pas de catalogue vérifié ni de coût sourcé (HYPOTHÈSE)</td><td>[PLAN]</td></tr>
+</table>
+<p>Aucun benchmark systématique des concurrents n'a été réalisé : ne pas affirmer qu'aucun outil comparable n'existe sans vérification. <b>Forces de Masar Barra :</b> profil construit à partir du CV, chances d'admission, coût total en DZD, vérification des pièces du dossier, relecture de la lettre de motivation (sans la réécrire), alertes d'échéances, et recommandation d'agences vérifiées pour ceux qui le peuvent ; neutralité du classement : aucun établissement ni aucune agence ne paie pour être classé [PLAN]. <b>Faiblesses :</b> absence de données de résultats propres, dépendance à des données à mettre à jour chaque semaine.</p>
+
+<h2>7. Tendances et environnement (PESTEL condensé)</h2>
+<table>
+<tr><th>Dimension</th><th>Constat</th><th>Source</th></tr>
+<tr><td>Politique</td><td>Visas tous motifs −18,3 % en 2025 ; étudiants épargnés ; l'ambassadeur de France évoque un retour vers 250 000 visas, démenti côté Élysée et Alger</td><td>[6][33][36]</td></tr>
+<tr><td>Économique</td><td>Écart de change ≈ 80 % ; SNMG relevé à 24 000 DZD ; hausse des droits en France</td><td>[17][18][27][15]</td></tr>
+<tr><td>Social</td><td>Population connectée et jeune ; usage massif de Facebook et Instagram</td><td>[29][30]</td></tr>
+<tr><td>Technologique</td><td>Internet 72,9 % (2024) ; 61,1 % d'identités sociales (octobre 2026)</td><td>[29]</td></tr>
+<tr><td>Légal</td><td>Décret 2026 sur les droits en France ; loi 18-07 sur les données personnelles</td><td>[15]</td></tr>
+<tr><td>Diversification</td><td>Russie ×10 en une décennie ; Campus France promeut les programmes en anglais</td><td>[26][22]</td></tr>
+</table>
+
+<h2>8. Offre, prix et modèle économique</h2>
+<p>Le modèle est <b>payé par l'étudiant</b>, en paiement unique par projet d'études ; Premium inclut Standard [PLAN]. Les intervalles de prix sont des [HYPOTHÈSES] : trois niveaux de prix par plan sont testés par l'enquête du hackathon (bornes basse, médiane, haute).</p>
+<table>
+<tr><th>Fonctionnalité</th><th>Gratuit</th><th>Standard</th><th>Premium</th></tr>
+<tr><td><b>Prix (paiement unique)</b></td><td><b>0 DZD</b></td><td><b>3 000 – 6 000 DZD</b></td><td><b>8 000 – 15 000 DZD</b></td></tr>
+<tr><td>Inscription, profil construit à partir du CV, champs manquants</td><td>✔</td><td>✔</td><td>✔</td></tr>
+<tr><td>Matching (score et chances)</td><td>3 premiers résultats</td><td>Tous + filtres + comparaison</td><td>Tous + filtres + comparaison</td></tr>
+<tr><td>Coût de la première année en DZD</td><td>1 programme</td><td>Tous, 3 scénarios</td><td>Tous, 3 scénarios</td></tr>
+<tr><td>Assistant de candidature (liste de pièces, vérification des documents, coffre-fort)</td><td>–</td><td>✔</td><td>✔</td></tr>
+<tr><td>Relecture de la lettre de motivation</td><td>–</td><td>✔ (usage raisonnable)</td><td>✔ (usage raisonnable)</td></tr>
+<tr><td>Tableau de bord et alertes d'échéances par e-mail (J−14, J−7, J−2)</td><td>–</td><td>✔</td><td>✔</td></tr>
+<tr><td>Recommandation d'agences de confiance</td><td>Aperçu verrouillé (nombre seulement)</td><td>Aperçu verrouillé (nombre seulement)</td><td>✔</td></tr>
+</table>
+<p><b>Justification des intervalles</b> [CALCUL / HYPOTHÈSE] :</p>
+<ul>
+<li><b>Standard 3 000 – 6 000 DZD</b> (≈ 20 – 40 € au taux officiel) : 15 % à 31 % du TCF DAP (19 500 DZD) [13] et 15 % à 30 % des frais Campus France (20 000 DZD) [10], soit 0,13 à 0,25 mois de SNMG [27]. Ordre de grandeur d'une dépense déjà acceptée pour préparer un dossier, pour un service qui évite de perdre ces frais non remboursables.</li>
+<li><b>Premium 8 000 – 15 000 DZD</b> (≈ 53 – 99 € au taux officiel) : reste inférieur aux seuls frais Campus France, soit 0,33 à 0,63 mois de SNMG. Il s'adresse aux familles qui paieront de toute façon une agence ; les prix des agences n'étant pas publics, le rapport au prix d'une agence est à mesurer dans l'enquête (hypothèse H4 du plan).</li>
+<li><b>Gratuit</b> : produit d'acquisition (profil, 3 meilleurs résultats, coût d'un programme) diffusé par les réseaux sociaux et les clubs étudiants.</li>
+</ul>
+<p><b>Neutralité :</b> le classement des programmes et des agences n'est jamais influencé par un intérêt commercial ; aucune agence ne paie pour être classée ni mise en avant ; les signalements d'annonces trompeuses sont confirmés par l'administrateur, preuves à l'appui, sans jamais employer le mot « fraude » [PLAN].</p>
+<div class="box">
+<p><b>Hors périmètre du MVP (feuille de route)</b> : commissions versées par des établissements (les benchmarks internationaux vont de 10 % à 17,4 % des frais de première année [23][24] ; les écoles françaises recrutent via des agents à l'étranger [25] ; le traitement de ces recettes au regard des règlements de change 21-01 et 26-02 n'est pas confirmé [31]), partenariats logement et assurance, simulateur d'entretien, assistant conversationnel (RAG), comptes parents. Aucune de ces sources de revenu n'est incluse dans les prévisions ci-dessous.</p>
+</div>
+
+<h2>9. Prévisions financières (3 ans, recettes uniquement)</h2>
+<p>Aucun coût d'exploitation n'est inclus : hors crédit IA de 50 000 DZD déjà disponible pour le hackathon et le pilote [PLAN], aucune donnée sourcée n'a été trouvée sur l'hébergement ou les salaires. Les recettes sont en DZD et ne dépendent pas du taux de change ; les équivalents en euros sont au taux officiel de 151 DZD/€.</p>
+
+<h3>9.1 Hypothèses</h3>
+<table class="keep">
+<tr><th>Variable</th><th class="n">Prudent</th><th class="n">Base</th><th class="n">Ambitieux</th></tr>
+<tr><td>Nouveaux inscrits A1 / A2 / A3</td><td class="n">1 000 / 2 500 / 4 500</td><td class="n">2 500 / 6 000 / 11 000</td><td class="n">5 000 / 12 000 / 20 000</td></tr>
+<tr><td>Conversion payante (Standard + Premium)</td><td class="n">5 %</td><td class="n">7,5 %</td><td class="n">10 %</td></tr>
+<tr><td>Part de Premium parmi les payants</td><td class="n">20 %</td><td class="n">25 %</td><td class="n">30 %</td></tr>
+<tr><td>Prix Standard (DZD)</td><td class="n">3 000</td><td class="n">4 500</td><td class="n">6 000</td></tr>
+<tr><td>Prix Premium (DZD)</td><td class="n">8 000</td><td class="n">11 500</td><td class="n">15 000</td></tr>
+<tr><td>Prix moyen par étudiant payant (DZD)</td><td class="n">4 000</td><td class="n">6 250</td><td class="n">8 700</td></tr>
+</table>
+<p class="note">Toutes ces valeurs sont des [HYPOTHÈSES]. Les prix Standard et Premium des scénarios prudent et ambitieux sont les bornes des intervalles du chapitre 8 ; le scénario de base prend leur milieu. Chaque étudiant paie une fois par projet d'études : les inscrits d'une année sont de nouveaux candidats.</p>
+
+<h3>9.2 Résultats (DZD)</h3>
+<table class="keep">
+<tr><th>Scénario</th><th>Flux</th><th class="n">Année 1</th><th class="n">Année 2</th><th class="n">Année 3</th></tr>
+<tr><td rowspan="4">Prudent</td><td>Étudiants payants</td><td class="n">50</td><td class="n">125</td><td class="n">225</td></tr>
+<tr><td>Standard</td><td class="n">120 000</td><td class="n">300 000</td><td class="n">540 000</td></tr>
+<tr><td>Premium</td><td class="n">80 000</td><td class="n">200 000</td><td class="n">360 000</td></tr>
+<tr class="tot"><td>Total</td><td class="n">200 000</td><td class="n">500 000</td><td class="n">900 000</td></tr>
+<tr><td rowspan="4">Base</td><td>Étudiants payants</td><td class="n">≈ 188</td><td class="n">450</td><td class="n">825</td></tr>
+<tr><td>Standard</td><td class="n">0,63 M</td><td class="n">1,52 M</td><td class="n">2,78 M</td></tr>
+<tr><td>Premium</td><td class="n">0,54 M</td><td class="n">1,29 M</td><td class="n">2,37 M</td></tr>
+<tr class="tot"><td>Total</td><td class="n">1,17 M</td><td class="n">2,81 M</td><td class="n">5,16 M</td></tr>
+<tr><td rowspan="4">Ambitieux</td><td>Étudiants payants</td><td class="n">500</td><td class="n">1 200</td><td class="n">2 000</td></tr>
+<tr><td>Standard</td><td class="n">2,10 M</td><td class="n">5,04 M</td><td class="n">8,40 M</td></tr>
+<tr><td>Premium</td><td class="n">2,25 M</td><td class="n">5,40 M</td><td class="n">9,00 M</td></tr>
+<tr class="tot"><td>Total</td><td class="n">4,35 M</td><td class="n">10,44 M</td><td class="n">17,40 M</td></tr>
+</table>
+<p class="note">Équivalents année 3 au taux officiel : prudent ≈ 6 000 €, base ≈ 34 000 €, ambitieux ≈ 115 000 €. Étudiants payants en année 3 rapportés aux ≈ 9 600 admis annuels (ordre de grandeur) : prudent 2,3 %, base 8,6 %, ambitieux 20,8 %. Le scénario ambitieux suppose donc de compter aussi les candidats non admis et d'autres destinations.</p>
+
+<h3>9.3 Sensibilité (année 3, 11 000 inscrits, 25 % de Premium)</h3>
+<table class="keep">
+<tr><th>Conversion payante</th><th class="n">Prix bas (3 000 / 8 000 DZD) — moyenne 4 250</th><th class="n">Prix médian (4 500 / 11 500 DZD) — moyenne 6 250</th><th class="n">Prix haut (6 000 / 15 000 DZD) — moyenne 8 250</th></tr>
+<tr><td>5 % (550 payants)</td><td class="n">2,34 M</td><td class="n">3,44 M</td><td class="n">4,54 M</td></tr>
+<tr><td>7,5 % (825 payants)</td><td class="n">3,51 M</td><td class="n">5,16 M</td><td class="n">6,81 M</td></tr>
+<tr><td>10 % (1 100 payants)</td><td class="n">4,68 M</td><td class="n">6,88 M</td><td class="n">9,08 M</td></tr>
+</table>
+
+<h3>9.4 Lecture</h3>
+<ul>
+<li>Sans commission, les recettes reposent entièrement sur deux variables : la <b>conversion payante</b> et la <b>part de Premium</b>. Dans le scénario de base, chaque +10 points de part Premium ajoute ≈ 700 DZD au prix moyen (+11 %).</li>
+<li>Les recettes sont plus faibles qu'avec un modèle à commissions (la v1.0 prévoyait 14,35 M DZD en année 3, dont 55 à 73 % de commissions) : c'est le prix de la neutralité, qui est aussi l'argument de confiance face aux agences.</li>
+<li>Seuil de rentabilité : chaque tranche de 1 M DZD de coûts annuels exige ≈ 160 étudiants payants au prix moyen de base (6 250 DZD) ; une tranche de 10 000 € (≈ 1,51 M DZD) en exige ≈ 242. Les coûts réels restent à renseigner.</li>
+<li>Calendrier de trésorerie : les ventes se concentrent pendant la campagne Études en France (1er octobre à décembre/mars) ; il n'y a pas de délai d'encaissement lié aux rentrées.</li>
+</ul>
+
+<h2>10. Stratégie d'entrée sur le marché</h2>
+<ol>
+<li><b>Maintenant (décembre 2026)</b> : démonstrateur avec 5 profils synthétiques ; accroche saisonnière : date limite hors-DAP du 22 décembre 2026 [11].</li>
+<li><b>Enquête du hackathon</b> : 20 à 30 étudiants ; conscience du coût total en DZD (H1), confiance (H2), consentement à payer Standard aux prix 3 000 / 4 500 / 6 000 DZD (H3) et Premium aux prix 8 000 / 11 500 / 15 000 DZD (H4) [PLAN].</li>
+<li><b>Pilote (3 mois)</b> : 200 étudiants via clubs universitaires ; mesure de la conversion Gratuit → Standard → Premium ; recueil des vrais taux d'admission ; paiement en ligne dès qu'un prestataire est choisi.</li>
+<li><b>Canaux</b> : Facebook et Instagram (audiences de 35,2 M et 14,9 M [30]), créateurs YouTube [35], clubs étudiants, parents. Relations avec les 4 espaces Campus France (Alger, Oran, Constantine, Annaba) [12] sans jamais se présenter comme intermédiaire.</li>
+</ol>
+
+<h2>11. Risques et mitigation</h2>
+<table>
+<tr><th>Risque</th><th>Indice</th><th>Mitigation</th></tr>
+<tr><td>Politique de visas</td><td>Tous visas −18,3 % en 2025 ; visas d'études −23 % en 2024 [5][6]</td><td>Catalogue sur 3 pays dès le MVP (France, Allemagne, Turquie) ; ouverture à d'autres destinations</td></tr>
+<tr><td>Confusion avec une agence</td><td>Aucun intermédiaire habilité [10][19]</td><td>Outil de préparation ; ne jamais déposer de dossier ni détenir les identifiants ; recommandation d'agences fondée sur des preuves, sans placement payant</td></tr>
+<tr><td>Consentement à payer incertain</td><td>Aucune donnée publique</td><td>Intervalles de prix testés par l'enquête puis le pilote ; plan Gratuit utile pour acquérir</td></tr>
+<tr><td>Choc sur les frais en France</td><td>Décret de 2026 [15][37]</td><td>Calculateur de coût mis à jour ; programmes en anglais [22] ; Allemagne et Turquie au catalogue</td></tr>
+<tr><td>Données obsolètes</td><td>Frais Campus France ×2,2 en 6 ans (9 000 → 20 000 DZD) [12][10]</td><td>Source et date par donnée ; alerte à 6 mois ; mise à jour hebdomadaire des programmes ; logement et assurance recherchés par IA sur des sites de confiance, avec sources</td></tr>
+<tr><td>Coût de l'IA</td><td>Crédit de 50 000 DZD [PLAN]</td><td>Plafond de dépense quotidien, cache, journal de chaque appel, plus petit modèle suffisant</td></tr>
+<tr><td>Paiement en ligne (V1)</td><td>Pas de paiement dans le MVP</td><td>CIB, Edahabia, BaridiMob via un prestataire agréé, à valider avant le lancement payant</td></tr>
+<tr><td>Confiance</td><td>Fraudes TCF et réseaux d'escrocs [20][21]</td><td>Neutralité du classement ; communication transparente ; avertissements sur les agences avec preuves</td></tr>
+</table>
+
+<h2>12. Données manquantes et plan de validation</h2>
+<table>
+<tr><th>Donnée manquante</th><th>Comment l'obtenir</th></tr>
+<tr><td>Candidats par an à Campus France Algérie</td><td>Demande à Campus France Algérie et à l'ambassade</td></tr>
+<tr><td>Consentement à payer Standard et Premium (H3, H4)</td><td>Enquête du hackathon à 3 niveaux de prix, puis conversion réelle pendant le pilote</td></tr>
+<tr><td>Prix des agences en DZD (référence pour Premium)</td><td>Relevé de prix publics et entretiens (après le hackathon)</td></tr>
+<tr><td>Budget des familles, canaux d'information</td><td>Enquête auprès d'étudiants (pilote)</td></tr>
+<tr><td>Gain de temps et précision du profil construit à partir du CV (H5)</td><td>Test chronométré avec 5 étudiants ; précision mesurée sur 10 CV d'exemple</td></tr>
+<tr><td>Coûts d'exploitation (IA, hébergement, équipe)</td><td>Devis fournisseurs ; journal des dépenses IA du hackathon</td></tr>
+</table>
+
+<h2>13. Écarts de données et corrections</h2>
+<table>
+<tr><th>Point</th><th>Écart constaté</th><th>Choix retenu</th></tr>
+<tr><td>Frais Campus France</td><td>178 € (cahier ; guide commercial VisaConnect [40]) contre 20 000 DZD officiels [10] (≈ 132 € à 151). [HYPOTHÈSE] 178 € est aussi le droit de licence européen [15]</td><td>20 000 DZD</td></tr>
+<tr><td>Étudiants en France 2024/25</td><td>34 758 [1] contre 27 675 (périmètre plus étroit) [22]</td><td>34 758, périmètre indiqué</td></tr>
+<tr><td>Taux de réussite des candidats libres</td><td>31,43 % contre 43,31 % selon les sources</td><td>Non utilisé ; on utilise les admis</td></tr>
+<tr><td>Frais de visa</td><td>50 € + 29 € [14] contre 99 € sur d'autres sites</td><td>50 € + 29 € (à vérifier)</td></tr>
+<tr><td>SNMG</td><td>24 000 DZD (décret 26-01) [27] contre 20 000, 25 000 ou 36 000 sur des sites secondaires</td><td>24 000 DZD</td></tr>
+<tr><td>Réseaux sociaux</td><td>Facebook 24,85 M (2024) [29] contre ≈ 35,2 M (2026) [30] : méthodes différentes</td><td>Non additionnés</td></tr>
+</table>
+
+<h2>14. Points à vérifier avant le jury</h2>
+<ol>
+<li>Frais Campus France : vérifier le montant sur le site officiel et corriger le cahier et le plan d'équipe (178 € → 20 000 DZD), y compris dans le pitch.</li>
+<li>Frais de visa : confirmer 50 € + ≈ 29 € (Capago) contre 99 € annoncés ailleurs.</li>
+<li>Prix : remplacer les intervalles par les résultats de l'enquête (prix accepté par la majorité) avant de figer la diapositive « modèle économique ».</li>
+<li>Paiement en ligne (après le hackathon) : choisir un prestataire agréé pour CIB et Edahabia et vérifier les conditions.</li>
+</ol>
+
+<h2>15. Changements par rapport à la v1.0</h2>
+<table>
+<tr><th>Partie</th><th>v1.0</th><th>v2.0 (alignée sur le plan d'équipe)</th></tr>
+<tr><td>Modèle économique</td><td>Packs payants + commissions des écoles privées (55 à 73 % des recettes en année 3) ; badge « Partenaire »</td><td>Gratuit / Standard / Premium payés par l'étudiant ; aucune commission ni partenariat universitaire ; commissions déplacées dans la feuille de route</td></tr>
+<tr><td>Prix</td><td>Packs de 1 500 à 10 000 DZD, prix uniques par scénario</td><td>Intervalles en DZD : Standard 3 000 – 6 000, Premium 8 000 – 15 000</td></tr>
+<tr><td>Prévisions</td><td>2,30 → 7,40 → 14,35 M DZD (base)</td><td>1,17 → 2,81 → 5,16 M DZD (base) ; année 3 entre 0,90 et 17,40 M DZD</td></tr>
+<tr><td>TAM / SAM / SOM</td><td>Pool de commissions 0,75 – 1,74 M€</td><td>SAM recalculé sur les plans ; pool de commissions retiré</td></tr>
+<tr><td>Fonctionnalités citées</td><td>Entretien, comptes parents</td><td>Entretien et comptes parents hors MVP ; ajout du profil construit à partir du CV, de la relecture de lettre, des alertes d'échéances et de la recommandation d'agences (Premium)</td></tr>
+<tr><td>Personas</td><td>Amine, Sara, M. Kamel (parent)</td><td>Amine (Standard), Sara (Premium) ; les parents sont des prescripteurs, sans compte</td></tr>
+<tr><td>Stratégie et risques</td><td>Partenariats écoles, risques d'encaissement de commissions</td><td>Enquête de prix, pilote, paiement en ligne V1, coût de l'IA ; risques recentrés sur la conversion et la confiance</td></tr>
+</table>
+
+<h2>16. Sources</h2>
+<ol class="src">
+<li>Algérie360, chiffres Campus France 2025 : https://www.algerie360.com/etudiants-etrangers-en-france-lalgerie-depasse-toujours-la-chine-derriere-le-maroc/</li>
+<li>ObservAlgérie, visas 2025 : https://observalgerie.com/2025/10/01/immigration/etudes-en-france-voici-le-nombre-de-visas-accordes-aux-algeriens-en-2025/</li>
+<li>TSA, 87 % de visas après acceptation : https://www.tsa-algerie.com/?p=279014</li>
+<li>Campus France, fiche mobilité Algérie : https://ressources.campusfrance.org/publications/mobilite_pays/fr/algerie_fr.pdf</li>
+<li>TSA, cinq chiffres clés : https://www.tsa-algerie.com/etudiants-algeriens-en-france-cinq-chiffres-cles-a-retenir/</li>
+<li>Afrik.com, visas 2025 : https://www.afrik.com/france-malgre-la-chute-des-visas-les-etudiants-algeriens-tirent-leur-epingle-du-jeu</li>
+<li>Algérie360, bac 2026 (candidats) : https://www.algerie360.com/bac-2026-saadaoui-annonce-des-coupures-dinternet-ciblees/</li>
+<li>TSA, résultats du bac 2026 : https://www.tsa-algerie.com/bac-2026-en-algerie-taux-de-reussite-3-filles-sur-le-podium-tizi-ouzou-indetronable/</li>
+<li>APS via AllAfrica, rentrée 2026-27 : https://fr.allafrica.com/stories/202609220137.html</li>
+<li>Algérie360, Études en France (frais, intermédiaires) : https://www.algerie360.com/etudes-en-france-2025-pour-algeriens-5-etapes-cles-pour-reussir-sa-candidature/</li>
+<li>Algérie360, date limite hors-DAP : https://www.algerie360.com/etudes-france-prolongation-candidatures-hors-dap-2026/</li>
+<li>Campus France Algérie, brochures : https://algerie.campusfrance.org/system/files/medias/documents/2019-11/Mon%20projet%20personnel%202020_0.pdf et https://algerie.campusfrance.org/system/files/medias/documents/2022-09/INVER.pdf</li>
+<li>Algérie360, tarifs TCF de l'IFA : https://www.algerie360.com/lifa-alerte-tomber-dans-cette-arnaque-peut-vous-couter-votre-visa-pour-la-france/</li>
+<li>Les Afriques, visa France depuis l'Algérie : https://lesafriques.com/2026/09/visa-france-algerie-demarches-delais-couts-2026/</li>
+<li>Service-public.gouv.fr, droits d'inscription : https://www.service-public.gouv.fr/particuliers/actualites/A18927</li>
+<li>L'Étudiant, frais des écoles de commerce : https://www.letudiant.fr/etudes/ecole-de-commerce/combien-paierez-vous-une-ecole-de-commerce-selon-votre-echelon-de-bourse.html</li>
+<li>ObservAlgérie, taux de change du 16 novembre 2026 : https://observalgerie.com/2026/11/16/economie/taux-de-change-en-algerie-leuro-baisse-face-au-dinar-voici-les-cours-officiel-et-parallele/</li>
+<li>Algérie360, FMI et écart de change : https://www.algerie360.com/marche-noir-devises-fmi-flexibilite-taux-de-change/</li>
+<li>ObservAlgérie, mises en garde de Campus France : https://observalgerie.com/2025/10/22/societe/visa-detudes-les-mises-en-garde-de-campus-france/</li>
+<li>ObservAlgérie, fraude au TCF : https://observalgerie.com/2025/09/10/immigration/rendez-vous-tcf-mise-en-garde-de-linstitut-francais-dalgerie/</li>
+<li>Business Cool, réseau démantelé : https://business-cool.com/decryptage/international/arnaque-aux-etudes-a-letranger-un-reseau-demantele-en-algerie/</li>
+<li>TSA, programmes en anglais et 27 675 étudiants : https://www.tsa-algerie.com/?p=299012</li>
+<li>ICEF Monitor, commissions des agents : https://monitor.icef.com/?p=13527</li>
+<li>ICEF Monitor, enquête 2026 : https://monitor.icef.com/?p=48487</li>
+<li>L'Étudiant, agents à l'étranger : https://www.letudiant.fr/educpros/actualite/recrutements-d-etudiants-a-l-etranger-les-commerciaux-pivots-de-la-strategie-des-ecoles.html</li>
+<li>Algérie360, Algériens en Russie : https://www.algerie360.com/russie-algerie-le-nombre-detudiants-algeriens-en-russie-multiplie-par-dix-en-une-decennie/</li>
+<li>Algérie360, SNMG à 24 000 DZD : https://www.algerie360.com/salaire-minimum-la-hausse-du-a-24-000-da-officiellement-entree-en-vigueur/</li>
+<li>TSA, salaire moyen ONS 2022 : https://www.tsa-algerie.com/?p=283980</li>
+<li>DataReportal, Algérie : https://datareportal.com/reports/digital-2027-algeria et https://datareportal.com/reports/digital-2024-algeria</li>
+<li>NapoleonCat, réseaux sociaux en Algérie 2026 : https://stats.napoleoncat.com/social-media-users-in-algeria/2026/</li>
+<li>Banque d'Algérie, règlement 21-01 : https://www.bank-of-algeria.dz/stoodroa/2023/01/reglement202101.pdf ; TSA, règlement 26-02 : https://www.tsa-algerie.com/?p=299070</li>
+<li>AllAfrica, allocation touristique : https://fr.allafrica.com/stories/202507210307.html ; usage personnel : https://news.radioalgerie.dz/fr/node/69009</li>
+<li>TSA, étudiants épargnés par les restrictions : https://www.tsa-algerie.com/?p=274987</li>
+<li>Revue algérienne des études sociologiques : https://asjp.cerist.dz/en/articleAparaitre/2519583</li>
+<li>Université Constantine 3, influence de YouTube : https://dspace.univ-constantine3.dz/jspui/bitstream/123456789/213/</li>
+<li>Algérie360, 250 000 visas : https://www.algerie360.com/la-france-veut-de-nouveau-delivrer-250-000-visas-par-an-aux-algeriens-la-droite-et-le-rn-en-ebullition/ ; JDD, démenti : https://www.lejdd.fr/International/visas-algeriens-tebboune-affirme-navoir-jamais-demande-un-quota-a-la-france-179964</li>
+<li>CIDJ, plafonds d'exonération : https://www.cidj.com/s-orienter/apres-le-bac/etudiants-etrangers-la-hausse-des-frais-d-inscription-appliquee-des-2026</li>
+<li>Algérie360, Sorbonne Université : https://www.algerie360.com/etudiants-etrangers-cette-universite-francaise-refuse-la-hausse-des-frais-dinscription/</li>
+<li>Mediaterranee, campagne rentrée 2027 : https://www.mediaterranee.com/guides/etudier-en-france-depuis-le-maghreb-visa-titre-de-sejour-et-aides</li>
+<li>VisaConnect Africa (origine du 178 €) : https://visaconnectafrica.com/guides-pratiques/etudier-en-france-depuis-algerie</li>
+<li>Assemblée nationale, question écrite 10230 : https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10230.pdf</li>
+<li>APS via AllAfrica, orientation des bacheliers 2025 : https://fr.allafrica.com/stories/202508070407.html</li>
+</ol>
+</body></html>
