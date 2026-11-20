@@ -1,0 +1,18 @@
+{
+  "bac_year":        {"fr": "En quelle année avez-vous obtenu votre bac ?", "ar": "في أي سنة تحصلت على البكالوريا؟", "type": "number"},
+  "bac_stream":      {"fr": "Quelle est votre filière de bac ?", "ar": "ما هي شعبة البكالوريا الخاصة بك؟", "type": "choice",
+                      "options": ["math", "sciences", "tech_math", "management", "letters", "languages", "other"]},
+  "bac_avg":         {"fr": "Quelle est votre moyenne au bac (sur 20) ?", "ar": "ما هو معدلك في البكالوريا (من 20)؟", "type": "number"},
+  "level":           {"fr": "Quel est votre niveau d'études actuel ?", "ar": "ما هو مستواك الدراسي الحالي؟", "type": "choice",
+                      "options": ["bac", "L1", "L2", "L3", "M1", "M2"]},
+  "major":           {"fr": "Quelle est votre spécialité ?", "ar": "ما هو تخصصك؟", "type": "text"},
+  "lang_fr":         {"fr": "Quel est votre niveau de français (A1 à C2) ?", "ar": "ما هو مستواك في اللغة الفرنسية (من A1 إلى C2)؟", "type": "choice",
+                      "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+  "lang_en":         {"fr": "Quel est votre niveau d'anglais (A1 à C2) ?", "ar": "ما هو مستواك في اللغة الإنجليزية (من A1 إلى C2)؟", "type": "choice",
+                      "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+  "budget_dzd":      {"fr": "Quel budget annuel votre famille peut-elle consacrer à vos études (en dinars) ?", "ar": "ما هي الميزانية السنوية التي يمكن لعائلتك تخصيصها لدراستك (بالدينار)؟", "type": "number"},
+  "target_countries":{"fr": "Dans quels pays souhaitez-vous étudier ?", "ar": "في أي بلدان ترغب في الدراسة؟", "type": "multi",
+                      "options": ["FR", "DE", "TR"]},
+  "target_level":    {"fr": "Quel niveau visez-vous ?", "ar": "ما هو المستوى الذي تستهدفه؟", "type": "choice",
+                      "options": ["L1", "L2", "L3", "M1", "M2"]}
+}
