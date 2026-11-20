@@ -1,0 +1,98 @@
+{
+  "fx": {
+    "rate_dzd": 150.2,
+    "rate_type": "official",
+    "source": "api",
+    "fetched_at": "2026-11-20T06:00:00Z",
+    "history": [148.9, 149.3, 149.1, 149.7, 149.9, 149.6, 150.2]
+  },
+  "kpis": { "cities": 42, "queued": 3, "thin": 1, "jumps": 2 },
+  "thin_alert": { "city": "Grenoble", "offers": 4 },
+  "cities": [
+    {
+      "id": "c-lyon",
+      "city": "Lyon",
+      "country": "FR",
+      "housing_eur": 430,
+      "range_eur": [320, 540],
+      "sample_size": 14,
+      "insurance_eur": 239,
+      "origin": "ai",
+      "refreshed_at": "2026-11-01"
+    },
+    {
+      "id": "c-lille",
+      "city": "Lille",
+      "country": "FR",
+      "housing_eur": 410,
+      "range_eur": [300, 520],
+      "sample_size": 11,
+      "insurance_eur": 239,
+      "origin": "ai",
+      "refreshed_at": "2026-11-01"
+    },
+    {
+      "id": "c-grenoble",
+      "city": "Grenoble",
+      "country": "FR",
+      "housing_eur": 395,
+      "range_eur": null,
+      "sample_size": 4,
+      "insurance_eur": 239,
+      "origin": "thin",
+      "refreshed_at": "2026-11-20"
+    },
+    {
+      "id": "c-dresden",
+      "city": "Dresden",
+      "country": "DE",
+      "housing_eur": 380,
+      "range_eur": [290, 470],
+      "sample_size": 9,
+      "insurance_eur": 1320,
+      "origin": "admin_verified",
+      "refreshed_at": "2026-10-28"
+    },
+    {
+      "id": "c-munich",
+      "city": "Munich",
+      "country": "DE",
+      "housing_eur": 690,
+      "range_eur": [520, 880],
+      "sample_size": 12,
+      "insurance_eur": 1320,
+      "origin": "jump",
+      "refreshed_at": "2026-11-01"
+    },
+    {
+      "id": "c-liege",
+      "city": "Liège",
+      "country": "BE",
+      "housing_eur": 450,
+      "range_eur": [340, 560],
+      "sample_size": 8,
+      "insurance_eur": 180,
+      "origin": "ai",
+      "refreshed_at": "2026-11-01"
+    },
+    {
+      "id": "c-leuven",
+      "city": "Louvain",
+      "country": "BE",
+      "housing_eur": null,
+      "range_eur": null,
+      "sample_size": null,
+      "insurance_eur": null,
+      "origin": "queued",
+      "refreshed_at": null
+    }
+  ],
+  "trusted_sources": [
+    { "domain": "crous.fr", "scope": "France · logement", "active": true },
+    { "domain": "studapart.com", "scope": "France · logement", "active": true },
+    { "domain": "wg-gesucht.de", "scope": "Allemagne · logement", "active": true },
+    { "domain": "studentenwerk-dresden.de", "scope": "Allemagne · logement", "active": true },
+    { "domain": "kotplanet.be", "scope": "Belgique · logement", "active": true },
+    { "domain": "heyme.care", "scope": "France · assurance", "active": false }
+  ]
+}

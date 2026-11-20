@@ -1,0 +1,56 @@
+{
+  "next_step": {
+    "code": "FIX_NAME_MISMATCH",
+    "label": "Corrigez le nom sur votre relevé du bac",
+    "detail": "Votre passeport indique BELKACEM, votre relevé BELKASSEM. Corrigez-le avant de payer les frais Campus France.",
+    "link": "/file"
+  },
+  "readiness": 64,
+  "deadlines": [
+    {
+      "application_id": "ap-1",
+      "program_id": "p-01",
+      "institution": "Université Lyon 1",
+      "program": "Licence Mathématiques",
+      "deadline": "2027-01-15",
+      "days_left": 56,
+      "muted": false,
+      "status": "preparing",
+      "file_ready": 64
+    },
+    {
+      "application_id": "ap-2",
+      "program_id": "p-02",
+      "institution": "TU Dresden",
+      "program": "B.Sc. Computer Science",
+      "deadline": "2027-01-31",
+      "days_left": 72,
+      "muted": false,
+      "status": "not_started",
+      "file_ready": 20
+    },
+    {
+      "application_id": "ap-3",
+      "program_id": "p-03",
+      "institution": "Université de Liège",
+      "program": "Bachelier Ingénieur civil",
+      "deadline": "2027-03-01",
+      "days_left": 101,
+      "muted": true,
+      "status": "submitted",
+      "file_ready": 100
+    }
+  ],
+  "stats": { "matches": 24, "days_to_next_deadline": 56, "lowest_cost_dzd": 1380000, "alerts_this_month": 3 },
+  "top_matches": [
+    { "program_id": "p-01", "country": "FR", "label": "Licence Mathématiques · Lyon", "score": 86 },
+    { "program_id": "p-02", "country": "DE", "label": "B.Sc. Computer Science · Dresden", "score": 71 }
+  ],
+  "agency_suggestion": false,
+  "agencies_count": 6,
+  "profile_summary": {
+    "bac": "Maths · 14,20 · 2025",
+    "languages": "Français B1 · Anglais B2",
+    "budget_dzd": 1800000
+  }
+}

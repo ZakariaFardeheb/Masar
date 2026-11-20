@@ -1,0 +1,19 @@
+{
+  "full_name": "Amine Belkacem",
+  "date_of_birth": "2007-03-14",
+  "wilaya": "Sétif",
+  "commune": "El Eulma",
+  "bac_year": 2025,
+  "bac_stream": "Mathématiques",
+  "bac_avg": 14.2,
+  "level": "Bac",
+  "lang_fr": "B1",
+  "lang_en": "B2",
+  "budget_dzd": 1800000,
+  "has_guarantor": true,
+  "target_countries": ["FR", "DE", "BE"],
+  "target_level": "L1",
+  "completeness": 100,
+  "confirmed_at": "2026-11-12T09:40:00Z",
+  "cv_deleted": true
+}

@@ -1,0 +1,926 @@
+{
+  "meta": {
+    "title": "Masar — votre parcours pour étudier à l'étranger",
+    "description": "Profil depuis votre CV, chances honnêtes, coût total en dinars et toutes les dates limites, au même endroit."
+  },
+  "common": {
+    "close": "Fermer",
+    "switchLanguage": "Changer de langue",
+    "mainNav": "Navigation principale",
+    "profile": "Mon profil",
+    "logout": "Se déconnecter",
+    "openMenu": "Ouvrir le menu",
+    "searchProgrammes": "Rechercher une formation",
+    "notifications": "Notifications"
+  },
+  "nav": {
+    "section": "Étudiant",
+    "dashboard": "Tableau de bord",
+    "programmes": "Formations",
+    "compare": "Comparer",
+    "file": "Dossier de candidature",
+    "letter": "Lettre de motivation",
+    "agencies": "Agences",
+    "plans": "Offres",
+    "profile": "Profil et données",
+    "planStandard": "Offre Standard",
+    "planPremium": "Offre Premium",
+    "planStandardHint": "Débloquez la recommandation d'agences vérifiées",
+    "planPremiumHint": "Recommandation d'agences débloquée",
+    "seePlans": "Voir les offres",
+    "userSubtitle": "Étudiant · {wilaya}"
+  },
+  "landing": {
+    "nav": {
+      "how": "Comment ça marche",
+      "features": "Fonctionnalités",
+      "costs": "Coûts",
+      "agencies": "Agences",
+      "plans": "Offres",
+      "start": "Commencer"
+    },
+    "hero": {
+      "new": "Nouveau",
+      "pill": "Pour les étudiants algériens, du bac à une place à l'étranger",
+      "title": "Étudiez à l'étranger avec clarté, pas au hasard.",
+      "subtitle": "Masar crée votre profil depuis votre CV, classe les formations selon vos vraies chances, affiche le coût total de la première année en dinars, vérifie vos documents et ne laisse passer aucune date limite.",
+      "emailPlaceholder": "Votre adresse e-mail",
+      "cta": "Recevoir mon code",
+      "t1": "Gratuit pour commencer",
+      "t2": "Conforme à la loi 18-07",
+      "t3": "Classement par adéquation, jamais par la pub",
+      "chipAi": "Profil rempli depuis votre CV en 18 s",
+      "bestMatch": "Votre meilleur choix",
+      "highChance": "Chance élevée",
+      "average": "Moyenne",
+      "language": "Langue",
+      "budget": "Budget",
+      "firstYear": "Coût de la première année",
+      "fits": "Dans votre budget",
+      "reminder": "Rappel de date limite",
+      "reminderSub": "E-mail envoyé · 14 jours restants",
+      "strip": "Formations vérifiées chaque semaine en"
+    },
+    "countries": { "FR": "France", "DE": "Allemagne", "BE": "Belgique", "IT": "Italie", "ES": "Espagne" },
+    "features": {
+      "badge": "Fonctionnalités",
+      "title": "Tout ce qu'il faut entre le bac et <hl>votre place à l'étranger</hl>",
+      "sub": "Six outils qui répondent aux questions que les familles posent d'abord : peut-on se le permettre, où ai-je une chance, et que me manque-t-il ?",
+      "profile": {
+        "title": "Profil IA depuis votre CV",
+        "text": "Importez un CV ou un relevé du bac. Chaque champ indique sa source — vous confirmez avant tout enregistrement."
+      },
+      "chances": {
+        "title": "Des chances honnêtes",
+        "text": "Un score d'adéquation de 0 à 100 et une catégorie claire, avec les raisons en langage simple."
+      },
+      "cost": {
+        "title": "Le coût total en dinars",
+        "text": "Scolarité, visa, billet, logement, vie courante et assurance — huit postes, trois scénarios, taux de change à jour."
+      },
+      "documents": {
+        "title": "Vérification des pièces",
+        "text": "Incohérences de nom et dates d'expiration repérées avant de payer le moindre frais officiel."
+      },
+      "letter": {
+        "title": "Un avis sur votre lettre, pas une réécriture",
+        "text": "Des notes sur quatre critères et des questions liées à vos propres phrases."
+      },
+      "deadlines": {
+        "title": "Des dates limites qui vous écrivent",
+        "text": "Des alertes 14, 7 et 2 jours avant chaque date limite que vous suivez.",
+        "d14": "J−14",
+        "d7": "J−7",
+        "d2": "J−2",
+        "sent": "E-mail envoyé",
+        "scheduled": "Programmé"
+      }
+    },
+    "how": {
+      "badge": "Comment ça marche",
+      "title": "Du CV au dossier envoyé en <hl>quatre étapes</hl>",
+      "sub": "Environ trois minutes jusqu'à un profil confirmé, puis une seule prochaine étape à la fois.",
+      "step": "Étape {n}",
+      "s1": {
+        "title": "Importez votre CV",
+        "text": "L'IA extrait votre bac, vos moyennes et vos langues. Vous confirmez chaque champ."
+      },
+      "s2": {
+        "title": "Voyez vos formations",
+        "text": "Des formations classées par adéquation, avec des chances honnêtes et les raisons."
+      },
+      "s3": {
+        "title": "Connaissez le vrai coût",
+        "text": "Un seul montant annuel en dinars, avec les sources et la date du taux de change."
+      },
+      "s4": {
+        "title": "Préparez et postulez",
+        "text": "Liste des pièces, vérification des documents, avis sur la lettre et rappels par e-mail."
+      }
+    },
+    "trust": {
+      "badge": "Premium · Recommandation d'agences",
+      "title": "Choisissez une agence sur preuves, pas sur le bouche-à-oreille.",
+      "text": "Chaque agence reçoit un score de confiance calculé sur des signaux vérifiés : registre de commerce, bureau, contrat écrit, remboursement, prix publiés et résultats réels. Personne ne paie pour être mieux classé.",
+      "s1n": "7",
+      "s1": "signaux de confiance vérifiés par agence",
+      "s2n": "≥ 5",
+      "s2": "étudiants avant d'afficher un taux de réussite",
+      "s3n": "0 DZD",
+      "s3": "de placement payant — jamais"
+    },
+    "plans": {
+      "badge": "Offres",
+      "title": "<hl>Un seul paiement</hl> par projet d'études",
+      "sub": "Sans abonnement. Commencez gratuitement et passez à l'offre supérieure seulement si besoin.",
+      "oneTime": "paiement unique",
+      "note": "Les prix sont indicatifs pendant que nous les validons avec des étudiants. Aucun paiement dans cette version — les offres sont activées par l'équipe Masar.",
+      "free": {
+        "name": "Gratuit",
+        "tag": "Pour découvrir",
+        "f1": "Profil depuis votre CV",
+        "f2": "3 meilleures formations",
+        "f3": "Coût pour 1 formation",
+        "cta": "Commencer gratuitement"
+      },
+      "standard": {
+        "name": "Standard",
+        "tag": "La plus choisie",
+        "f1": "Toutes les formations, filtres, comparaison",
+        "f2": "Coût complet, 3 scénarios",
+        "f3": "Vérification des pièces et de la lettre",
+        "f4": "Rappels de dates limites",
+        "cta": "Choisir Standard"
+      },
+      "premium": {
+        "name": "Premium",
+        "tag": "Pour passer par une agence",
+        "f1": "Tout Standard inclus",
+        "f2": "Recommandation d'agences vérifiées",
+        "f3": "Score de confiance et prix vs médiane",
+        "f4": "Comparer les agences, voir les contacts",
+        "cta": "Choisir Premium"
+      }
+    },
+    "final": {
+      "title": "Votre place à l'étranger commence par un seul import.",
+      "sub": "Gratuit pour commencer. Disponible en français et en arabe.",
+      "cta": "Importer mon CV",
+      "secondary": "Voir comment ça marche"
+    },
+    "footer": {
+      "tagline": "Accompagner les étudiants algériens du bac à une université à l'étranger.",
+      "copy": "© 2026 Masar · Données de démonstration fictives",
+      "product": "Produit",
+      "company": "Masar",
+      "about": "À propos",
+      "contact": "Contact",
+      "privacy": "Protection des données (loi 18-07)",
+      "language": "Langue"
+    }
+  },
+  "auth": {
+    "panel": {
+      "title": "Votre parcours pour étudier à l'étranger, enfin clair.",
+      "text": "Un profil depuis votre CV, des chances honnêtes, le coût total en dinars et toutes les dates limites — au même endroit.",
+      "s1": "pour remplir votre profil",
+      "s2": "score d'adéquation, expliqué",
+      "s3": "DZD pour la première année",
+      "law": "Vos données sont protégées par la loi 18-07"
+    },
+    "backHome": "Retour à l'accueil",
+    "footer": "© 2026 Masar · Données de démonstration fictives",
+    "signin": {
+      "badge": "Sans mot de passe",
+      "title": "Bienvenue sur Masar",
+      "subtitle": "Connectez-vous ou créez votre compte avec votre e-mail. Nous vous envoyons un code à 6 chiffres.",
+      "email": "Adresse e-mail",
+      "error": "Saisissez une adresse e-mail valide.",
+      "sending": "Envoi…",
+      "cta": "Recevoir mon code",
+      "or": "ou",
+      "admin": "Continuer en tant qu'administrateur",
+      "terms": "En continuant, vous acceptez les conditions et le traitement de vos données selon la loi 18-07."
+    },
+    "verify": {
+      "change": "Changer d'e-mail",
+      "title": "Vérifiez votre boîte mail",
+      "subtitle": "Saisissez le code à 6 chiffres envoyé à",
+      "digit": "Chiffre {n}",
+      "error": "Code incomplet ou incorrect.",
+      "resendIn": "Renvoyer le code dans {s} · valable 10 minutes",
+      "resend": "Renvoyer le code",
+      "cta": "Vérifier et continuer"
+    }
+  },
+  "onboarding": {
+    "saveExit": "Enregistrer et quitter",
+    "stepOf": "Étape {step} sur {total}",
+    "back": "Retour",
+    "continue": "Continuer",
+    "steps": {
+      "about": "À propos de vous",
+      "upload": "Vos documents",
+      "review": "Vérification",
+      "questions": "Infos manquantes"
+    },
+    "about": {
+      "title": "Parlez-nous de vous",
+      "subtitle": "Écrivez votre nom exactement comme sur votre passeport — nous le comparons ensuite à vos documents.",
+      "fullName": "Nom complet (comme sur le passeport)",
+      "dob": "Date de naissance",
+      "wilaya": "Wilaya",
+      "commune": "Commune",
+      "language": "Langue de l'interface",
+      "consentData": "J'accepte le traitement de mes données personnelles (loi 18-07).",
+      "consentAi": "J'autorise l'IA à lire mes fichiers pour pré-remplir mon profil.",
+      "required": "Obligatoire"
+    },
+    "upload": {
+      "title": "Fini la saisie",
+      "subtitle": "Importez votre CV : notre IA remplit votre profil académique. Vous vérifiez chaque champ avant tout enregistrement.",
+      "uploaded": "{size} Mo · importé",
+      "reading": "L'IA lit votre CV…",
+      "transcript": {
+        "title": "Pas de CV ? Utilisez votre relevé du bac",
+        "text": "Année, filière et moyenne"
+      },
+      "manual": { "title": "Remplir manuellement", "text": "Environ 3 minutes" },
+      "errorType": "Format non accepté. Utilisez un PDF, un DOCX ou une photo.",
+      "errorSize": "Fichier trop lourd (10 Mo maximum).",
+      "drop": "Déposez votre CV ici",
+      "dropHint": "ou cliquez pour parcourir · PDF, DOCX ou photo · 10 Mo max."
+    },
+    "review": {
+      "title": "Vérifiez ce que l'IA a trouvé",
+      "subtitle": "Chaque champ indique sa source. Confirmez, modifiez ou complétez ce qui manque.",
+      "cta": "Compléter {n} champs manquants",
+      "completeness": "Profil complété",
+      "confirmed": "{n} sur {total} confirmés",
+      "fields": {
+        "bac_year": "Année du bac",
+        "bac_stream": "Filière du bac",
+        "bac_avg": "Moyenne du bac",
+        "lang_fr": "Niveau de français",
+        "budget_dzd": "Budget annuel",
+        "target_countries": "Pays visés"
+      },
+      "status": {
+        "extracted": "Extrait",
+        "to_confirm": "À confirmer",
+        "missing": "Manquant",
+        "confirmed": "Confirmé"
+      },
+      "edit": "Modifier",
+      "fromCv": "Depuis votre CV :"
+    },
+    "questions": {
+      "title": "Quel est votre budget annuel pour étudier à l'étranger ?",
+      "subtitle": "Incluez la contribution de votre famille. Nous la comparons au coût total de la première année de chaque formation.",
+      "cta": "Confirmer mon profil et voir mes formations",
+      "progress": "Question {n} sur {total} · ensuite : pays visés",
+      "unit": "DZD / an",
+      "quickPicks": "Choix rapides",
+      "guarantor": "J'ai un garant financier",
+      "guarantorHint": "Requis pour la preuve de ressources du visa"
+    }
+  },
+  "dashboard": {
+    "greeting": "Bonjour, {name}",
+    "subtitle": "Vous suivez {n} formations · prochaine date limite dans {days} jours",
+    "nextStep": "Votre prochaine étape",
+    "openFile": "Ouvrir mon dossier de candidature",
+    "stats": {
+      "matches": "Formations compatibles",
+      "daysValue": "{n} jours",
+      "deadline": "Avant la prochaine limite",
+      "cost": "Coût le plus bas, 1re année",
+      "alertsValue": "{n} alertes",
+      "alerts": "Programmées ce mois-ci"
+    },
+    "profile": {
+      "title": "Profil confirmé",
+      "sub": "100 % · fichier CV supprimé",
+      "bac": "Bac",
+      "languages": "Langues",
+      "budget": "Budget",
+      "edit": "Modifier le profil"
+    },
+    "deadlines": {
+      "alerts": "Alertes e-mail à J−14 · J−7 · J−2",
+      "title": "Prochaines dates limites",
+      "ready": "Dossier prêt à {n} %"
+    },
+    "status": {
+      "not_started": "Non commencé",
+      "preparing": "En préparation",
+      "submitted": "Envoyé",
+      "accepted": "Accepté",
+      "refused": "Refusé"
+    },
+    "matches": { "all": "Tout voir", "title": "Meilleures formations" },
+    "agency": {
+      "title": "Vous préférez une agence ?",
+      "text": "{n} agences vérifiées couvrent la France depuis Sétif. Comparez la confiance, le prix et les résultats réels.",
+      "cta": "Aperçu des agences"
+    }
+  },
+  "programmes": {
+    "title": "Vos formations",
+    "subtitle": "{n} résultats · classés par adéquation, jamais par la publicité",
+    "country": "Pays",
+    "all": "Tous",
+    "countries": { "FR": "France", "DE": "Allemagne", "BE": "Belgique" },
+    "sortScore": "Tri : score d'adéquation",
+    "locked": "{n} autres formations avec l'offre Standard.",
+    "chance": { "high": "Chance élevée", "medium": "Chance moyenne", "low": "Chance faible" },
+    "perYear": "{cost} / an",
+    "why": "Pourquoi ce choix ?",
+    "compare": "Comparer",
+    "details": "Coût et détails",
+    "filters": {
+      "title": "Filtres",
+      "country": "Pays",
+      "language": "Langue d'enseignement",
+      "chance": "Chance",
+      "maxCost": "Coût max. de la 1re année",
+      "countryOptions": { "FR": "France", "DE": "Allemagne", "BE": "Belgique" },
+      "languageOptions": { "fr": "Français", "en": "Anglais", "de": "Allemand" },
+      "chanceOptions": { "high": "Élevée", "medium": "Moyenne", "low": "Faible" }
+    },
+    "tray": { "selected": "{n} formations sélectionnées", "cta": "Comparer" }
+  },
+  "cost": {
+    "subtitle": "{institution} · {city} · date limite {deadline} · source vérifiée le {verified}",
+    "back": "Retour aux formations",
+    "breakdown": "Détail du coût",
+    "cols": { "item": "Poste", "source": "Source" },
+    "aiEstimate": "Estimation IA",
+    "fit": "Adéquation {n} / 100",
+    "chance": { "high": "Chance élevée", "medium": "Chance moyenne", "low": "Chance faible" },
+    "components": { "average": "Moyenne", "language": "Langue", "budget": "Budget", "field": "Domaine" },
+    "fx": "API de change · mis à jour aujourd'hui à {time}. Logement et assurance sont des estimations IA issues de sites de confiance, rafraîchies chaque mois.",
+    "proofTitle": "Justificatif de ressources",
+    "proofText": "{amount} € par mois pour le visa · source : {source}",
+    "follow": "Suivre cette formation",
+    "startFile": "Commencer mon dossier",
+    "compare": "Comparer avec d'autres",
+    "totalLabel": "Total 1re année · scénario {scenario}",
+    "scenarios": { "budget": "Économique", "standard": "Standard", "comfortable": "Confort" },
+    "ofBudget": "{n} % de votre budget de {budget} M DZD",
+    "afford": { "ok": "Abordable", "tight": "Juste", "over": "Au-dessus du budget" },
+    "scenario": "Scénario",
+    "overAlert": "Le coût dépasse votre budget. Voici trois formations moins chères avec une chance au moins moyenne."
+  },
+  "compare": {
+    "title": "Comparer les formations",
+    "subtitle": "Jusqu'à 3 côte à côte · les mêmes règles pour chaque formation",
+    "add": "Ajouter une formation",
+    "criteria": "Critères",
+    "remove": "Retirer",
+    "best": "Meilleure adéquation",
+    "rows": {
+      "score": "Score d'adéquation",
+      "chance": "Chance",
+      "cost": "Coût 1re année",
+      "tuition": "Frais de scolarité",
+      "required": "Langue requise",
+      "level": "Votre niveau",
+      "minAvg": "Moyenne minimale",
+      "deadline": "Date limite",
+      "housing": "Logement (mois)"
+    },
+    "chance": { "high": "Chance élevée", "medium": "Chance moyenne", "low": "Chance faible" },
+    "meets": "conforme",
+    "below": "un niveau en dessous",
+    "viewCost": "Voir le coût",
+    "follow": "Suivre",
+    "note": "Le classement n'est jamais influencé par un intérêt commercial. Les scores utilisent votre profil confirmé et les mêmes pondérations pour chaque formation."
+  },
+  "dialogs": {
+    "upload": {
+      "title": "Importer un document",
+      "type": "Type de document",
+      "types": { "transcript": "Relevé du bac", "passport": "Passeport", "tcf": "Certificat TCF" },
+      "drop": "Déposez le fichier ou cliquez pour parcourir",
+      "hint": "PDF ou photo · 10 Mo max. · vérifié en 30 s environ",
+      "checks": "Nous vérifions le nom, la date de naissance et l'expiration par rapport à votre profil et à vos autres documents.",
+      "cancel": "Annuler",
+      "submit": "Importer et vérifier"
+    },
+    "preview": {
+      "title": "Attestation du bac",
+      "signed": "bac_certificate.pdf · ouvert via un lien signé de 10 minutes",
+      "replace": "Remplacer le fichier",
+      "close": "Fermer"
+    },
+    "translation": {
+      "title": "Traductions certifiées",
+      "text": "Campus France demande des documents en français. Votre relevé et votre attestation du bac en arabe doivent être traduits par un traducteur agréé avant l'envoi.",
+      "i1": "Traduire le relevé de notes du bac",
+      "i2": "Traduire l'attestation du bac",
+      "i3": "Garder les originaux avec les traductions",
+      "ok": "Compris"
+    },
+    "contact": {
+      "office": "Bureau",
+      "email": "E-mail",
+      "hours": "Horaires",
+      "fullFile": "Dossier complet",
+      "cta": "Voir les contacts",
+      "verified": "Vérifiée · confiance {n}/100",
+      "note": "Vous décidez. Masar ne touche aucune commission et enregistre que vous avez consulté ces contacts.",
+      "close": "Fermer",
+      "copy": "Copier les contacts"
+    },
+    "delete": {
+      "title": "Supprimer votre compte ?",
+      "trigger": "Supprimer mon compte",
+      "text": "Cela supprime votre profil, vos documents du coffre, vos lettres et tous les rappels de dates limites. Cette action est irréversible.",
+      "keep": "Garder mon compte",
+      "confirm": "Supprimer définitivement"
+    },
+    "export": {
+      "title": "Télécharger mes données",
+      "trigger": "Télécharger mes données",
+      "text": "Nous préparons une copie de votre profil, de vos documents et de vos lettres. Vous recevrez un lien à {email} sous 5 minutes.",
+      "done": "Terminé"
+    }
+  },
+  "file": {
+    "title": "Mon dossier de candidature",
+    "subtitle": "{program} · date limite {deadline} (dans {days} jours)",
+    "changeProgramme": "Changer de formation",
+    "mismatchTitle": "Incohérence de nom détectée",
+    "uploadCorrected": "Importer le relevé corrigé",
+    "checklistTitle": "Pièces à fournir · France · Licence · {procedure}",
+    "accepted": "{n} sur {total} acceptées",
+    "status": {
+      "issue": "Problème",
+      "accepted": "Accepté",
+      "reviewed": "Analysée",
+      "missing": "À importer",
+      "reminder": "Rappel",
+      "checking": "Vérification…"
+    },
+    "replace": "Remplacer",
+    "upload": "Importer",
+    "openReview": "Ouvrir l'analyse",
+    "learnMore": "En savoir plus",
+    "view": "Voir",
+    "preview": { "name": "Nom", "birth": "Date de naissance", "bac": "Année · filière du bac" },
+    "readiness": "Score de préparation",
+    "readinessHint": "Corrigez 2 problèmes et importez 1 document pour atteindre 100 % avant la date limite.",
+    "vault": "Coffre-fort de documents",
+    "private": "privé",
+    "vaultNote": "Les fichiers sont privés et ouverts uniquement via des liens signés de 10 minutes. Chaque accès est enregistré.",
+    "reviewLetter": "Analyser ma lettre de motivation"
+  },
+  "letter": {
+    "title": "Analyse de la lettre de motivation",
+    "subtitle": "{program} · version {version} · {left} analyses sur {max} restantes pour cette formation",
+    "newVersion": "Importer une nouvelle version",
+    "yourText": "Votre texte — jamais réécrit",
+    "total": "Total {n} / 100",
+    "delta": "+{n} depuis la version précédente",
+    "dims": {
+      "clarity": "Clarté",
+      "consistency": "Cohérence",
+      "specificity": "Précision",
+      "language": "Langue"
+    },
+    "noRewrite": "Nous ne réécrivons jamais votre lettre — vous en restez l'auteur.",
+    "backToFile": "Retour à mon dossier"
+  },
+  "plans": {
+    "title": "Offres",
+    "subtitle": "Un seul paiement par projet d'études · sans abonnement · activé par l'équipe Masar",
+    "names": { "free": "Gratuit", "standard": "Standard", "premium": "Premium" },
+    "yourPlan": "Votre offre",
+    "agencyPath": "Pour passer par une agence",
+    "oneTime": "paiement unique",
+    "features": {
+      "cv_profile": "Profil depuis votre CV",
+      "top3": "3 meilleures formations",
+      "cost1": "Coût pour 1 formation",
+      "all_matches": "Toutes les formations, filtres, comparaison",
+      "full_cost": "Coût complet, 3 scénarios",
+      "doc_letter": "Vérification des pièces et de la lettre",
+      "deadline_emails": "Rappels de dates limites par e-mail",
+      "everything_standard": "Tout Standard inclus",
+      "agency_recommender": "Recommandation d'agences vérifiées",
+      "trust_price": "Score de confiance et prix vs médiane",
+      "compare_contacts": "Comparer les agences, voir les contacts"
+    },
+    "current": "Offre actuelle",
+    "included": "Inclus",
+    "requestDemo": "Demander {plan} · démo : immédiat",
+    "request": "Demander {plan}",
+    "note": "Aucun paiement dans cette version. Votre demande est enregistrée et l'administrateur active votre offre ; en mode démo, le passage est immédiat. Les prix sont indicatifs.",
+    "resetDemo": "Revenir à Standard (démo)"
+  },
+  "agencies": {
+    "title": "Agences de confiance",
+    "subtitle": "Classées sur preuves : confiance, prix, résultats et distance",
+    "subtitlePremium": "Classement personnalisé pour la France · dossier complet · depuis Sétif",
+    "filters": "Filtres",
+    "chips": {
+      "france": "France",
+      "fullFile": "Dossier complet",
+      "near": "Sétif · 150 km",
+      "lowTrust": "Afficher confiance < 40 ({n})"
+    },
+    "rank": "N° {n} pour vous · score de confiance {score}/100",
+    "compare": "Comparer",
+    "contacts": "Voir les contacts",
+    "signals": "Signaux de confiance",
+    "signalNames": {
+      "rc_verified": "Registre de commerce",
+      "physical_office": "Bureau physique",
+      "written_contract": "Contrat écrit",
+      "refund_policy": "Remboursement",
+      "published_prices": "Prix publiés",
+      "verified_outcomes": "Résultats vérifiés",
+      "no_misleading_ads": "Pas de pub trompeuse"
+    },
+    "vsMedian": "{n} % vs médiane",
+    "price": "Prix, dossier complet",
+    "distance": "Distance",
+    "success": "{pct} % · {n} étudiants",
+    "successHidden": "Non affiché · {n} étudiants",
+    "successLabel": "Taux de réussite ajusté",
+    "warning": "Alerte : {label} · confirmée par l'équipe Masar",
+    "how": "Comment nous classons",
+    "weights": { "trust": "Confiance", "results": "Résultats", "price": "Prix", "distance": "Distance" },
+    "howNote": "Aucune agence ne paie pour être mieux classée. Les taux de réussite apparaissent seulement à partir de 5 étudiants vérifiés.",
+    "locked": {
+      "title": "{n} agences vérifiées",
+      "text": "couvrent la France depuis Sétif. Premium affiche leur score de confiance avec preuves, leur prix face à la médiane du marché et leurs taux de réussite réels.",
+      "cta": "Passer à Premium",
+      "hint": "Votre budget permet de passer par une agence"
+    },
+    "compareTitle": "Comparer les agences",
+    "compareSubtitle": "Côte à côte · les mêmes règles de preuve pour chaque agence · vous choisissez",
+    "backRanking": "Retour au classement",
+    "criteria": "Critères",
+    "bestForYou": "La meilleure pour vous",
+    "trust": "Score de confiance",
+    "verified": "Vérifié",
+    "notVerified": "Non vérifié",
+    "median": "vs médiane du marché",
+    "warnings": "Alertes",
+    "none": "Aucune"
+  },
+  "profile": {
+    "title": "Profil et données",
+    "subtitle": "Votre profil confirmé, vos rappels et vos droits sur vos données (loi 18-07)",
+    "fields": {
+      "fullName": "Nom complet",
+      "dob": "Date de naissance",
+      "place": "Wilaya · commune",
+      "bac": "Bac",
+      "languages": "Langues",
+      "languagesValue": "Français {fr} · Anglais {en}",
+      "budget": "Budget",
+      "budgetValue": "{amount} DZD / an · garant : oui",
+      "targets": "Objectifs"
+    },
+    "profileTitle": "Profil académique et personnel",
+    "recheck": "Revérifier avec un nouveau CV",
+    "confirmed": "Confirmé",
+    "emailsTitle": "Rappels par e-mail · J−14 · J−7 · J−2",
+    "mute": "Rappels pour {name}",
+    "plan": { "free": "Offre Gratuite", "standard": "Offre Standard", "premium": "Offre Premium" },
+    "planSince": "Activée le {date} · paiement unique",
+    "changePlan": "Changer d'offre",
+    "rightsTitle": "Vos droits sur vos données",
+    "cvDeleted": "Votre CV a été supprimé après confirmation. Vos documents restent dans votre coffre privé jusqu'à ce que vous les supprimiez.",
+    "cvKept": "Votre CV sera supprimé dès que vous confirmerez votre profil.",
+    "consents": {
+      "data_processing": "Traitement des données (loi 18-07)",
+      "cv_ai": "Lecture IA des fichiers importés"
+    },
+    "granted": "Accordé"
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "import": "Import hebdomadaire",
+      "programmes": "Formations",
+      "costs": "Coûts et change",
+      "checklists": "Listes de pièces",
+      "matching": "Matching",
+      "agencies": "Agences",
+      "students": "Étudiants et offres",
+      "audit": "Audit et tâches",
+      "role": "Administratrice"
+    },
+    "dialogs": {
+      "saved": {
+        "title": "Modification enregistrée",
+        "text": "Votre modification est visible par les étudiants et inscrite au journal d'audit avec l'ancienne et la nouvelle valeur.",
+        "audit": "Voir le journal",
+        "done": "Terminé"
+      },
+      "program": {
+        "title": "Formation · Licence Mathématiques",
+        "institution": "Établissement",
+        "city": "Ville · pays",
+        "titleField": "Intitulé",
+        "level": "Niveau",
+        "language": "Langue d'enseignement",
+        "langLevel": "Niveau de langue requis",
+        "minAvg": "Moyenne minimale",
+        "streams": "Filières du bac éligibles",
+        "tuition": "Scolarité (EUR / an)",
+        "fee": "Frais de dossier (EUR)",
+        "deadline": "Date limite",
+        "intake": "Rentrée",
+        "source": "URL de la source",
+        "verified": "Vérifiée le",
+        "mandatory": "La source et la date de vérification sont obligatoires",
+        "archive": "Archiver",
+        "draft": "Enregistrer le brouillon",
+        "publish": "Publier"
+      },
+      "cost": {
+        "title": "Corriger le coût · {city}",
+        "housing": "Logement, standard (EUR / mois)",
+        "note": "Source ou note",
+        "verifiedNote": "Enregistré comme « vérifié admin ». Le rafraîchissement mensuel par IA ne l'écrasera jamais.",
+        "cancel": "Annuler",
+        "save": "Enregistrer la correction"
+      },
+      "sources": { "title": "Liste blanche des sources", "add": "Ajouter un domaine", "done": "Terminé" }
+    },
+    "dashboard": {
+      "greeting": "Bonjour, Nadia",
+      "subtitle": "{date}",
+      "import": "Importer les offres de la semaine",
+      "kpi": {
+        "signups": "Inscriptions",
+        "signupsWeek": "+{n} cette semaine",
+        "completion": "Profils complétés",
+        "completionTarget": "Objectif 80 %",
+        "extraction": "Extraction réussie",
+        "extractionSample": "10 CV d'exemple",
+        "freshness": "Fraîcheur du catalogue",
+        "freshnessHint": "vérifiées < 7 jours",
+        "ai": "Dépense IA du jour",
+        "aiCap": "sur {cap} DZD de plafond"
+      },
+      "weekly": {
+        "title": "À traiter cette semaine",
+        "sub": "Dates limites sous 30 jours d'abord, puis formations non vérifiées depuis 7 jours",
+        "catalogue": "Ouvrir le catalogue",
+        "cols": {
+          "programme": "Formation",
+          "country": "Pays",
+          "deadline": "Date limite",
+          "verified": "Vérifiée",
+          "status": "Statut"
+        },
+        "deadlineValue": "{date} · {n} j"
+      },
+      "countries": { "FR": "France", "DE": "Allemagne", "BE": "Belgique", "IT": "Italie" },
+      "status": {
+        "published": "Publiée",
+        "draft": "Brouillon",
+        "archived": "Archivée",
+        "deadline_soon": "Limite proche",
+        "verify_now": "À vérifier",
+        "needs_verification": "Vérification requise",
+        "draft_error": "Brouillon · erreur"
+      },
+      "fx": {
+        "label": "Taux de change · EUR → DZD",
+        "source": "Référence officielle · API · aujourd'hui {time}",
+        "override": "Saisie manuelle"
+      },
+      "readiness": { "title": "État du système", "count": "{n} / {total} prêts" },
+      "jobs": {
+        "title": "Tâches récentes",
+        "all": "Tout voir",
+        "status": {
+          "done": "Terminé",
+          "thin": "Peu de données",
+          "review": "À relire",
+          "queued": "En file",
+          "failed": "Échec",
+          "running": "En cours"
+        }
+      }
+    },
+    "import": {
+      "breadcrumb": "Fil d'Ariane",
+      "crumb": "Import hebdomadaire",
+      "title": "Relire les formations extraites",
+      "subtitle": "Rien n'est publié tant que vous n'avez pas sélectionné les lignes et cliqué sur Publier.",
+      "rerun": "Relancer l'extraction",
+      "steps": {
+        "upload": "Import",
+        "extract": "Extraction IA",
+        "review": "Relecture",
+        "publish": "Publication"
+      },
+      "summary": {
+        "rows": "{n} lignes trouvées",
+        "new": "{n} nouvelles",
+        "update": "{n} mises à jour",
+        "errors": "{n} avec erreurs",
+        "accuracy": "{type} · colonnes associées par l'IA · {n} % des champs corrects"
+      },
+      "cols": {
+        "action": "Action",
+        "institution": "Établissement",
+        "programme": "Formation",
+        "level": "Niveau",
+        "lang": "Langue",
+        "minAvg": "Moy. min.",
+        "tuition": "Scolarité €",
+        "deadline": "Date limite",
+        "source": "Source",
+        "validation": "Validation"
+      },
+      "actions": { "new": "Nouvelle", "update": "Mise à jour", "skip": "Ignorer" },
+      "row": "ligne {n}",
+      "publishBar": {
+        "title": "{n} lignes sélectionnées · {ready} prêtes au total",
+        "text": "La publication fixe verified_at = maintenant. Nouvelles villes ({cities}) : la recherche de coûts IA démarrera automatiquement.",
+        "draft": "Enregistrer le brouillon",
+        "publish": "Publier les lignes sélectionnées"
+      }
+    },
+    "programmes": {
+      "title": "Formations",
+      "subtitle": "{published} publiées · {verify} à vérifier · dates limites sous 30 jours d'abord",
+      "import": "Importer le fichier de la semaine",
+      "new": "Nouvelle formation",
+      "filter": "Filtrer",
+      "chips": {
+        "all": "Toutes · {n}",
+        "published": "Publiées · {n}",
+        "draft": "Brouillons · {n}",
+        "verify": "À vérifier · {n}",
+        "archived": "Archivées · {n}"
+      },
+      "cols": {
+        "programme": "Formation",
+        "institution": "Établissement · ville",
+        "country": "Pays",
+        "level": "Niveau",
+        "deadline": "Date limite",
+        "verified": "Vérifiée",
+        "status": "Statut"
+      },
+      "countries": { "FR": "France", "DE": "Allemagne", "BE": "Belgique", "IT": "Italie" },
+      "status": {
+        "published": "Publiée",
+        "draft": "Brouillon",
+        "archived": "Archivée",
+        "deadline_soon": "Limite proche",
+        "verify_now": "À vérifier",
+        "needs_verification": "Vérification requise",
+        "draft_error": "Brouillon · erreur"
+      },
+      "edit": "Modifier"
+    },
+    "costs": {
+      "title": "Coûts et taux de change",
+      "subtitle": "Logement et assurance recherchés par l'IA par ville · sources de la liste blanche uniquement · ≥ 5 offres par chiffre",
+      "sources": "Gérer les sources de confiance",
+      "refreshAll": "Rafraîchir toutes les villes",
+      "fx": {
+        "label": "EUR → DZD · référence officielle",
+        "history": "Historique sur 7 jours",
+        "source": "API · récupéré aujourd'hui à {time} · dernière valeur valide en secours",
+        "override": "Saisie manuelle · les étudiants voient « fixé par l'admin »"
+      },
+      "kpi": {
+        "cities": "villes avec données",
+        "queued": "nouvelles villes en file",
+        "thin": "résultat maigre à revoir",
+        "jumps": "écarts de plus de 30 %"
+      },
+      "thin": {
+        "title": "Logement à {city} : seulement {n} offres trouvées",
+        "text": "Les chiffres précédents sont conservés, tâche marquée « maigre ». Ajoutez une source ou saisissez le chiffre vous-même.",
+        "cta": "Corriger le chiffre"
+      },
+      "cols": {
+        "city": "Ville",
+        "housing": "Logement / mois",
+        "range": "Fourchette P10–P90",
+        "sources": "Sources",
+        "insurance": "Assurance / an",
+        "origin": "Origine",
+        "refreshed": "Rafraîchi"
+      },
+      "origin": {
+        "ai": "Estimation IA",
+        "admin_verified": "Vérifié admin",
+        "thin": "Maigre · précédent conservé",
+        "jump": "Écart +34 % · à revoir",
+        "queued": "En file"
+      },
+      "edit": "Modifier"
+    },
+    "rules": {
+      "title": "Listes de pièces et matching",
+      "subtitle": "Pièces requises par pays, procédure et niveau · pondérations du matching · chaque changement est journalisé",
+      "log": "Voir le journal des changements",
+      "checklists": "Listes de pièces",
+      "cols": {
+        "country": "Pays",
+        "procedure": "Procédure",
+        "level": "Niveau",
+        "documents": "Pièces",
+        "updated": "Mise à jour"
+      },
+      "docs": "{n} pièces",
+      "edit": "Modifier",
+      "add": "Ajouter une exigence",
+      "weightsTitle": "Pondérations du matching",
+      "weights": {
+        "average": "Moyenne",
+        "language": "Langue",
+        "budget": "Budget",
+        "field": "Domaine",
+        "preferences": "Préférences",
+        "invalid": "Les pondérations totalisent {n} au lieu de 100."
+      },
+      "thresholds": { "high": "Élevée ≥", "medium": "Moyenne ≥", "margin": "Marge agence" },
+      "sum": "Les pondérations totalisent 100",
+      "save": "Enregistrer la configuration"
+    },
+    "agencies": {
+      "title": "Agences",
+      "subtitle": "15 agences · score de confiance calculé sur preuves · alertes affichées uniquement avec preuve",
+      "scan": "Analyser les publicités (IA)",
+      "add": "Ajouter une agence",
+      "cols": {
+        "agency": "Agence",
+        "wilaya": "Wilaya",
+        "trust": "Confiance",
+        "signals": "Signaux",
+        "outcomes": "Résultats",
+        "price": "Dossier complet",
+        "flags": "Alertes"
+      },
+      "edit": "Modifier",
+      "flags": {
+        "title": "Détection IA des alertes",
+        "text": "Les alertes restent invisibles pour les étudiants tant que vous ne les confirmez pas avec une preuve.",
+        "confirm": "Confirmer",
+        "dismiss": "Rejeter"
+      }
+    },
+    "students": {
+      "title": "Étudiants et offres",
+      "subtitle": "{n} étudiants · les changements d'offre sont journalisés et immédiats",
+      "export": "Exporter en CSV",
+      "kpi": {
+        "students": "Étudiants",
+        "standard": "Standard",
+        "premium": "Premium",
+        "upgrade_requests": "Demandes d'offre",
+        "data_requests": "Demandes de données"
+      },
+      "cols": {
+        "student": "Étudiant",
+        "wilaya": "Wilaya",
+        "profile": "Profil",
+        "plan": "Offre",
+        "request": "Demande"
+      },
+      "plans": { "free": "Gratuit", "standard": "Standard", "premium": "Premium" },
+      "actions": {
+        "approve_premium": "Valider Premium",
+        "approve_standard": "Valider",
+        "process_deletion": "Traiter"
+      },
+      "edit": "Modifier"
+    },
+    "audit": {
+      "title": "Audit et tâches",
+      "subtitle": "Imports, recherche de coûts, envois d'e-mails et chaque action sensible",
+      "runDaily": "Lancer la tâche quotidienne",
+      "ai": {
+        "label": "Dépense IA du jour",
+        "cap": "/ {cap} DZD de plafond",
+        "detail": "{calls} appels LLM · cache {cache} % · crédit restant {left} DZD"
+      },
+      "jobs": "Tâches",
+      "status": {
+        "done": "Terminé",
+        "thin": "Peu de données",
+        "review": "À relire",
+        "queued": "En file",
+        "failed": "Échec",
+        "running": "En cours"
+      },
+      "log": "Journal d'audit",
+      "cols": { "when": "Quand", "who": "Qui", "action": "Action", "target": "Cible" }
+    }
+  }
+}

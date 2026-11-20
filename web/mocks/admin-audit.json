@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "at": "2026-11-20T08:44:00Z",
+      "who": "Nadia",
+      "action": "A publié 6 formations importées",
+      "target": "offres_semaine_47.xlsx"
+    },
+    {
+      "at": "2026-11-20T08:20:00Z",
+      "who": "Nadia",
+      "action": "Offre modifiée Standard → Premium",
+      "target": "Sara Meziane"
+    },
+    {
+      "at": "2026-11-19T17:02:00Z",
+      "who": "Système",
+      "action": "Taux de change récupéré · 150,20",
+      "target": "API de change"
+    },
+    {
+      "at": "2026-11-19T15:31:00Z",
+      "who": "Nadia",
+      "action": "Logement corrigé (vérifié admin)",
+      "target": "Dresden"
+    },
+    {
+      "at": "2026-11-19T11:05:00Z",
+      "who": "Nadia",
+      "action": "Document consulté",
+      "target": "passeport · Amine Belkacem"
+    },
+    {
+      "at": "2026-11-18T09:12:00Z",
+      "who": "Nadia",
+      "action": "Poids Budget 15 → 20",
+      "target": "matching_config"
+    }
+  ]
+}

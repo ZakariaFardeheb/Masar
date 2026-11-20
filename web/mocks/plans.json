@@ -1,0 +1,19 @@
+{
+  "current": "standard",
+  "demo_mode": true,
+  "plans": [
+    { "id": "free", "price_dzd": 0, "one_time": false, "features": ["cv_profile", "top3", "cost1"] },
+    {
+      "id": "standard",
+      "price_dzd": 2900,
+      "one_time": true,
+      "features": ["all_matches", "full_cost", "doc_letter", "deadline_emails"]
+    },
+    {
+      "id": "premium",
+      "price_dzd": 6900,
+      "one_time": true,
+      "features": ["everything_standard", "agency_recommender", "trust_price", "compare_contacts"]
+    }
+  ]
+}

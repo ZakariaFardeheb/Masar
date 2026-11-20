@@ -1,0 +1,31 @@
+{
+  "letter_id": "l-1",
+  "version": 2,
+  "file_name": "letter_v2.docx",
+  "program": "Université Lyon 1",
+  "paragraphs": [
+    "Madame, Monsieur,",
+    "J'ai toujours été passionné par les mathématiques depuis mon enfance. Après l'obtention de mon baccalauréat série Mathématiques avec une moyenne de 14,20, je souhaite poursuivre mes études en Licence Mathématiques.",
+    "Je suis convaincu que votre prestigieuse université m'offrira un cadre idéal pour développer mes compétences et réaliser mes ambitions professionnelles.",
+    "Durant ma dernière année, j'ai participé au club d'olympiades de mon lycée à Sétif, où j'ai découvert l'analyse et la théorie des nombres.",
+    "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  ],
+  "scores": { "clarity": 19, "consistency": 17, "specificity": 14, "language": 18, "total": 68 },
+  "delta_since_previous": 9,
+  "feedback": [
+    {
+      "dimension": "specificity",
+      "quote": "J'ai toujours été passionné par les mathématiques depuis mon enfance.",
+      "comment": "Ouverture générique que partagent beaucoup de lettres.",
+      "question": "Quel moment ou projet vous a fait choisir les maths ?"
+    },
+    {
+      "dimension": "consistency",
+      "quote": "votre prestigieuse université",
+      "comment": "La lettre ne cite ni Lyon 1 ni la formation.",
+      "question": "Quel cours ou laboratoire de Lyon 1 correspond à vos objectifs ?"
+    }
+  ],
+  "remaining_reviews": 3,
+  "max_reviews": 5
+}

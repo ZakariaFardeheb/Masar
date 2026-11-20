@@ -1,0 +1,55 @@
+{
+  "doc_requirements": [
+    {
+      "id": "dr-1",
+      "country": "France",
+      "procedure": "Campus France",
+      "level": "Licence",
+      "documents": 7,
+      "updated_at": "2026-11-12"
+    },
+    {
+      "id": "dr-2",
+      "country": "France",
+      "procedure": "Campus France",
+      "level": "Master",
+      "documents": 8,
+      "updated_at": "2026-11-12"
+    },
+    {
+      "id": "dr-3",
+      "country": "Allemagne",
+      "procedure": "uni-assist",
+      "level": "Bachelor",
+      "documents": 6,
+      "updated_at": "2026-11-04"
+    },
+    {
+      "id": "dr-4",
+      "country": "Allemagne",
+      "procedure": "Directe",
+      "level": "Master",
+      "documents": 6,
+      "updated_at": "2026-11-04"
+    },
+    {
+      "id": "dr-5",
+      "country": "Belgique",
+      "procedure": "Équivalence",
+      "level": "Bachelier",
+      "documents": 5,
+      "updated_at": "2026-10-28"
+    }
+  ],
+  "config": {
+    "weights": [
+      { "key": "average", "value": 35 },
+      { "key": "language", "value": 25 },
+      { "key": "budget", "value": 20 },
+      { "key": "field", "value": 10 },
+      { "key": "preferences", "value": 10 }
+    ],
+    "thresholds": { "high": 75, "medium": 50 },
+    "agency_margin": 0.3
+  }
+}

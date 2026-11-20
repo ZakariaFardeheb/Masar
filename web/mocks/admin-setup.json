@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "key": "countries", "label": "Pays et procédures", "ready": true },
+    { "key": "fx", "label": "Taux de change", "ready": true },
+    { "key": "costs_fallback", "label": "Coûts de repli par ville", "ready": true },
+    { "key": "doc_requirements", "label": "Listes de pièces", "ready": true },
+    { "key": "matching_config", "label": "Configuration du matching", "ready": true },
+    { "key": "agencies", "label": "15 agences importées", "ready": true },
+    { "key": "trusted_sources", "label": "Liste blanche des sources", "ready": false }
+  ]
+}

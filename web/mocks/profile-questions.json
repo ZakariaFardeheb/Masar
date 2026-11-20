@@ -1,0 +1,13 @@
+{
+  "field": "budget_dzd",
+  "question": "Quel budget annuel votre famille peut-elle consacrer à vos études (en dinars) ?",
+  "type": "number",
+  "options": [
+    { "value": "lt1", "label": "< 1 M" },
+    { "value": "1to2", "label": "1–2 M" },
+    { "value": "2to3", "label": "2–3 M" },
+    { "value": "gt3", "label": "3 M +" }
+  ],
+  "remaining": 2,
+  "index": 1
+}

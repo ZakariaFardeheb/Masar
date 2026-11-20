@@ -1,26 +1,207 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Masar design tokens — mirrored from the Figma file "Masar — UI/UX"
+ * (variables "Masar / Color", text styles and effect styles). Tailwind 4 reads them from @theme.
+ * Use logical utilities (ms-/me-/ps-/pe-/start-/end-/text-start/text-end) so RTL works.
+ */
+@theme {
+  --color-brand-50: #f3f6ff;
+  --color-brand-100: #e6edff;
+  --color-brand-200: #c7d5ff;
+  --color-brand-400: #6f92ff;
+  --color-brand-500: #3d6bff;
+  --color-brand-600: #2453ff;
+  --color-brand-700: #1a3fd6;
+  --color-ink-200: #d5dae8;
+  --color-ink-400: #8a93ae;
+  --color-ink-500: #5b6585;
+  --color-ink-700: #26304f;
+  --color-ink-900: #0b1533;
+  --color-surface-bg: #f5f7fc;
+  --color-surface-card: #ffffff;
+  --color-surface-line: #e6eaf4;
+  --color-success: #12b76a;
+  --color-success-bg: #e7f8f0;
+  --color-warning: #f79009;
+  --color-warning-bg: #fef4e6;
+  --color-danger: #f04438;
+  --color-danger-bg: #feeceb;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Type scale (Figma text styles) */
+  --text-display-xl: 60px;
+  --text-display-xl--line-height: 68px;
+  --text-display-xl--letter-spacing: -2px;
+  --text-display-xl--font-weight: 600;
+  --text-display-l: 44px;
+  --text-display-l--line-height: 52px;
+  --text-display-l--letter-spacing: -1.5px;
+  --text-display-l--font-weight: 600;
+  --text-h1: 32px;
+  --text-h1--line-height: 40px;
+  --text-h1--letter-spacing: -1px;
+  --text-h1--font-weight: 600;
+  --text-h2: 24px;
+  --text-h2--line-height: 32px;
+  --text-h2--letter-spacing: -0.5px;
+  --text-h2--font-weight: 600;
+  --text-h3: 18px;
+  --text-h3--line-height: 26px;
+  --text-h3--letter-spacing: -0.2px;
+  --text-h3--font-weight: 600;
+  --text-num-l: 30px;
+  --text-num-l--line-height: 36px;
+  --text-num-l--letter-spacing: -0.8px;
+  --text-num-l--font-weight: 700;
+  --text-num-m: 20px;
+  --text-num-m--line-height: 26px;
+  --text-num-m--letter-spacing: -0.3px;
+  --text-num-m--font-weight: 600;
+  --text-body-l: 17px;
+  --text-body-l--line-height: 26px;
+  --text-body-m: 15px;
+  --text-body-m--line-height: 22px;
+  --text-body-s: 13px;
+  --text-body-s--line-height: 18px;
+  --text-label-m: 15px;
+  --text-label-m--line-height: 20px;
+  --text-label-m--font-weight: 600;
+  --text-label-s: 13px;
+  --text-label-s--line-height: 16px;
+  --text-label-s--font-weight: 500;
+  --text-caption: 11px;
+  --text-caption--line-height: 14px;
+  --text-caption--letter-spacing: 0.4px;
+  --text-caption--font-weight: 500;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* Effect styles: Glass/Panel, Glass/Light, Glow/Primary, Glow/Soft, Glow/Success, Shadow/Card */
+  --shadow-glass: 0 12px 40px 0 rgb(26 43 107 / 0.08);
+  --shadow-glass-sm: 0 6px 20px 0 rgb(26 43 107 / 0.06);
+  --shadow-glow: 0 0 0 4px rgb(111 146 255 / 0.25), 0 10px 28px -4px rgb(36 83 255 / 0.35);
+  --shadow-glow-soft: 0 16px 48px -8px rgb(61 107 255 / 0.18);
+  --shadow-glow-success: 0 6px 20px -4px rgb(18 183 106 / 0.3);
+  --shadow-card: 0 2px 6px rgb(11 21 51 / 0.05), 0 12px 32px -6px rgb(11 21 51 / 0.06);
+
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Motion — mirrors the Figma Smart Animate transitions (450 ms ease-in-out) */
+  --animate-page-in: page-in 450ms cubic-bezier(0.4, 0, 0.2, 1) both;
+  --animate-fade-in: fade-in 250ms ease-out both;
+  --animate-dialog-in: dialog-in 300ms cubic-bezier(0.4, 0, 0.2, 1) both;
+
+  @keyframes page-in {
+    0% {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+  @keyframes dialog-in {
+    0% {
+      opacity: 0;
+      transform: translateY(12px) scale(0.98);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Fonts: Montserrat + Inter (Latin), Cairo + Noto Sans Arabic (Arabic). Variables come from next/font. */
+@theme inline {
+  --font-display: var(--font-heading);
+  --font-sans: var(--font-text);
+}
+:root {
+  --font-heading: var(--font-montserrat), system-ui, sans-serif;
+  --font-text: var(--font-inter), system-ui, sans-serif;
+}
+:root[data-script="arabic"] {
+  --font-heading: var(--font-cairo), system-ui, sans-serif;
+  --font-text: var(--font-noto-arabic), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-surface-bg font-sans text-body-m text-ink-900;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+  /* Arabic: never negative tracking, slightly taller lines (Figma AR/* text styles). */
+  html[lang="ar"] * {
+    letter-spacing: 0 !important;
+  }
+  html[lang="ar"] body {
+    line-height: 1.6;
+  }
+  :focus-visible {
+    @apply ring-2 ring-brand-400 ring-offset-2 ring-offset-surface-bg outline-hidden;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Glass/Panel effect style: white 78 % + background blur + soft shadow */
+@utility glass {
+  @apply border border-white/80 bg-white/[0.78] shadow-glass backdrop-blur-[28px];
+}
+@utility glass-light {
+  @apply border border-white/80 bg-white/[0.55] shadow-glass-sm backdrop-blur-[16px];
+}
+/* Glass placed on a blue gradient */
+@utility glass-on-color {
+  @apply border border-white/40 bg-white/[0.16] backdrop-blur-[20px];
+}
+@utility eyebrow {
+  @apply text-caption uppercase;
+}
+@utility bg-brand-gradient {
+  background-image: linear-gradient(
+    150deg,
+    var(--color-brand-400) 14%,
+    var(--color-brand-600) 54%,
+    var(--color-brand-700) 86%
+  );
+}
+@utility bg-brand-gradient-soft {
+  background-image: linear-gradient(135deg, var(--color-brand-400) 14%, var(--color-brand-600) 86%);
+}
+@utility bg-hero-gradient {
+  background-image: linear-gradient(135deg, var(--color-brand-700) 0%, var(--color-brand-600) 50%, #a8c7ff 100%);
+}
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
 }

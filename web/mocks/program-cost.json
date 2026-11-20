@@ -1,0 +1,117 @@
+{
+  "program_id": "p-01",
+  "title": "Licence Mathématiques",
+  "institution": "Université Lyon 1",
+  "city": "Lyon",
+  "country": "FR",
+  "deadline": "2027-01-15",
+  "verified_at": "2026-11-13",
+  "scenario": "standard",
+  "scenario_totals": { "budget": 1410000, "standard": 1624000, "comfortable": 1880000 },
+  "fx": { "rate_dzd": 150.2, "rate_type": "official", "source": "api", "fetched_at": "2026-11-20T06:00:03Z" },
+  "items": [
+    {
+      "category": "tuition",
+      "label": "Frais d'inscription",
+      "period": "year",
+      "amount_eur": 170,
+      "amount_dzd": 25500,
+      "origin": "admin",
+      "source_label": "Site de l'université · 13 nov.",
+      "sources": ["https://www.univ-lyon1.fr"]
+    },
+    {
+      "category": "application_fee",
+      "label": "Frais de dossier",
+      "period": "once",
+      "amount_eur": 178,
+      "amount_dzd": 26700,
+      "origin": "admin",
+      "source_label": "Campus France · fixe",
+      "sources": ["https://www.campusfrance.org"]
+    },
+    {
+      "category": "visa",
+      "label": "Visa",
+      "period": "once",
+      "amount_eur": 99,
+      "amount_dzd": 14900,
+      "origin": "admin",
+      "source_label": "Visa long séjour étudiant",
+      "sources": ["https://france-visas.gouv.fr"]
+    },
+    {
+      "category": "flight",
+      "label": "Billet d'avion",
+      "period": "once",
+      "amount_eur": 300,
+      "amount_dzd": 45000,
+      "origin": "admin",
+      "source_label": "Alger → Lyon · moyenne",
+      "sources": []
+    },
+    {
+      "category": "startup",
+      "label": "Frais d'installation",
+      "period": "once",
+      "amount_eur": 600,
+      "amount_dzd": 90000,
+      "origin": "admin",
+      "source_label": "Caution, carte de transport",
+      "sources": []
+    },
+    {
+      "category": "housing",
+      "label": "Logement × 12",
+      "period": "month",
+      "amount_eur": 5040,
+      "amount_dzd": 756000,
+      "origin": "ai",
+      "source_label": "14 sources · 320–540 €/mois",
+      "range_eur": [320, 540],
+      "sample_size": 14,
+      "sources": ["https://www.crous-lyon.fr", "https://www.studapart.com"],
+      "refreshed_at": "2026-11-01T10:12:00Z"
+    },
+    {
+      "category": "living",
+      "label": "Vie courante × 12",
+      "period": "month",
+      "amount_eur": 4200,
+      "amount_dzd": 630000,
+      "origin": "admin",
+      "source_label": "Alimentation, transport, téléphone",
+      "sources": []
+    },
+    {
+      "category": "insurance",
+      "label": "Assurance santé",
+      "period": "year",
+      "amount_eur": 239,
+      "amount_dzd": 35900,
+      "origin": "ai",
+      "source_label": "Formule étudiant · 9 sources",
+      "range_eur": [180, 320],
+      "sample_size": 9,
+      "sources": ["https://www.heyme.care"],
+      "refreshed_at": "2026-11-01T10:12:00Z"
+    }
+  ],
+  "total_dzd": 1624000,
+  "budget_dzd": 1800000,
+  "affordability": { "status": "ok", "gap_dzd": -176000 },
+  "suggestions": [],
+  "agency_suggestion": false,
+  "proof_of_funds": { "amount_eur_month": 615, "source": "France-Visas", "checked": "2026-10" },
+  "match": {
+    "score": 86,
+    "chance": "high",
+    "components": [
+      { "key": "average", "value": 90 },
+      { "key": "language", "value": 50 },
+      { "key": "budget", "value": 100 },
+      { "key": "field", "value": 100 }
+    ]
+  },
+  "needs_verification": []
+}
