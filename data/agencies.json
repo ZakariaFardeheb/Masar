@@ -1,0 +1,1603 @@
+{
+ "note": "15 fictional agencies (DD-07). Trust score is computed by BE with R5; `_trust_r5` is a check value. Planted red flags: ag04 (confirmed warning), ag07 and ag10 (AI-08 must find them; admin confirms).",
+ "items": [
+  {
+   "key": "ag01",
+   "name": "Horizon Études (fictive)",
+   "wilaya_code": 31,
+   "commune": "Bir El Djir",
+   "commune_code": "3103",
+   "lat": 35.7368,
+   "lng": -0.545,
+   "countries": [
+    "FR"
+   ],
+   "rc_number": "FICTIF-31-01",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 01",
+    "email": "contact@ag01.example.com",
+    "address": "Adresse fictive, Bir El Djir"
+   },
+   "ad_texts": [
+    "Accompagnement personnalisé pour préparer votre dossier Études en France et votre entretien.",
+    "Contrat écrit, tarifs affichés en agence et sur notre site."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 25000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 180000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 60000,
+     "published": true
+    },
+    {
+     "service": "housing",
+     "price_dzd": 40000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag01/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 31,
+    "rejected": 11,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 100
+  },
+  {
+   "key": "ag02",
+   "name": "Passerelle Savoir (fictive)",
+   "wilaya_code": 31,
+   "commune": "Oran",
+   "commune_code": "3101",
+   "lat": 35.70833,
+   "lng": -0.6331,
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "rc_number": "FICTIF-31-02",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 02",
+    "email": "contact@ag02.example.com",
+    "address": "Adresse fictive, Oran"
+   },
+   "ad_texts": [
+    "Préparation au TCF et aide à la rédaction de vos lettres."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 20000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 210000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 70000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag02/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 18,
+    "rejected": 9,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 85
+  },
+  {
+   "key": "ag03",
+   "name": "Atlas Campus Conseil (fictive)",
+   "wilaya_code": 31,
+   "commune": "Es Senia",
+   "commune_code": "3105",
+   "lat": 35.6478,
+   "lng": -0.62418,
+   "countries": [
+    "FR",
+    "TR"
+   ],
+   "rc_number": "FICTIF-31-03",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 03",
+    "email": "contact@ag03.example.com",
+    "address": "Adresse fictive, Es Senia"
+   },
+   "ad_texts": [
+    "Étudiez en France ou en Turquie : nous vous guidons pas à pas."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 30000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 250000,
+     "published": false
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 90000,
+     "published": false
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag03/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag03/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag03/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag03/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag03/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 2,
+    "rejected": 1,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 75
+  },
+  {
+   "key": "ag04",
+   "name": "Étoile du Nord Orientation (fictive)",
+   "wilaya_code": 31,
+   "commune": "Arzew",
+   "commune_code": "3106",
+   "lat": 35.85048,
+   "lng": -0.3167,
+   "countries": [
+    "FR"
+   ],
+   "rc_number": "FICTIF-31-04",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 04",
+    "email": "contact@ag04.example.com",
+    "address": "Adresse fictive, Arzew"
+   },
+   "ad_texts": [
+    "VISA GARANTI À 100 % OU REMBOURSÉ ! Places limitées.",
+    "Nous gérons votre compte Études en France de A à Z, vous n'avez rien à faire."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 15000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 160000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 50000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag04/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag04/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag04/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag04/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "warning",
+     "evidence_url": "https://example.com/evidence/ag04/no_misleading_ads",
+     "note": "No agency can guarantee a visa; decision belongs to the consulate. Quote: \"VISA GARANTI À 100 % OU REMBOURSÉ\".",
+     "ai_flag": true,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 12,
+    "rejected": 18,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 60
+  },
+  {
+   "key": "ag05",
+   "name": "Méditerranée Études (fictive)",
+   "wilaya_code": 16,
+   "commune": "Hydra",
+   "commune_code": "1628",
+   "lat": 36.74095,
+   "lng": 3.0251,
+   "countries": [
+    "FR"
+   ],
+   "rc_number": "FICTIF-16-05",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 05",
+    "email": "contact@ag05.example.com",
+    "address": "Adresse fictive, Hydra"
+   },
+   "ad_texts": [
+    "Plus de 50 étudiants admis l'an dernier — résultats vérifiables sur demande."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 35000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 260000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 80000,
+     "published": true
+    },
+    {
+     "service": "housing",
+     "price_dzd": 60000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag05/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 55,
+    "rejected": 25,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 85
+  },
+  {
+   "key": "ag06",
+   "name": "Capitale Campus (fictive)",
+   "wilaya_code": 16,
+   "commune": "Bab Ezzouar",
+   "commune_code": "1621",
+   "lat": 36.72063,
+   "lng": 3.1853,
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "rc_number": "FICTIF-16-06",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 06",
+    "email": "contact@ag06.example.com",
+    "address": "Adresse fictive, Bab Ezzouar"
+   },
+   "ad_texts": [
+    "Orientation gratuite le samedi matin."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 20000,
+     "published": false
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 200000,
+     "published": false
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 65000,
+     "published": false
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag06/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag06/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag06/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag06/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag06/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 20,
+    "rejected": 15,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 75
+  },
+  {
+   "key": "ag07",
+   "name": "Rive Sud Consulting (fictive)",
+   "wilaya_code": 16,
+   "commune": "Dely Ibrahim",
+   "commune_code": "1623",
+   "lat": 36.75285,
+   "lng": 2.98006,
+   "countries": [
+    "FR",
+    "TR"
+   ],
+   "rc_number": "FICTIF-16-07",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 07",
+    "email": "contact@ag07.example.com",
+    "address": "Adresse fictive, Dely Ibrahim"
+   },
+   "ad_texts": [
+    "Admission assurée sans dossier dans les meilleures universités turques !",
+    "Bureau ouvert 6 jours sur 7."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 25000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 190000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 60000,
+     "published": true
+    },
+    {
+     "service": "housing",
+     "price_dzd": 45000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag07/no_misleading_ads",
+     "note": "Planted for the AI red-flag scan (AI-08): not yet confirmed. Quote: \"Admission assurée sans dossier\".",
+     "ai_flag": true,
+     "admin_confirmed": false
+    }
+   ],
+   "outcomes": {
+    "accepted": 9,
+    "rejected": 16,
+    "year": 2026,
+    "country_code": "TR",
+    "verified": true
+   },
+   "_trust_r5": 85
+  },
+  {
+   "key": "ag08",
+   "name": "Alger Étudiants Plus (fictive)",
+   "wilaya_code": 16,
+   "commune": "Kouba",
+   "commune_code": "1618",
+   "lat": 36.73236,
+   "lng": 3.08748,
+   "countries": [
+    "FR"
+   ],
+   "rc_number": "FICTIF-16-08",
+   "rc_verified": false,
+   "contacts": {
+    "phone": "0550 00 10 08",
+    "email": "contact@ag08.example.com",
+    "address": "Adresse fictive, Kouba"
+   },
+   "ad_texts": [
+    "Dossier complet en 48 h."
+   ],
+   "services": [
+    {
+     "service": "full_file",
+     "price_dzd": 140000,
+     "published": false
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag08/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag08/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 1,
+    "rejected": 1,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 25
+  },
+  {
+   "key": "ag09",
+   "name": "Cirta Orientation (fictive)",
+   "wilaya_code": 25,
+   "commune": "Constantine",
+   "commune_code": "2501",
+   "lat": 36.36416,
+   "lng": 6.60843,
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "rc_number": "FICTIF-25-09",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 09",
+    "email": "contact@ag09.example.com",
+    "address": "Adresse fictive, Constantine"
+   },
+   "ad_texts": [
+    "Conseillers diplômés, rendez-vous sur place."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 20000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 170000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 55000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag09/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag09/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag09/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag09/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag09/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 3,
+    "rejected": 1,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 70
+  },
+  {
+   "key": "ag10",
+   "name": "Rhumel Études Internationales (fictive)",
+   "wilaya_code": 25,
+   "commune": "El Khroub",
+   "commune_code": "2506",
+   "lat": 36.26333,
+   "lng": 6.69361,
+   "countries": [
+    "FR",
+    "TR"
+   ],
+   "rc_number": "FICTIF-25-10",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 10",
+    "email": "contact@ag10.example.com",
+    "address": "Adresse fictive, El Khroub"
+   },
+   "ad_texts": [
+    "Partenaire officiel de Campus France — dossiers prioritaires.",
+    "Bourses en Turquie : nous préparons votre candidature."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 25000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 220000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 70000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag10/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag10/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag10/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag10/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag10/no_misleading_ads",
+     "note": "Planted for the AI red-flag scan (AI-08): Campus France has no official agency partners in Algeria. Quote: \"Partenaire officiel de Campus France\".",
+     "ai_flag": true,
+     "admin_confirmed": false
+    }
+   ],
+   "outcomes": {
+    "accepted": 14,
+    "rejected": 8,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 70
+  },
+  {
+   "key": "ag11",
+   "name": "Hauts-Plateaux Conseil (fictive)",
+   "wilaya_code": 19,
+   "commune": "Setif",
+   "commune_code": "1901",
+   "lat": 36.19112,
+   "lng": 5.41509,
+   "countries": [
+    "FR"
+   ],
+   "rc_number": "FICTIF-19-11",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 11",
+    "email": "contact@ag11.example.com",
+    "address": "Adresse fictive, Setif"
+   },
+   "ad_texts": [
+    "Accompagnement de Sétif à Lyon depuis 2015."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 15000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 175000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 50000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag11/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 16,
+    "rejected": 12,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 85
+  },
+  {
+   "key": "ag12",
+   "name": "Zianides Études (fictive)",
+   "wilaya_code": 13,
+   "commune": "Tlemcen",
+   "commune_code": "1301",
+   "lat": 34.88278,
+   "lng": -1.31667,
+   "countries": [
+    "FR",
+    "DE"
+   ],
+   "rc_number": "FICTIF-13-12",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 12",
+    "email": "contact@ag12.example.com",
+    "address": "Adresse fictive, Tlemcen"
+   },
+   "ad_texts": [
+    "Préparation au départ : logement, assurance, ouverture de compte."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 20000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 195000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 60000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag12/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag12/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag12/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag12/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag12/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 10,
+    "rejected": 9,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 70
+  },
+  {
+   "key": "ag13",
+   "name": "Hippone Campus (fictive)",
+   "wilaya_code": 23,
+   "commune": "Annaba",
+   "commune_code": "2301",
+   "lat": 36.9,
+   "lng": 7.7667,
+   "countries": [
+    "FR",
+    "TR"
+   ],
+   "rc_number": "FICTIF-23-13",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 13",
+    "email": "contact@ag13.example.com",
+    "address": "Adresse fictive, Annaba"
+   },
+   "ad_texts": [
+    "Une équipe à Annaba et un correspondant à Montpellier."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 20000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 185000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 55000,
+     "published": true
+    },
+    {
+     "service": "housing",
+     "price_dzd": 35000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag13/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag13/physical_office",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag13/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag13/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag13/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 7,
+    "rejected": 5,
+    "year": 2026,
+    "country_code": "FR",
+    "verified": true
+   },
+   "_trust_r5": 70
+  },
+  {
+   "key": "ag14",
+   "name": "Soummam Avenir (fictive)",
+   "wilaya_code": 6,
+   "commune": "Bejaia",
+   "commune_code": "601",
+   "lat": 36.75089,
+   "lng": 5.05673,
+   "countries": [
+    "DE",
+    "FR"
+   ],
+   "rc_number": "FICTIF-06-14",
+   "rc_verified": false,
+   "contacts": {
+    "phone": "0550 00 10 14",
+    "email": "contact@ag14.example.com",
+    "address": "Adresse fictive, Bejaia"
+   },
+   "ad_texts": [
+    "Études en Allemagne : compte bloqué et uni-assist."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 15000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 150000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag14/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag14/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag14/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 3,
+    "rejected": 2,
+    "year": 2026,
+    "country_code": "DE",
+    "verified": true
+   },
+   "_trust_r5": 35
+  },
+  {
+   "key": "ag15",
+   "name": "Mitidja Horizon (fictive)",
+   "wilaya_code": 9,
+   "commune": "Blida",
+   "commune_code": "901",
+   "lat": 36.47004,
+   "lng": 2.8319,
+   "countries": [
+    "TR"
+   ],
+   "rc_number": "FICTIF-09-15",
+   "rc_verified": true,
+   "contacts": {
+    "phone": "0550 00 10 15",
+    "email": "contact@ag15.example.com",
+    "address": "Adresse fictive, Blida"
+   },
+   "ad_texts": [
+    "Spécialiste des universités d'Ankara et d'Istanbul."
+   ],
+   "services": [
+    {
+     "service": "orientation",
+     "price_dzd": 15000,
+     "published": true
+    },
+    {
+     "service": "full_file",
+     "price_dzd": 160000,
+     "published": true
+    },
+    {
+     "service": "visa_file",
+     "price_dzd": 45000,
+     "published": true
+    },
+    {
+     "service": "housing",
+     "price_dzd": 30000,
+     "published": true
+    }
+   ],
+   "signals": [
+    {
+     "signal": "rc_verified",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/rc_verified",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "physical_office",
+     "status": "missing",
+     "evidence_url": null,
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "written_contract",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/written_contract",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "refund_policy",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/refund_policy",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "published_prices",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/published_prices",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "verified_outcomes",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/verified_outcomes",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    },
+    {
+     "signal": "no_misleading_ads",
+     "status": "ok",
+     "evidence_url": "https://example.com/evidence/ag15/no_misleading_ads",
+     "note": "",
+     "ai_flag": false,
+     "admin_confirmed": true
+    }
+   ],
+   "outcomes": {
+    "accepted": 25,
+    "rejected": 8,
+    "year": 2026,
+    "country_code": "TR",
+    "verified": true
+   },
+   "_trust_r5": 85
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "note": "5 sample students (DD-06). Shapes follow users + student_profiles (§8). Emails are example.com; all persons are fictional.",
+ "items": [
+  {
+   "key": "amine",
+   "user": {
+    "full_name": "Amine HADDAD",
+    "email": "amine.demo@example.com",
+    "date_of_birth": "2008-02-07",
+    "wilaya_code": 19,
+    "commune": "Setif",
+    "ui_language": "ar",
+    "plan": "standard"
+   },
+   "profile": {
+    "bac_year": 2026,
+    "bac_stream": "maths",
+    "bac_avg": 14.2,
+    "level": "bac",
+    "major": null,
+    "institution": null,
+    "yearly_avgs": [],
+    "lang_fr": "B1",
+    "lang_en": "B1",
+    "budget_dzd": 1500000,
+    "has_guarantor": true,
+    "target_countries": [
+     "FR",
+     "TR"
+    ],
+    "target_fields": [
+     "computer_science",
+     "engineering"
+    ],
+    "study_languages": [
+     "fr",
+     "en"
+    ],
+    "target_level": "L1"
+   },
+   "source_files": [
+    "sample_cvs/bac_transcript_amine_haddad.pdf"
+   ],
+   "expected": "French L1 programmes are 'over' budget (≈ 2.2-2.4 M DZD/year at 151); METU engineering L1 (TR01-TR03) are affordable with chance ≥ medium → the 3 cheaper suggestions. Passport expires 2027-04-10 → flagged for FR10."
+  },
+  {
+   "key": "sara",
+   "user": {
+    "full_name": "Sara BELKACEM",
+    "email": "sara.demo@example.com",
+    "date_of_birth": "2004-03-12",
+    "wilaya_code": 31,
+    "commune": "Bir El Djir",
+    "ui_language": "fr",
+    "plan": "standard"
+   },
+   "profile": {
+    "bac_year": 2024,
+    "bac_stream": "maths",
+    "bac_avg": 15.1,
+    "level": "L3",
+    "major": "informatique",
+    "institution": "Université d'Oran Nord (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 13.2
+     },
+     {
+      "year": "L2",
+      "avg": 13.85
+     }
+    ],
+    "lang_fr": "B1",
+    "lang_en": "C1",
+    "budget_dzd": 4500000,
+    "has_guarantor": true,
+    "target_countries": [
+     "FR",
+     "DE"
+    ],
+    "target_fields": [
+     "computer_science"
+    ],
+    "study_languages": [
+     "fr",
+     "en"
+    ],
+    "target_level": "M1"
+   },
+   "source_files": [
+    "sample_cvs/cv_01_sara_belkacem.pdf",
+    "sample_docs/passport_ok_sara.pdf",
+    "sample_docs/transcript_name_mismatch_sara.pdf",
+    "sample_docs/bac_certificate_sara.pdf",
+    "sample_letters/letter_*.pdf"
+   ],
+   "expected": "≥ 10 matches; French-taught masters show the reason 'French B1 below the required B2'; budget ≥ 1.3 × cost of her top programme → agency path card; Premium → ag01 (same commune) ranks high, ag04 shows a warning with evidence."
+  },
+  {
+   "key": "nassim",
+   "user": {
+    "full_name": "Nassim LARBI",
+    "email": "nassim.demo@example.com",
+    "date_of_birth": "2003-09-21",
+    "wilaya_code": 16,
+    "commune": "Bab Ezzouar",
+    "ui_language": "fr",
+    "plan": "free"
+   },
+   "profile": {
+    "bac_year": 2021,
+    "bac_stream": "tech_maths",
+    "bac_avg": 16.4,
+    "level": "M1",
+    "major": "génie mécanique",
+    "institution": "École polytechnique de la Mitidja (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L3",
+      "avg": 15.2
+     }
+    ],
+    "lang_fr": "C1",
+    "lang_en": "B2",
+    "lang_de": "C1",
+    "budget_dzd": 2600000,
+    "has_guarantor": true,
+    "target_countries": [
+     "DE"
+    ],
+    "target_fields": [
+     "engineering"
+    ],
+    "study_languages": [
+     "en",
+     "de"
+    ],
+    "target_level": "M1"
+   },
+   "source_files": [],
+   "expected": "Strong profile: high chance on RWTH/TUM engineering masters; Free plan → top 3 + locked count. NOTE: lang_de is not a column of student_profiles (§8) — needs migration 002 or German-taught programmes can't be scored."
+  },
+  {
+   "key": "nour",
+   "user": {
+    "full_name": "Nour El Houda BOUZID",
+    "email": "nour.demo@example.com",
+    "date_of_birth": "2005-06-02",
+    "wilaya_code": 5,
+    "commune": "Batna",
+    "ui_language": "ar",
+    "plan": "free"
+   },
+   "profile": {
+    "bac_year": 2024,
+    "bac_stream": "lettres",
+    "bac_avg": 14.1,
+    "level": "L3",
+    "major": "droit",
+    "institution": "Université des Aurès (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 12.1
+     },
+     {
+      "year": "L2",
+      "avg": 12.75
+     }
+    ],
+    "lang_fr": "B1",
+    "lang_en": null,
+    "budget_dzd": 2000000,
+    "has_guarantor": false,
+    "target_countries": [
+     "FR"
+    ],
+    "target_fields": [
+     "law_politics"
+    ],
+    "study_languages": [
+     "fr"
+    ],
+    "target_level": "M1"
+   },
+   "source_files": [
+    "sample_cvs/cv_06_nour_bouzid.pdf"
+   ],
+   "expected": "'lettres' stream is not in any programme's eligible_streams → 0 matches. The UI must show an empty state that explains why (catalogue has no law programme yet)."
+  },
+  {
+   "key": "mehdi",
+   "user": {
+    "full_name": "Mehdi BOUAZZA",
+    "email": "mehdi.demo@example.com",
+    "date_of_birth": "2007-01-15",
+    "wilaya_code": 9,
+    "commune": "Blida",
+    "ui_language": "fr",
+    "plan": "free"
+   },
+   "profile": {
+    "bac_year": 2025,
+    "bac_stream": "sciences",
+    "bac_avg": 10.8,
+    "level": "L1",
+    "major": "biologie",
+    "institution": "Université de la Mitidja (fictive)",
+    "yearly_avgs": [
+     {
+      "year": "L1",
+      "avg": 9.9
+     }
+    ],
+    "lang_fr": "B2",
+    "lang_en": "A2",
+    "budget_dzd": 2000000,
+    "has_guarantor": true,
+    "target_countries": [
+     "FR"
+    ],
+    "target_fields": [
+     "biology_health"
+    ],
+    "study_languages": [
+     "fr"
+    ],
+    "target_level": "L1"
+   },
+   "source_files": [],
+   "expected": "Low average → mostly 'low' or 'medium' bands; reasons must suggest what to improve (average, budget)."
+  }
+ ]
+}

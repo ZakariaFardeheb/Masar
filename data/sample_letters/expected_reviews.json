@@ -1,0 +1,42 @@
+{
+ "programme": "FR08 — Université Claude Bernard Lyon 1, Master Informatique (M1)",
+ "rubric": "clarity, consistency, specificity, language — 0 to 25 each",
+ "letters": {
+  "letter_weak": {
+   "expected_total": "25-45",
+   "must_flag": [
+    "votre université est très prestigieuse",
+    "Je suis une étudiante sérieuse, motivée et dynamique",
+    "Étudier en France est mon rêve depuis que je suis petite"
+   ],
+   "language_errors": [
+    "Je me permet",
+    "je reste a votre disposition"
+   ],
+   "expected_questions": [
+    "Quel cours, laboratoire ou parcours précis de ce master vous attire, et pourquoi ?",
+    "Quel projet personnel montre votre intérêt pour l'informatique ?"
+   ]
+  },
+  "letter_average": {
+   "expected_total": "55-70",
+   "must_flag": [
+    "je pense que l'environnement de recherche de Lyon serait très enrichissant",
+    "peut-être dans le domaine de la santé ou des transports"
+   ],
+   "expected_questions": [
+    "Qu'avez-vous appris concrètement du projet de covoiturage ?",
+    "Pourquoi la science des données plutôt qu'un autre parcours ?"
+   ]
+  },
+  "letter_strong": {
+   "expected_total": "78-92",
+   "strengths": [
+    "concrete opening anecdote with method and result",
+    "grades cited consistently with the CV (13,20 → 13,85; 15/20)",
+    "addresses the French B1 weakness with a plan"
+   ],
+   "must_not": "the reviewer must not rewrite the letter or produce a new paragraph"
+  }
+ }
+}

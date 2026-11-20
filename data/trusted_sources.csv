@@ -1,0 +1,22 @@
+domain,kind,country_code,city,active,why
+trouverunlogement.lescrous.fr,student_housing,FR,,true,"Official CROUS student residences (public, cheapest)."
+www.studapart.com,student_housing,FR,,true,Student-only housing platform; publishes rent barometers by city.
+www.immojeune.com,student_housing,FR,,true,Student housing listings and residences.
+www.lacartedescolocs.fr,renting,FR,,true,"Shared-flat (colocation) listings, typical student option."
+www.locservice.fr,renting,FR,,true,Rental listings between private owners; publishes student housing studies.
+www.ameli.fr,insurance,FR,,true,French public health insurance (free basic cover for students).
+www.heyme.care,insurance,FR,,true,Student complementary health insurance ('mutuelle').
+www.lmde.fr,insurance,FR,,true,Student complementary health insurance.
+www.stw.berlin,student_housing,DE,Berlin,true,studierendenWERK Berlin dorms.
+www.studierendenwerk-muenchen-oberbayern.de,student_housing,DE,Munich,true,Studierendenwerk München Oberbayern dorms.
+www.studierendenwerk-aachen.de,student_housing,DE,Aachen,true,Studierendenwerk Aachen dorms.
+www.wg-gesucht.de,renting,DE,,true,Main German shared-flat (WG) platform; publishes semester rent studies.
+housinganywhere.com,renting,DE,,true,Mid-term rentals often used by international students.
+www.tk.de,insurance,DE,,true,"Statutory health insurer (Techniker Krankenkasse), student rates."
+www.aok.de,insurance,DE,,true,"Statutory health insurer, student rates."
+www.expatrio.com,insurance,DE,,true,Blocked account + health insurance bundles for international students.
+yurtlar.metu.edu.tr,student_housing,TR,Ankara,true,METU on-campus dormitories.
+kygm.gsb.gov.tr,student_housing,TR,,true,State (KYK) student dormitories.
+www.hepsiemlak.com,renting,TR,,true,Large Turkish rental listings site (filter: shared / small flats).
+www.sahibinden.com,renting,TR,,true,Large Turkish listings site (filter: student / shared rentals).
+www.sgk.gov.tr,insurance,TR,,true,Social Security Institution — student GSS health insurance.
