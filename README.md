@@ -14,6 +14,20 @@ Masar Barra guides Algerian students from profile setup through programme matchi
 
 ## Local configuration
 
+From the repository root, start the Next.js frontend with:
+
+```bash
+npm run dev
+```
+
+Alternatively, run it from the frontend directory:
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
 Copy the role-specific template into the matching environment file:
 
 ```bash
@@ -22,6 +36,19 @@ cp api/.env.example api/.env
 ```
 
 Fill `web/.env.local` and `api/.env` with local credentials before running the applications.
+
+Start the backend from the repository root with:
+
+```bash
+npm run dev:api
+```
+
+Or run Uvicorn directly from `api/`:
+
+```bash
+cd api
+uvicorn app.main:app --reload --port 8000
+```
 
 Environment files must stay untracked. The `.env.example` templates are safe to commit because they contain variable names and placeholders only. Never commit `.env`, `.env.local`, API keys, service-role keys, JWT secrets, or real student documents.
 

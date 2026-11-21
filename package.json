@@ -1,0 +1,16 @@
+{
+  "name": "echo-matrix",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "dev:api": ".venv/bin/python -m uvicorn app.main:app --app-dir api --reload --port 8000",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "lint": "npm --prefix web run lint",
+    "typecheck": "npm --prefix web run typecheck"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2"
+  }
+}
