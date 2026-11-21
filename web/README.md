@@ -27,7 +27,7 @@ npm run lint && npm run typecheck && npm run build
 | i18n | `next-intl` 4 — `messages/fr.json` (default) and `messages/ar.json` (`dir="rtl"`); keys type-checked against `fr.json` |
 | Fonts | Montserrat + Inter (Latin), Cairo + Noto Sans Arabic (Arabic) |
 | Data | `lib/api.ts` typed client for `/api/v1` (plan §9), mock-first while `NEXT_PUBLIC_USE_MOCKS` is not `false` |
-| Auth | `lib/supabase.ts` — email OTP only |
+| Auth | `lib/supabase.ts` — email/password authentication |
 
 ## Structure
 

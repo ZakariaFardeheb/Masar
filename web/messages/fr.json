@@ -191,26 +191,29 @@
     "backHome": "Retour à l'accueil",
     "footer": "© 2026 Masar · Données de démonstration fictives",
     "signin": {
-      "badge": "Sans mot de passe",
+      "badge": "Compte sécurisé",
       "title": "Bienvenue sur Masar",
-      "subtitle": "Connectez-vous ou créez votre compte avec votre e-mail. Nous vous envoyons un code à 6 chiffres.",
+      "subtitle": "Connectez-vous ou créez votre compte avec votre e-mail.",
       "email": "Adresse e-mail",
+      "password": "Mot de passe",
+      "passwordError": "Utilisez un mot de passe d'au moins 8 caractères.",
+      "emailError": "Saisissez une adresse e-mail valide.",
+      "signupFailed": "Impossible de créer le compte.",
+      "signinFailed": "Impossible de vous connecter.",
+      "accountExists": "Cette adresse a déjà un compte. Le formulaire est passé sur « Se connecter » ; saisissez votre mot de passe.",
+      "confirmEmail": "Compte créé. Consultez votre e-mail pour confirmer l'adresse, puis connectez-vous.",
+      "networkError": "Impossible de joindre Supabase Auth. Vérifiez votre connexion et l'URL du projet, puis réessayez.",
+      "apiAuthError": "Connexion réussie, mais l'API rejette la session Supabase. Vérifiez l'URL du projet et la configuration de signature JWT de l'API.",
+      "apiUnavailable": "Le service est momentanément indisponible. Réessayez dans quelques instants.",
+      "adminNotProvisioned": "Ce compte n'est pas encore déclaré administrateur dans public.users. Demandez à un responsable de l'ajouter.",
       "error": "Saisissez une adresse e-mail valide.",
       "sending": "Envoi…",
-      "cta": "Recevoir mon code",
+      "signin": "Se connecter",
+      "signup": "Créer un compte",
+      "cta": "Continuer",
       "or": "ou",
       "admin": "Continuer en tant qu'administrateur",
       "terms": "En continuant, vous acceptez les conditions et le traitement de vos données selon la loi 18-07."
-    },
-    "verify": {
-      "change": "Changer d'e-mail",
-      "title": "Vérifiez votre boîte mail",
-      "subtitle": "Saisissez le code à 6 chiffres envoyé à",
-      "digit": "Chiffre {n}",
-      "error": "Code incomplet ou incorrect.",
-      "resendIn": "Renvoyer le code dans {s} · valable 10 minutes",
-      "resend": "Renvoyer le code",
-      "cta": "Vérifier et continuer"
     }
   },
   "onboarding": {
@@ -220,8 +223,9 @@
     "continue": "Continuer",
     "steps": {
       "about": "À propos de vous",
-      "upload": "Vos documents",
-      "review": "Vérification",
+      "upload": "CV",
+      "manual": "Profil",
+      "review": "Profil",
       "questions": "Infos manquantes"
     },
     "about": {
@@ -234,7 +238,10 @@
       "language": "Langue de l'interface",
       "consentData": "J'accepte le traitement de mes données personnelles (loi 18-07).",
       "consentAi": "J'autorise l'IA à lire mes fichiers pour pré-remplir mon profil.",
-      "required": "Obligatoire"
+      "required": "Obligatoire",
+      "apiUnavailable": "Le service est momentanément injoignable. Vérifiez que l’API est démarrée, puis réessayez.",
+      "databaseUnavailable": "La base de données n’est pas configurée. Ajoutez DATABASE_URL dans api/.env, appliquez les migrations Supabase, puis redémarrez l’API.",
+      "invalidProfile": "Veuillez renseigner un nom complet, une date de naissance valide, une wilaya et une commune."
     },
     "upload": {
       "title": "Fini la saisie",
@@ -249,7 +256,42 @@
       "errorType": "Format non accepté. Utilisez un PDF, un DOCX ou une photo.",
       "errorSize": "Fichier trop lourd (10 Mo maximum).",
       "drop": "Déposez votre CV ici",
+      "uploading": "Extraction en cours…",
       "dropHint": "ou cliquez pour parcourir · PDF, DOCX ou photo · 10 Mo max."
+    },
+    "manual": {
+      "title": "Remplir le profil manuellement",
+      "subtitle": "Renseignez les informations disponibles. Vous pourrez les modifier ensuite.",
+      "invalidProfile": "Veuillez compléter les champs obligatoires avec des valeurs valides.",
+      "bacYear": "Année du bac",
+      "bacAvg": "Moyenne du bac",
+      "bacStream": "Filière du bac",
+      "level": "Niveau d'études actuel",
+      "major": "Spécialité",
+      "certificates": "Certificats",
+      "institution": "Établissement",
+      "budget": "Budget annuel (DZD)",
+      "targetLevel": "Niveau visé",
+      "targetCountries": "Pays où vous voulez étudier",
+      "targetCountriesHint": "Listez tous les pays souhaités",
+      "targetCountriesPlaceholder": "Ex. France, Canada, Japon",
+      "studyLanguages": "Langues d'étude",
+      "targetFields": "Domaines souhaités",
+      "targetFieldsHint": "Séparez les domaines par des virgules.",
+      "choose": "Choisir",
+      "lang_fr": "Niveau de français",
+      "lang_en": "Niveau d'anglais",
+      "lang_de": "Niveau d'allemand",
+      "lang_tr": "Niveau de turc",
+      "streams": {
+        "maths": "Mathématiques",
+        "sciences": "Sciences expérimentales",
+        "techMaths": "Techniques mathématiques",
+        "gestion": "Gestion et économie",
+        "lettres": "Lettres et philosophie",
+        "langues": "Langues étrangères",
+        "other": "Autre"
+      }
     },
     "review": {
       "title": "Vérifiez ce que l'IA a trouvé",
@@ -282,7 +324,12 @@
       "unit": "DZD / an",
       "quickPicks": "Choix rapides",
       "guarantor": "J'ai un garant financier",
-      "guarantorHint": "Requis pour la preuve de ressources du visa"
+      "guarantorHint": "Requis pour la preuve de ressources du visa",
+      "answer": "Réponse",
+      "choose": "Choisir",
+      "language": "Langue",
+      "languageLevel": "Niveau",
+      "separateWithCommas": "Séparez les éléments par des virgules."
     }
   },
   "dashboard": {

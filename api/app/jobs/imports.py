@@ -92,7 +92,8 @@ def _parse_rows(file_type: str, content: bytes) -> list[tuple[int, dict[str, Any
 
         rows = extract_program_rows(joined, file_type)
         return [
-            (index, row.get("values", {}), row.get("sources", {}))
+            (index, {key: value for key, value in row.items() if key not in {"source_ref", "problems"}},
+             {key: row.get("source_ref", f"{file_type} row {index}") for key in row if key not in {"source_ref", "problems"}})
             for index, row in enumerate(rows, start=1)
             if isinstance(row, dict)
         ]
@@ -109,12 +110,20 @@ def _normalize_row(raw: dict[str, Any], source_map: dict[str, str], row_index: i
         if field:
             values[field] = _json_value(raw_value)
             sources[field] = source_map.get(raw_key, f"sheet row {row_index}, column {raw_key}")
+    country_aliases = {"france": "FR", "allemagne": "DE", "germany": "DE", "turquie": "TR", "turkey": "TR"}
+    level_aliases = {"licence 1": "L1", "license 1": "L1", "licence 3": "L3", "license 3": "L3",
+                     "master 1": "M1", "master 2": "M2", "bachelor": "L1"}
+    language_aliases = {"francais": "fr", "french": "fr", "anglais": "en", "english": "en",
+                        "allemand": "de", "german": "de", "turc": "tr", "turkish": "tr"}
     if "country" in values:
-        values["country"] = str(values["country"]).strip().upper()
+        country = _slug(values["country"])
+        values["country"] = country_aliases.get(country, country.upper())
     if "level" in values:
-        values["level"] = str(values["level"]).strip().upper()
+        level = _slug(values["level"])
+        values["level"] = level_aliases.get(level, str(values["level"]).strip().upper())
     if "language" in values:
-        values["language"] = str(values["language"]).strip().lower()
+        language = _slug(values["language"])
+        values["language"] = language_aliases.get(language, str(values["language"]).strip().lower())
     if isinstance(values.get("eligible_streams"), str):
         values["eligible_streams"] = [item.strip() for item in re.split(r"[,;|]", values["eligible_streams"]) if item.strip()]
     for field in ("tuition_eur", "application_fee_eur", "min_avg"):

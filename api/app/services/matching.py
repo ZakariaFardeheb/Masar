@@ -85,7 +85,7 @@ def _language_score(profile: dict[str, Any], program: dict[str, Any]) -> tuple[f
     required = program.get("required_lang_level")
     if required is None:
         return 1.0, None
-    field = {"fr": "lang_fr", "en": "lang_en"}.get(program.get("language"))
+    field = {"fr": "lang_fr", "en": "lang_en", "de": "lang_de", "tr": "lang_tr"}.get(program.get("language"))
     current = profile.get(field) if field else None
     if current not in CEFR_VALUE or required not in CEFR_VALUE:
         return 0.0, current

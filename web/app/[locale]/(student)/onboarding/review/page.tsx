@@ -4,11 +4,14 @@ import { PageLoading } from "@/components/shared/page-loading";
 import type { Locale } from "@/i18n/routing";
 import { ReviewPage } from "@/features/onboarding";
 
-export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+export default async function Page({ params, searchParams }: {
+  params: Promise<{ locale: string }>;
+  searchParams: Promise<{ upload?: string }>;
+}) {
   setRequestLocale((await params).locale as Locale);
   return (
     <Suspense fallback={<PageLoading />}>
-      <ReviewPage />
+      <ReviewPage searchParams={searchParams} />
     </Suspense>
   );
 }

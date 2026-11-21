@@ -51,6 +51,8 @@ ALLOWED_FILES = {
 
 class ChecklistItem(BaseModel):
     doc_type: str
+    label: str
+    detail: str
     required: bool
     translation_needed: bool
     notes: str | None = None
@@ -61,7 +63,15 @@ class ChecklistItem(BaseModel):
 
 class ChecklistResponse(BaseModel):
     program_id: UUID
+    program: str
+    procedure: str
+    deadline: Any = None
+    days_left: int | None = None
+    readiness: int
+    accepted: int
+    total: int
     items: list[ChecklistItem]
+    vault: list[dict[str, Any]]
 
 
 class DocumentAccepted(BaseModel):

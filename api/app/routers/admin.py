@@ -424,7 +424,20 @@ def setup_readiness(_admin: CurrentUser = ADMIN) -> dict[str, Any]:
     for key, present in (("database_url", bool(get_setting("DATABASE_URL"))), ("redis_url", bool(get_setting("REDIS_URL"))),
                          ("supabase_storage_key", bool(get_setting("SUPABASE_SERVICE_KEY")))):
         checks.append({"key": key, "status": "ok" if present else "missing"})
-    return {"ready": all(check["status"] == "ok" for check in checks), "checks": checks}
+    labels = {
+        "countries": "Pays et procédures",
+        "exchange_rate": "Taux de change",
+        "fallback_costs": "Coûts de repli par ville",
+        "document_requirements": "Listes de pièces",
+        "trusted_sources": "Liste blanche des sources",
+        "matching_configuration": "Configuration du matching",
+        "agencies": "Agences importées",
+        "database_url": "Base de données",
+        "redis_url": "Redis",
+        "supabase_storage_key": "Stockage Supabase",
+    }
+    items = [{"key": check["key"], "label": labels.get(check["key"], check["key"]), "ready": check["status"] == "ok"} for check in checks]
+    return {"ready": all(check["status"] == "ok" for check in checks), "checks": checks, "items": items}
 
 
 @router.get("/programs")
@@ -440,7 +453,7 @@ def list_program_catalogue(
                 text("SELECT p.*, i.name AS institution, i.city, i.country_code, "
                      "(p.verified_at < now() - interval '7 days') AS stale "
                      "FROM programs p JOIN institutions i ON i.id = p.institution_id "
-                     "WHERE (:status IS NULL OR p.status::text = :status) "
+                     "WHERE (CAST(:status AS text) IS NULL OR p.status::text = CAST(:status AS text)) "
                      "ORDER BY CASE WHEN p.deadline BETWEEN CURRENT_DATE AND CURRENT_DATE + 30 THEN 0 "
                      "WHEN p.verified_at < now() - interval '7 days' THEN 1 ELSE 2 END, "
                      "p.deadline NULLS LAST, p.verified_at ASC LIMIT :limit OFFSET :offset"),
@@ -541,10 +554,46 @@ def update_program(program_id: UUID, payload: ProgramUpdate, admin: CurrentUser 
 def list_cost_catalogue(country: str | None = None, city: str | None = None, _admin: CurrentUser = ADMIN) -> dict[str, Any]:
     try:
         with get_engine().connect() as connection:
-            rows = connection.execute(text("SELECT * FROM cost_items WHERE (:country IS NULL OR country_code = :country) "
-                                           "AND (:city IS NULL OR lower(city) = lower(:city)) ORDER BY country_code, city, category, scenario"),
+            rows = connection.execute(text("SELECT * FROM cost_items WHERE (CAST(:country AS text) IS NULL OR country_code = CAST(:country AS text)) "
+                                           "AND (CAST(:city AS text) IS NULL OR lower(city) = lower(CAST(:city AS text))) ORDER BY country_code, city, category, scenario"),
                                       {"country": country.upper() if country else None, "city": city}).mappings().all()
-            return {"items": [dict(row) for row in rows]}
+            fx_row = connection.execute(
+                text("SELECT rate_dzd, rate_type, source, fetched_at FROM fx_rates ORDER BY fetched_at DESC LIMIT 1")
+            ).mappings().first()
+            history = [float(value) for value in connection.execute(
+                text("SELECT rate_dzd FROM fx_rates ORDER BY fetched_at DESC LIMIT 7")
+            ).scalars().all()]
+            history.reverse()
+            queued = int(connection.execute(
+                text("SELECT count(*) FROM cost_research_jobs WHERE status='queued'")
+            ).scalar_one())
+            thin = int(connection.execute(
+                text("SELECT count(*) FROM cost_items WHERE needs_review=true")
+            ).scalar_one())
+            cities = int(connection.execute(
+                text("SELECT count(DISTINCT city) FROM cost_items WHERE city IS NOT NULL")
+            ).scalar_one())
+            sources = connection.execute(
+                text("SELECT domain, kind, active FROM trusted_sources ORDER BY domain")
+            ).mappings().all()
+            fx = dict(fx_row) if fx_row else {
+                "rate_dzd": 0,
+                "rate_type": "official",
+                "source": "api",
+                "fetched_at": datetime.now(timezone.utc).isoformat(),
+            }
+            fx["history"] = history
+            return {
+                "fx": fx,
+                "kpis": {"cities": cities, "queued": queued, "thin": thin, "jumps": 0},
+                "thin_alert": None,
+                "cities": [],
+                "trusted_sources": [
+                    {"domain": source["domain"], "scope": source["kind"], "active": source["active"]}
+                    for source in sources
+                ],
+                "items": [dict(row) for row in rows],
+            }
     except SQLAlchemyError as exc:
         raise _http_db(exc) from exc
 
@@ -1064,8 +1113,35 @@ def admin_stats(_admin: CurrentUser = ADMIN) -> dict[str, Any]:
             extraction = connection.execute(text("SELECT count(*) FILTER (WHERE status='done') AS done, count(*) AS total FROM cv_uploads")).mappings().one()
             freshness = connection.execute(text("SELECT count(*) FILTER (WHERE verified_at >= now() - interval '7 days') AS fresh, count(*) AS total FROM programs WHERE status='published'")).mappings().one()
             spend = connection.execute(text("SELECT coalesce(sum(cost_dzd),0) AS cost_dzd FROM ai_calls WHERE created_at >= CURRENT_DATE")).scalar_one()
-            return {"users": dict(users), "profiles": dict(profile), "extraction": dict(extraction), "catalogue": dict(freshness),
-                    "ai_spend_today_dzd": spend, "ai_daily_budget_dzd": int(get_setting("AI_DAILY_BUDGET_DZD", "4000") or "4000")}
+            signups_week = connection.execute(
+                text("SELECT count(*) FROM users WHERE created_at >= now() - interval '7 days'")
+            ).scalar_one()
+            ai_calls_today = connection.execute(
+                text("SELECT count(*) FROM ai_calls WHERE created_at >= CURRENT_DATE")
+            ).scalar_one()
+            total_extraction = int(extraction["total"])
+            extraction_success = round(100 * int(extraction["done"]) / total_extraction) if total_extraction else 0
+            total_freshness = int(freshness["total"])
+            freshness_pct = round(100 * int(freshness["fresh"]) / total_freshness) if total_freshness else 0
+            budget = int(get_setting("AI_DAILY_BUDGET_DZD", "4000") or "4000")
+            spend_dzd = float(spend)
+            return {
+                "users": dict(users),
+                "profiles": dict(profile),
+                "extraction": dict(extraction),
+                "catalogue": dict(freshness),
+                "signups": int(users["signups"]),
+                "signups_week": int(signups_week),
+                "completion_pct": round(float(profile["average_completeness"])),
+                "extraction_success_pct": extraction_success,
+                "freshness_pct": freshness_pct,
+                "ai_spend_today_dzd": spend_dzd,
+                "ai_cap_dzd": budget,
+                "ai_calls_today": int(ai_calls_today),
+                "cache_hit_pct": 0,
+                "ai_credit_left_dzd": max(0, budget - int(spend_dzd)),
+                "ai_daily_budget_dzd": budget,
+            }
     except SQLAlchemyError as exc:
         raise _http_db(exc) from exc
 
@@ -1094,6 +1170,31 @@ def admin_jobs(limit: int = Query(100, ge=1, le=500), _admin: CurrentUser = ADMI
                                                                            "FROM notifications ORDER BY send_on DESC LIMIT :limit"), {"limit": limit}).mappings()]
             uploads = [dict(row) for row in connection.execute(text("SELECT id, doc_kind, status::text AS status, error, created_at "
                                                                      "FROM cv_uploads ORDER BY created_at DESC LIMIT :limit"), {"limit": limit}).mappings()]
-            return {"imports": imports, "cost_research": research, "notifications": notifications, "cv_uploads": uploads}
+            items = []
+            items.extend({
+                "id": str(row["id"]),
+                "label": f"Import · {row.get('file_name') or 'Programme'}",
+                "detail": f"{row.get('rows_found') or 0} lignes",
+                "status": row["status"],
+            } for row in imports)
+            items.extend({
+                "id": str(row["id"]),
+                "label": f"Recherche · {row.get('city') or row.get('country_code')}",
+                "detail": row.get("trigger") or "Manuelle",
+                "status": row["status"],
+            } for row in research)
+            items.extend({
+                "id": str(row["id"]),
+                "label": f"Notification J-{row.get('days_before')}",
+                "detail": str(row.get("send_on") or ""),
+                "status": row["status"],
+            } for row in notifications)
+            items.extend({
+                "id": str(row["id"]),
+                "label": f"CV · {row.get('doc_kind') or 'document'}",
+                "detail": row.get("error") or "",
+                "status": row["status"],
+            } for row in uploads)
+            return {"items": items, "imports": imports, "cost_research": research, "notifications": notifications, "cv_uploads": uploads}
     except SQLAlchemyError as exc:
         raise _http_db(exc) from exc

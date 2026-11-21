@@ -144,7 +144,7 @@ export function AppShell({
         <div className="glass fixed inset-x-0 top-0 z-30 flex items-center justify-between rounded-none border-x-0 border-t-0 px-4 py-3 lg:hidden">
           <Logo href={area === "student" ? "/dashboard" : "/admin"} size={28} />
           <div className="flex items-center gap-2">
-            {area === "student" && <LanguageSwitcher />}
+            {area === "student" && <LanguageSwitcher persist />}
             <button
               type="button"
               onClick={() => setOpen(true)}

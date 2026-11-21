@@ -24,7 +24,7 @@ function highlight(text: string, quotes: string[]) {
 
 /** S6 — motivation letter review (US-11, POST /letters/review, SD-4). */
 export default async function LetterPage() {
-  const [t, l] = await Promise.all([getTranslations("letter"), api.letters("p-01")]);
+  const [t, l] = await Promise.all([getTranslations("letter"), api.letters()]);
   const quotes = l.feedback.map((f) => f.quote);
   const dims = ["clarity", "consistency", "specificity", "language"] as const;
 

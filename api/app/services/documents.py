@@ -153,7 +153,7 @@ def get_checklist(user_id: str, program_id: UUID, language: str) -> dict[str, An
         with get_engine().connect() as connection:
             program = connection.execute(
                 text(
-                    "SELECT p.id, p.level, i.country_code, c.procedure "
+                    "SELECT p.id, p.title, p.level, p.deadline, i.country_code, c.procedure "
                     "FROM programs p JOIN institutions i ON i.id = p.institution_id "
                     "JOIN countries c ON c.code = i.country_code "
                     "WHERE p.id = CAST(:program_id AS uuid) AND p.status IN ('published', 'archived')"
@@ -188,14 +188,27 @@ def get_checklist(user_id: str, program_id: UUID, language: str) -> dict[str, An
     for row in documents:
         if row["doc_type"] not in latest_by_type:
             latest_by_type[row["doc_type"]] = dict(row)
+    labels = {
+        "passport": ("Passeport", "جواز السفر"),
+        "transcript": ("Relevé de notes", "كشف النقاط"),
+        "bac_certificate": ("Attestation du bac", "شهادة البكالوريا"),
+    }
     items = []
     for requirement in requirements:
         document = latest_by_type.get(requirement["doc_type"])
         status = "missing" if not document else document["status"]
+        if status == "uploaded":
+            status = "checking"
         issues = document["issues"] or [] if document else []
         items.append(
             {
                 "doc_type": requirement["doc_type"],
+                "label": labels.get(requirement["doc_type"], (requirement["doc_type"], requirement["doc_type"]))[language == "ar"],
+                "detail": requirement["notes"] or (
+                    ("الترجمة مطلوبة" if requirement["translation_needed"] else "وثيقة مطلوبة")
+                    if language == "ar" else
+                    ("Traduction requise" if requirement["translation_needed"] else "Document requis")
+                ),
                 "required": True,
                 "translation_needed": requirement["translation_needed"],
                 "notes": requirement["notes"],
@@ -204,7 +217,16 @@ def get_checklist(user_id: str, program_id: UUID, language: str) -> dict[str, An
                 "issues": issues,
             }
         )
-    return {"program_id": str(program_id), "items": items}
+    accepted = sum(item["status"] == "accepted" for item in items)
+    today = date.today()
+    days_left = (program["deadline"] - today).days if program["deadline"] else None
+    return {
+        "program_id": str(program_id), "program": program["title"],
+        "procedure": program["procedure"] or "standard", "deadline": program["deadline"],
+        "days_left": days_left, "readiness": round(accepted / len(items) * 100) if items else 0,
+        "accepted": accepted, "total": len(items), "items": items,
+        "vault": [{"name": item["doc_type"], "private": True} for item in items if item["document_id"]],
+    }
 
 
 def create_document(

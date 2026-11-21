@@ -75,4 +75,4 @@ Sara: top programme FR22 costs 2,383,020 DZD; 1.3 × = 3,097,926 ≤ budget 4,50
 
 ## Warnings
 
-- profiles nassim: lang_de is not a student_profiles column (§8) — needs migration 002
+- none

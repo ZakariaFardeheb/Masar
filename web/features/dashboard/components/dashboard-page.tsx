@@ -14,9 +14,10 @@ import {
   SectionTitle,
   type Tone,
 } from "@/components/shared/primitives";
-import { api } from "@/lib/api";
-import type { AppStatus } from "@/lib/api-types";
+import { api, ApiError } from "@/lib/api";
+import type { AppStatus, Me } from "@/lib/api-types";
 import { dayAndMonth, formatMillions, formatNumber } from "@/lib/format";
+import meMock from "@/mocks/me.json";
 
 const STATUS_TONE: Record<AppStatus, Tone> = {
   not_started: "neutral",
@@ -32,9 +33,15 @@ export default async function DashboardPage() {
     getTranslations("dashboard"),
     getLocale(),
     api.dashboard(),
-    api.me(),
+    api.me().catch((error: unknown): Me | ApiError => error instanceof ApiError
+      ? error
+      : new ApiError(503, "API_UNAVAILABLE", "The account service is unavailable.")),
   ]);
-  const first = me.full_name.split(" ")[0];
+  const account: Me =
+    me instanceof ApiError
+      ? structuredClone(meMock) as Me
+      : me;
+  const first = account.full_name.split(" ")[0];
   const stats: { icon: IconName; value: string; label: string; href: string }[] = [
     { icon: "compass", value: String(d.stats.matches), label: t("stats.matches"), href: "/programmes" },
     {

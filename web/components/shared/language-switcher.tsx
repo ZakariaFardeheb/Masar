@@ -4,9 +4,10 @@ import clsx from "clsx";
 import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/routing";
 import { Icon } from "./icon";
+import { persistLanguage } from "@/features/auth/actions";
 
 /** FR ⇄ AR switch (keeps the current path). */
-export function LanguageSwitcher({ onColor = false }: { onColor?: boolean }) {
+export function LanguageSwitcher({ onColor = false, persist = false }: { onColor?: boolean; persist?: boolean }) {
   const t = useTranslations("common");
   const locale = useLocale();
   const pathname = usePathname();
@@ -15,7 +16,10 @@ export function LanguageSwitcher({ onColor = false }: { onColor?: boolean }) {
   return (
     <button
       type="button"
-      onClick={() => router.replace(pathname, { locale: next })}
+      onClick={async () => {
+        if (persist) await persistLanguage(next);
+        router.replace(pathname, { locale: next });
+      }}
       aria-label={t("switchLanguage")}
       className={clsx(
         "inline-flex items-center gap-1.5 rounded-[14px] px-3 py-2.5 text-label-s transition",

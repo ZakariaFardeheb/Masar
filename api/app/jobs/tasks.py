@@ -12,16 +12,12 @@ from app.services.ai_cache import get_cached_json, set_cached_json
 
 
 def process_profile_upload(upload_id: str) -> None:
-    """Run the AI-02 extractor and persist its normalized fields.
-
-    The extractor contract is ``app.ai.extract_profile.extract_profile(upload_id)``.
-    It returns ``{"fields": [{"field", "value", "confidence", "excerpt"}, ...]}``.
-    """
+    """Download the private upload, extract profile data, and persist the result."""
     try:
         with get_engine().begin() as connection:
             upload = connection.execute(
                 text(
-                    "SELECT id, user_id, status, file_hash FROM cv_uploads "
+                    "SELECT id, user_id, status, file_hash, file_path FROM cv_uploads "
                     "WHERE id = CAST(:upload_id AS uuid) FOR UPDATE"
                 ),
                 {"upload_id": upload_id},
@@ -43,10 +39,26 @@ def process_profile_upload(upload_id: str) -> None:
         _save_extraction(upload_id, str(upload["user_id"]), cached)
         return
 
+    import os
+    if not os.environ.get("AI_GRID_API_KEY") or not (os.environ.get("AI_MODEL_TEXT") or os.environ.get("AI_MODEL_VISION")):
+        fallback_fields = [
+            {"field": field, "value": None, "status": "missing", "confidence": 0, "excerpt": None}
+            for field in (
+                "bac_year", "bac_stream", "bac_avg", "level", "major", "institution",
+                "lang_fr", "lang_en", "lang_de", "lang_tr", "budget_dzd",
+                "target_countries", "target_level",
+            )
+        ]
+        _save_extraction(upload_id, str(upload["user_id"]), {"fields": fallback_fields})
+        return
+
     try:
         from app.ai.extract_profile import extract_profile
+        from app.services.storage import download_private_file
 
-        extracted = extract_profile(upload_id)
+        content = download_private_file("cv", upload["file_path"])
+        filename = upload["file_path"].rsplit("/", 1)[-1]
+        extracted = extract_profile(content, filename, str(upload["user_id"]))
         set_cached_json("profile_extraction", upload["file_hash"] or "", extracted)
     except ModuleNotFoundError as exc:
         if exc.name != "app.ai.extract_profile":
@@ -66,11 +78,7 @@ def process_profile_upload(upload_id: str) -> None:
 
 
 def process_document_check(document_id: str) -> None:
-    """Download a private document, call AI-04's extractor, then apply deterministic rules.
-
-    AI-04 provides ``app.ai.check_document.check_document(document_id, content, doc_type)``.
-    Its result is a JSON object with name, date_of_birth, number and expires_at fields.
-    """
+    """Download a private document, extract facts, then apply deterministic checks."""
     from uuid import UUID
 
     from app.services.documents import (
@@ -84,7 +92,7 @@ def process_document_check(document_id: str) -> None:
         with get_engine().connect() as connection:
             row = connection.execute(
                 text(
-                    "SELECT d.id, d.file_path, d.doc_type, d.file_hash, u.ui_language FROM documents d "
+                    "SELECT d.id, d.user_id, d.file_path, d.doc_type, d.file_hash, u.ui_language FROM documents d "
                     "JOIN users u ON u.id = d.user_id WHERE d.id = CAST(:id AS uuid)"
                 ),
                 {"id": document_id},
@@ -99,15 +107,20 @@ def process_document_check(document_id: str) -> None:
             return
         content = download_private_file("documents", row["file_path"])
         try:
-            from app.ai.check_document import check_document
+            from app.ai.check_document import read_document
         except ModuleNotFoundError as exc:
             if exc.name not in {"app.ai", "app.ai.check_document"}:
                 raise
             fail_document(document_uuid, "CHECK_NOT_CONFIGURED", row["ui_language"])
             return
-        result = check_document(document_id, content, row["doc_type"])
-        if not isinstance(result, dict):
-            raise ValueError("Document checker must return a JSON object")
+        filename = row["file_path"].rsplit("/", 1)[-1]
+        extracted = read_document(content, filename, row["doc_type"], str(row["user_id"]))
+        result = extracted.model_dump(exclude_none=True)
+        result["name"] = result.get("full_name") or " ".join(
+            value for value in (result.get("first_name"), result.get("last_name")) if value
+        )
+        result["date_of_birth"] = result.pop("birth_date", None)
+        result["expires_at"] = result.pop("expiry_date", None)
         set_cached_json("document_check", cache_hash, result)
         process_document_result(document_uuid, result)
     except DocumentNotFound:
@@ -145,6 +158,14 @@ def _save_extraction(upload_id: str, user_id: str, extracted: dict) -> None:
         "yearly_avgs",
         "lang_fr",
         "lang_en",
+        "lang_de",
+        "lang_tr",
+        "budget_dzd",
+        "has_guarantor",
+        "target_countries",
+        "target_fields",
+        "study_languages",
+        "target_level",
     }
     fields = extracted.get("fields")
     if not isinstance(fields, list):
@@ -174,6 +195,14 @@ def _save_extraction(upload_id: str, user_id: str, extracted: dict) -> None:
                         ),
                         {"user_id": user_id, "value": json.dumps(value or [])},
                     )
+                elif field in {"target_countries", "target_fields", "study_languages"}:
+                    connection.execute(
+                        text(
+                            f"UPDATE student_profiles SET {field} = CAST(:value AS text[]), "
+                            "updated_at = now() WHERE user_id = CAST(:user_id AS uuid)"
+                        ),
+                        {"user_id": user_id, "value": value or []},
+                    )
                 else:
                     connection.execute(
                         text(
@@ -182,7 +211,7 @@ def _save_extraction(upload_id: str, user_id: str, extracted: dict) -> None:
                         ),
                         {"user_id": user_id, "value": value},
                     )
-                field_status = "to_confirm" if value is not None else "missing"
+                field_status = item.get("status") or ("to_confirm" if value is not None else "missing")
                 connection.execute(
                     text(
                         "INSERT INTO profile_field_meta "

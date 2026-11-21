@@ -10,6 +10,8 @@ export async function WizardCard({
   back,
   next,
   nextLabel,
+  hideContinue = false,
+  action,
   children,
 }: {
   step: number;
@@ -18,6 +20,8 @@ export async function WizardCard({
   back: string;
   next: string;
   nextLabel?: string;
+  hideContinue?: boolean;
+  action?: (formData: FormData) => void | Promise<void>;
   children: React.ReactNode;
 }) {
   const t = await getTranslations("onboarding");
@@ -29,15 +33,23 @@ export async function WizardCard({
         <p className="text-body-l text-ink-500">{subtitle}</p>
       </div>
       <section className="glass flex w-full max-w-[900px] flex-col gap-5 rounded-[32px] p-5 sm:px-9 sm:py-8">
-        {children}
-        <div className="flex items-center justify-between gap-3 border-t border-surface-line pt-5">
-          <Button href={back} variant="glass">
-            {t("back")}
-          </Button>
-          <Button href={next} arrow>
-            {nextLabel ?? t("continue")}
-          </Button>
-        </div>
+        <form action={action}>
+          {children}
+          <div className="mt-5 flex items-center justify-between gap-3 border-t border-surface-line pt-5">
+            <Button href={back} variant="glass">
+              {t("back")}
+            </Button>
+            {action ? (
+              <button type="submit" className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-[26px] py-[15px] text-label-m text-white shadow-glow">
+                {nextLabel ?? t("continue")}
+              </button>
+            ) : hideContinue ? null : (
+              <Button href={next} arrow>
+                {nextLabel ?? t("continue")}
+              </Button>
+            )}
+          </div>
+        </form>
       </section>
     </>
   );

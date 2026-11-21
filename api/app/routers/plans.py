@@ -18,10 +18,11 @@ router = APIRouter(prefix="/plans", tags=["plans"])
 PlanChoice = Literal["standard", "premium"]
 PLAN_LEVEL = {"free": 0, "standard": 1, "premium": 2}
 PLAN_FEATURES = {
-    "free": ["profile", "top_3_matches", "one_programme_cost", "dashboard"],
-    "standard": ["profile", "all_matches", "filters", "programme_comparison", "all_cost_scenarios", "application_file", "deadline_emails"],
-    "premium": ["profile", "all_matches", "filters", "programme_comparison", "all_cost_scenarios", "application_file", "deadline_emails", "agency_recommendations", "agency_comparison"],
+    "free": ["cv_profile", "top3", "cost1"],
+    "standard": ["all_matches", "full_cost", "doc_letter", "deadline_emails"],
+    "premium": ["everything_standard", "agency_recommender", "trust_price", "compare_contacts"],
 }
+PLAN_PRICES_DZD = {"free": 0, "standard": 2900, "premium": 6900}
 
 
 class UpgradeRequest(BaseModel):
@@ -32,8 +33,12 @@ class UpgradeRequest(BaseModel):
 @router.get("")
 def plans(user: CurrentUser = Depends(get_current_user)) -> dict[str, Any]:
     return {
-        "current_plan": user.plan,
-        "plans": [{"id": plan, "features": features} for plan, features in PLAN_FEATURES.items()],
+        "current": user.plan,
+        "demo_mode": (get_setting("DEMO_MODE", "false") or "false").lower() == "true",
+        "plans": [
+            {"id": plan, "price_dzd": PLAN_PRICES_DZD[plan], "one_time": plan != "free", "features": features}
+            for plan, features in PLAN_FEATURES.items()
+        ],
     }
 
 
@@ -70,3 +75,35 @@ def request_upgrade(payload: UpgradeRequest, user: CurrentUser = Depends(get_cur
             return {"request_id": str(request["id"]), "plan": request["plan"], "status": request["status"], "current_plan": payload.plan if demo_mode else user.plan}
     except SQLAlchemyError as exc:
         raise HTTPException(503, detail={"code": "DATABASE_UNAVAILABLE", "message": "The upgrade request could not be saved."}) from exc
+
+
+@router.post("/demo-reset")
+def reset_demo_plan(user: CurrentUser = Depends(get_current_user)) -> dict[str, str]:
+    if (get_setting("DEMO_MODE", "false") or "false").lower() != "true":
+        raise HTTPException(403, detail={"code": "FORBIDDEN", "message": "Plan reset is available only in demo mode."})
+    try:
+        with get_engine().begin() as connection:
+            old_plan = connection.execute(
+                text("SELECT plan::text FROM users WHERE id = CAST(:id AS uuid) FOR UPDATE"),
+                {"id": user.id},
+            ).scalar_one_or_none()
+            if old_plan is None:
+                raise HTTPException(404, detail={"code": "NOT_FOUND", "message": "Account not found."})
+            connection.execute(
+                text("UPDATE users SET plan = 'standard' WHERE id = CAST(:id AS uuid)"),
+                {"id": user.id},
+            )
+            if old_plan != "standard":
+                connection.execute(
+                    text("INSERT INTO plan_changes (user_id, from_plan, to_plan, reason) "
+                         "VALUES (CAST(:id AS uuid), CAST(:old AS plan_type), 'standard', 'demo_reset')"),
+                    {"id": user.id, "old": old_plan},
+                )
+            connection.execute(
+                text("INSERT INTO audit_logs (actor_id, action, target, meta) "
+                     "VALUES (CAST(:id AS uuid), 'plan_change', :target, '{\"reason\":\"demo_reset\"}'::jsonb)"),
+                {"id": user.id, "target": user.id},
+            )
+        return {"current_plan": "standard"}
+    except SQLAlchemyError as exc:
+        raise HTTPException(503, detail={"code": "DATABASE_UNAVAILABLE", "message": "The plan could not be reset."}) from exc

@@ -30,7 +30,7 @@ const TILE: Record<Tone, string> = {
 
 /** S6 — application file: checklist, document checks, vault (US-10, GET /checklist, SD-3). */
 export default async function FilePage() {
-  const [t, locale, c] = await Promise.all([getTranslations("file"), getLocale(), api.checklist("p-01")]);
+  const [t, locale, c] = await Promise.all([getTranslations("file"), getLocale(), api.checklist()]);
   const mismatch = c.items.flatMap((i) => i.issues).find((i) => i.code === "NAME_MISMATCH");
 
   return (

@@ -3,11 +3,12 @@ import base64
 import json
 import os
 import time
+from pathlib import Path
 
 from dotenv import load_dotenv
 from openai import OpenAI
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parents[1] / "api" / ".env")
 ai = OpenAI(base_url=os.environ.get("AI_GRID_BASE_URL", "https://app.ai-grid.io/v1"),
             api_key=os.environ["AI_GRID_API_KEY"])
 

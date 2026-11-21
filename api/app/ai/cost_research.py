@@ -1,5 +1,6 @@
 """AI-07 (rule R4): search -> LLM extracts offers -> CODE filters and computes the figures."""
 import os
+from urllib.parse import urlparse
 
 import httpx
 
@@ -50,7 +51,34 @@ def research_city(city: str, country: str, domains: list[str], previous: dict | 
     text = "\n\n".join(f"URL: {r['url']}\n{r['content'][:1500]}" for r in results)
     offers = LLMClient().complete_json("cost_research", os.environ["AI_MODEL_SMALL"], version, system,
                                        f"City: {city}, {country}\n\n{text}", Offers)
-    allowed = [o.model_dump() for o in offers.offers if any(d in o.url for d in domains)]
+    allowed = [
+        o.model_dump()
+        for o in offers.offers
+        if (host := (urlparse(o.url).hostname or "").lower().removeprefix("www."))
+        and any(host == domain or host.endswith("." + domain) for domain in domains)
+    ]
     figures = compute_figures(allowed, previous)
     figures["sources"] = sorted({o["url"] for o in allowed})[:5]
     return figures
+
+
+def research_city_costs(city: str, country: str, domains: list[str]) -> dict[str, list[dict]]:
+    """Return raw source-backed offers for the deterministic database worker."""
+    version, system = load_prompt("cost_research")
+    results = search(f"student housing and student health insurance prices in {city}, {country}", domains)
+    evidence = "\n\n".join(f"URL: {item['url']}\n{item['content'][:1500]}" for item in results)
+    parsed = LLMClient().complete_json(
+        "cost_research",
+        os.environ["AI_MODEL_SMALL"],
+        version,
+        system,
+        f"City: {city}, {country}\nTrusted domains: {domains}\n\n{evidence}",
+        Offers,
+    )
+    output = {"housing": [], "insurance": []}
+    for offer in parsed.offers:
+        value = offer.model_dump()
+        host = (urlparse(offer.url).hostname or "").lower().removeprefix("www.")
+        if any(host == domain or host.endswith("." + domain) for domain in domains):
+            output[offer.category].append(value)
+    return output

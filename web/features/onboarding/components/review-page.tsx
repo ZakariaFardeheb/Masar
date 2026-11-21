@@ -1,10 +1,11 @@
 import clsx from "clsx";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Icon } from "@/components/shared/icon";
 import { Badge, Progress, type Tone } from "@/components/shared/primitives";
 import { api } from "@/lib/api";
 import type { FieldStatus } from "@/lib/api-types";
 import { WizardCard } from "./wizard-card";
+import { redirect } from "@/i18n/routing";
 
 const TONE: Record<FieldStatus, Tone> = {
   extracted: "success",
@@ -14,8 +15,10 @@ const TONE: Record<FieldStatus, Tone> = {
 };
 
 /** S3 — review extracted fields with status and source excerpt (US-02 AC2, US-04). */
-export default async function ReviewPage() {
-  const [t, cv] = await Promise.all([getTranslations("onboarding.review"), api.cvUpload("a71f-0001")]);
+export default async function ReviewPage({ searchParams }: { searchParams: Promise<{ upload?: string }> }) {
+  const { upload } = await searchParams;
+  if (!upload) return redirect({ href: "/onboarding/upload", locale: await getLocale() });
+  const [t, cv] = await Promise.all([getTranslations("onboarding.review"), api.cvUpload(upload)]);
   // Rule R1: completeness = confirmed required fields ÷ 10 required fields.
   const confirmed = Math.round(cv.completeness / 10);
   return (

@@ -6,6 +6,8 @@ from typing import Any, Literal
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query
+from sqlalchemy import text
+from sqlalchemy.exc import SQLAlchemyError
 
 from app.auth import CurrentUser, get_current_user
 from app.db import DatabaseUnavailable
@@ -18,6 +20,32 @@ from app.services.costs import (
 )
 
 router = APIRouter(tags=["programmes"])
+
+
+@router.get("/programs/{program_id}")
+def programme_detail(
+    program_id: UUID,
+    user: CurrentUser = Depends(get_current_user),
+) -> dict[str, Any]:
+    from app.db import get_engine
+
+    try:
+        with get_engine().connect() as connection:
+            row = connection.execute(
+                text(
+                    "SELECT p.id, p.title, p.level, p.language, p.min_avg, p.required_lang_level, "
+                    "p.field_family, p.tuition_eur, p.application_fee_eur, p.deadline, p.verified_at, "
+                    "i.name AS institution, i.city, i.country_code FROM programs p "
+                    "JOIN institutions i ON i.id=p.institution_id "
+                    "WHERE p.id=CAST(:id AS uuid) AND p.status='published'"
+                ),
+                {"id": str(program_id)},
+            ).mappings().first()
+    except SQLAlchemyError as exc:
+        raise HTTPException(503, detail={"code": "DATABASE_UNAVAILABLE", "message": "Programme data is temporarily unavailable."}) from exc
+    if not row:
+        raise HTTPException(404, detail={"code": "NOT_FOUND", "message": "Programme not found."})
+    return dict(row)
 
 
 @router.get("/programs/{program_id}/cost")

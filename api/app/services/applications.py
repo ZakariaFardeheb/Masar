@@ -176,8 +176,9 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
             today = datetime.now(ALGIERS).date()
             rows = connection.execute(
                 text(
-                    "SELECT a.id AS application_id, a.program_id, a.muted, p.title AS program, "
-                    "p.deadline, p.level, i.country_code, i.city, p.tuition_eur, p.application_fee_eur "
+                    "SELECT a.id AS application_id, a.program_id, a.status::text AS status, a.muted, "
+                    "p.title AS program, p.deadline, p.level, i.name AS institution, "
+                    "i.country_code, i.city, p.tuition_eur, p.application_fee_eur "
                     "FROM applications a JOIN programs p ON p.id = a.program_id "
                     "JOIN institutions i ON i.id = p.institution_id "
                     "WHERE a.user_id = CAST(:id AS uuid) AND p.status = 'published' "
@@ -189,17 +190,23 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
             deadlines = [
                 {
                     "application_id": str(row["application_id"]),
+                    "program_id": str(row["program_id"]),
+                    "institution": row["institution"],
                     "program": row["program"],
                     "deadline": row["deadline"],
                     "days_left": (row["deadline"] - today).days if row["deadline"] else None,
                     "muted": row["muted"],
+                    "status": row["status"],
+                    "file_ready": 0,
                 }
                 for row in applications if row["deadline"] is not None
             ]
             requirement_count = 0
             accepted_count = 0
             next_missing: dict[str, Any] | None = None
+            app_readiness: dict[str, tuple[int, int]] = {}
             for app in applications:
+                app_required = app_accepted = 0
                 requirements = connection.execute(
                     text(
                         "SELECT r.doc_type, r.translation_needed FROM doc_requirements r "
@@ -211,6 +218,7 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
                 ).mappings().all()
                 for requirement in requirements:
                     requirement_count += 1
+                    app_required += 1
                     accepted = connection.execute(
                         text(
                             "SELECT 1 FROM documents d WHERE d.user_id = CAST(:user_id AS uuid) "
@@ -221,8 +229,13 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
                     ).first()
                     if accepted:
                         accepted_count += 1
+                        app_accepted += 1
                     elif next_missing is None:
                         next_missing = {"doc_type": requirement["doc_type"], "program_id": str(app["program_id"])}
+                app_readiness[str(app["application_id"])] = (app_accepted, app_required)
+            for deadline in deadlines:
+                accepted, required = app_readiness.get(deadline["application_id"], (0, 0))
+                deadline["file_ready"] = round(accepted / required * 100) if required else 0
             profile_score = int(profile.get("completeness", 0))
             readiness = profile_score if not requirement_count else round(profile_score * 0.6 + accepted_count / requirement_count * 40)
             if profile.get("missing"):
@@ -239,11 +252,12 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
                     "language": ("Ajoutez un niveau de langue", "أضف مستواك اللغوي"),
                     "profile": ("Complétez votre profil", "أكمل ملفك الشخصي"),
                 }
-                next_step = {"code": "COMPLETE_PROFILE", "label": labels.get(field, labels["profile"])[0 if lang == "fr" else 1], "link": "/profile"}
+                next_step = {"code": "COMPLETE_PROFILE", "label": labels.get(field, labels["profile"])[0 if lang == "fr" else 1], "detail": "Complétez les informations manquantes" if lang == "fr" else "أكمل المعلومات الناقصة", "link": "/profile"}
             elif not profile.get("confirmed", False):
                 next_step = {
                     "code": "CONFIRM_PROFILE",
                     "label": "Confirmez votre profil" if lang == "fr" else "أكد معلومات ملفك الشخصي",
+                    "detail": "Vérifiez les informations extraites de votre CV" if lang == "fr" else "تحقق من المعلومات المستخرجة من سيرتك الذاتية",
                     "link": "/profile",
                 }
             elif next_missing:
@@ -255,10 +269,11 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
                 next_step = {
                     "code": "UPLOAD_" + next_missing["doc_type"].upper(),
                     "label": doc_labels.get(next_missing["doc_type"], ("Ajoutez un document", "أضف وثيقة"))[0 if lang == "fr" else 1],
+                    "detail": "Préparez les pièces demandées pour votre candidature" if lang == "fr" else "جهّز الوثائق المطلوبة لطلبك",
                     "link": f"/file/{next_missing['program_id']}",
                 }
             elif not applications:
-                next_step = {"code": "FOLLOW_PROGRAMME", "label": "Choisissez une formation" if lang == "fr" else "اختر برنامجًا دراسيًا", "link": "/matches"}
+                next_step = {"code": "FOLLOW_PROGRAMME", "label": "Choisissez une formation" if lang == "fr" else "اختر برنامجًا دراسيًا", "detail": "Consultez les formations qui correspondent à votre profil" if lang == "fr" else "تصفح البرامج المناسبة لملفك", "link": "/matches"}
             else:
                 next_step = None
             agency_suggestion = _agency_suggestion(connection, user_id, applications)

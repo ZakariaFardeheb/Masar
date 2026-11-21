@@ -106,9 +106,8 @@ if sum(1 for a in AG for s in a["signals"] if s["ai_flag"]) < 3: err("agencies: 
 for p in PR:
     pr = p["profile"]
     if pr["bac_stream"] not in V["stream"] or pr["level"] not in V["slevel"] or pr["target_level"] not in V["plevel"]: err(f"profiles {p['key']}: bad codes")
-    for l in ("lang_fr", "lang_en", "lang_de"):
+    for l in ("lang_fr", "lang_en", "lang_de", "lang_tr"):
         if pr.get(l) and pr[l] not in CEFR: err(f"profiles {p['key']}: bad {l}")
-    if "lang_de" in pr: warn(f"profiles {p['key']}: lang_de is not a student_profiles column (§8) — needs migration 002")
 
 # ------------------------------------------------------------------ R3 cost + R2 matching (reference)
 def item(cc, city, cat, sc):

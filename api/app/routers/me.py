@@ -17,6 +17,7 @@ from app.services.profile import (
     create_or_update_account,
     delete_account,
     get_account,
+    update_account_language,
 )
 
 
@@ -30,7 +31,6 @@ class MeWriteRequest(BaseModel):
     date_of_birth: date
     wilaya: str = Field(min_length=1, max_length=100)
     commune: str = Field(min_length=1, max_length=120)
-    ui_language: Literal["fr", "ar"]
     consents: set[Literal["data_processing", "cv_ai"]]
 
     @model_validator(mode="after")
@@ -52,6 +52,11 @@ class MeResponse(BaseModel):
     ui_language: Literal["fr", "ar"]
     consents: list[str]
     completeness: int = Field(ge=0, le=100)
+
+
+class MeLanguageRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    ui_language: Literal["fr", "ar"]
 
 
 def _service_error(exc: DatabaseUnavailable) -> HTTPException:
@@ -83,7 +88,6 @@ def save_me(
             date_of_birth=payload.date_of_birth,
             wilaya=payload.wilaya,
             commune=payload.commune,
-            ui_language=payload.ui_language,
             consents=set(payload.consents),
         )
     except ProfileConflict as exc:
@@ -102,6 +106,23 @@ def save_me(
 @router.get("/me", response_model=MeResponse)
 def read_me(user: CurrentUser = Depends(get_current_user)) -> dict[str, Any]:
     try:
+        return get_account(user.id)
+    except ProfileNotFound as exc:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail={"code": "NOT_FOUND", "message": "Complete account setup first."},
+        ) from exc
+    except DatabaseUnavailable as exc:
+        raise _service_error(exc) from exc
+
+
+@router.put("/me/language", response_model=MeResponse)
+def update_me_language(
+    payload: MeLanguageRequest,
+    user: CurrentUser = Depends(get_current_user),
+) -> dict[str, Any]:
+    try:
+        update_account_language(user.id, payload.ui_language)
         return get_account(user.id)
     except ProfileNotFound as exc:
         raise HTTPException(

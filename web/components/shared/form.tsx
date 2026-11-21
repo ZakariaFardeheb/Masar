@@ -126,17 +126,21 @@ export function CheckRow({
   label,
   defaultChecked = false,
   trailing,
+  name,
+  value = "on",
   size = 22,
 }: {
   label: React.ReactNode;
   defaultChecked?: boolean;
   trailing?: React.ReactNode;
+  name?: string;
+  value?: string;
   size?: number;
 }) {
   const [on, setOn] = useState(defaultChecked);
   return (
     <label className="flex cursor-pointer items-center gap-3">
-      <input type="checkbox" className="sr-only" checked={on} onChange={() => setOn(!on)} />
+      <input type="checkbox" className="sr-only" checked={on} name={name} value={value} onChange={() => setOn(!on)} />
       <CheckMark checked={on} size={size} />
       <span className="flex-1 text-body-s text-ink-700">{label}</span>
       {trailing}

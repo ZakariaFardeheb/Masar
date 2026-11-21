@@ -16,6 +16,7 @@ from app.db import DatabaseUnavailable, get_engine
 
 
 PROFILE_DEFAULTS: dict[str, Any] = {
+    "certificates": [],
     "bac_year": None,
     "bac_stream": None,
     "bac_avg": None,
@@ -25,6 +26,8 @@ PROFILE_DEFAULTS: dict[str, Any] = {
     "yearly_avgs": [],
     "lang_fr": None,
     "lang_en": None,
+    "lang_de": None,
+    "lang_tr": None,
     "budget_dzd": None,
     "has_guarantor": None,
     "target_countries": [],
@@ -43,7 +46,6 @@ PROFILE_VALUE_FIELDS = tuple(
 UPDATE_FIELDS = frozenset(PROFILE_VALUE_FIELDS)
 LEVELS_REQUIRING_MAJOR = {"L1", "L2", "L3", "M1", "M2"}
 REQUIRED_FIELDS = (
-    "bac_year",
     "bac_stream",
     "bac_avg",
     "level",
@@ -121,7 +123,7 @@ def _missing_and_completeness(
     missing = [field for field in required if not _confirmed(field, profile, metadata)]
 
     has_confirmed_language = any(
-        _confirmed(field, profile, metadata) for field in ("lang_fr", "lang_en")
+        _confirmed(field, profile, metadata) for field in ("lang_fr", "lang_en", "lang_de", "lang_tr")
     )
     if not has_confirmed_language:
         missing.insert(5 if "major" in required else 4, "language")
@@ -165,7 +167,6 @@ def create_or_update_account(
     date_of_birth: date,
     wilaya: str,
     commune: str,
-    ui_language: str,
     consents: set[str],
 ) -> tuple[dict[str, Any], bool]:
     """Upsert verified user basics, default profile, and explicit consent records."""
@@ -179,11 +180,10 @@ def create_or_update_account(
 
             connection.execute(
                 text(
-                    "INSERT INTO users (id, full_name, email, date_of_birth, wilaya, commune, ui_language) "
-                    "VALUES (CAST(:user_id AS uuid), :full_name, :email, :date_of_birth, :wilaya, :commune, :ui_language) "
+                    "INSERT INTO users (id, full_name, email, date_of_birth, wilaya, commune) "
+                    "VALUES (CAST(:user_id AS uuid), :full_name, :email, :date_of_birth, :wilaya, :commune) "
                     "ON CONFLICT (id) DO UPDATE SET full_name = EXCLUDED.full_name, email = EXCLUDED.email, "
-                    "date_of_birth = EXCLUDED.date_of_birth, wilaya = EXCLUDED.wilaya, "
-                    "commune = EXCLUDED.commune, ui_language = EXCLUDED.ui_language"
+                    "date_of_birth = EXCLUDED.date_of_birth, wilaya = EXCLUDED.wilaya, commune = EXCLUDED.commune"
                 ),
                 {
                     "user_id": user_id,
@@ -192,7 +192,6 @@ def create_or_update_account(
                     "date_of_birth": date_of_birth,
                     "wilaya": wilaya,
                     "commune": commune,
-                    "ui_language": ui_language,
                 },
             )
             connection.execute(
@@ -249,6 +248,24 @@ def create_or_update_account(
     return {**result, "consents": consents_result, "completeness": bundle["completeness"]}, created
 
 
+def update_account_language(user_id: str, ui_language: str) -> None:
+    try:
+        with get_engine().begin() as connection:
+            result = connection.execute(
+                text(
+                    "UPDATE users SET ui_language = :ui_language "
+                    "WHERE id = CAST(:user_id AS uuid)"
+                ),
+                {"user_id": user_id, "ui_language": ui_language},
+            )
+            if result.rowcount != 1:
+                raise ProfileNotFound
+    except (ProfileNotFound, DatabaseUnavailable):
+        raise
+    except SQLAlchemyError as exc:
+        raise DatabaseUnavailable("Could not update the interface language") from exc
+
+
 def get_account(user_id: str) -> dict[str, Any]:
     try:
         with get_engine().connect() as connection:
@@ -303,7 +320,8 @@ def update_profile(user_id: str, updates: dict[str, Any]) -> dict[str, Any]:
         raise ValueError("No valid profile fields were provided")
 
     values = dict(updates)
-    query_fields = [f"{field} = :{field}" for field in values if field != "yearly_avgs"]
+    certificates = values.pop("certificates", None)
+    query_fields = [f"{field} = :{field}" for field in values if field not in {"yearly_avgs", "certificates"}]
     if "yearly_avgs" in values:
         query_fields.append("yearly_avgs = CAST(:yearly_avgs AS jsonb)")
         values["yearly_avgs"] = json.dumps(values["yearly_avgs"])
@@ -334,6 +352,8 @@ def update_profile(user_id: str, updates: dict[str, Any]) -> dict[str, Any]:
             )
 
             for field, value in updates.items():
+                if field == "certificates":
+                    value = certificates
                 status = "confirmed" if _is_confirmable(value) else "missing"
                 connection.execute(
                     text(
@@ -415,29 +435,13 @@ def get_next_question(user_id: str, language: str) -> dict[str, Any]:
     questions = _questions(language)
     candidates: list[str] = []
 
-    for field in ("bac_year", "bac_stream", "bac_avg", "level"):
+    for field in ("bac_stream", "bac_avg", "level"):
         if not _confirmed(field, profile, metadata):
             candidates.append(field)
     if profile.get("level") in LEVELS_REQUIRING_MAJOR and not _confirmed("major", profile, metadata):
         candidates.append("major")
 
-    language_is_confirmed = any(
-        _confirmed(field, profile, metadata) for field in ("lang_fr", "lang_en")
-    )
-    if not language_is_confirmed:
-        known_languages = [
-            field for field in ("lang_fr", "lang_en") if _has_value(field, profile.get(field))
-        ]
-        candidates.append(known_languages[0] if known_languages else "language")
-
-    for field in (
-        "budget_dzd",
-        "has_guarantor",
-        "target_countries",
-        "target_fields",
-        "study_languages",
-        "target_level",
-    ):
+    for field in ("budget_dzd",):
         if not _confirmed(field, profile, metadata):
             candidates.append(field)
 
@@ -467,12 +471,16 @@ def _questions(language: str) -> dict[str, dict[str, Any]]:
                 "question": "ما مستواك في الفرنسية أو الإنجليزية؟",
                 "type": "language_level",
                 "options": [
-                    {"field": "lang_fr", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]},
-                    {"field": "lang_en", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+                    *[
+                        {"field": field, "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]}
+                        for field in ("lang_fr", "lang_en", "lang_de", "lang_tr")
+                    ],
                 ],
             },
             "lang_fr": {"question": "ما مستواك في الفرنسية؟", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
             "lang_en": {"question": "ما مستواك في الإنجليزية؟", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+            "lang_de": {"question": "ما مستواك في الألمانية؟", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+            "lang_tr": {"question": "ما مستواك في التركية؟", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
             "budget_dzd": {"question": "ما الميزانية السنوية التي يمكن لعائلتك تخصيصها للدراسة بالدينار؟", "type": "number"},
             "has_guarantor": {"question": "هل لديك كفيل مالي؟", "type": "boolean", "options": [True, False]},
             "target_countries": {"question": "ما البلدان التي تفضل الدراسة فيها؟", "type": "multiselect", "options": ["FR", "DE", "TR"]},
@@ -490,12 +498,16 @@ def _questions(language: str) -> dict[str, dict[str, Any]]:
             "question": "Quel est votre niveau en français ou en anglais ?",
             "type": "language_level",
             "options": [
-                {"field": "lang_fr", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]},
-                {"field": "lang_en", "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+                *[
+                    {"field": field, "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]}
+                    for field in ("lang_fr", "lang_en", "lang_de", "lang_tr")
+                ],
             ],
         },
         "lang_fr": {"question": "Quel est votre niveau de français ?", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
         "lang_en": {"question": "Quel est votre niveau d’anglais ?", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+        "lang_de": {"question": "Quel est votre niveau d’allemand ?", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
+        "lang_tr": {"question": "Quel est votre niveau de turc ?", "type": "select", "options": ["A1", "A2", "B1", "B2", "C1", "C2"]},
         "budget_dzd": {"question": "Quel budget annuel votre famille peut-elle consacrer à vos études (en dinars) ?", "type": "number"},
         "has_guarantor": {"question": "Avez-vous un garant financier ?", "type": "boolean", "options": [True, False]},
         "target_countries": {"question": "Dans quels pays souhaitez-vous étudier ?", "type": "multiselect", "options": ["FR", "DE", "TR"]},

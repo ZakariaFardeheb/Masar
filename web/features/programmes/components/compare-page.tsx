@@ -12,7 +12,7 @@ export default async function ComparePage() {
   const [t, locale, data] = await Promise.all([
     getTranslations("compare"),
     getLocale(),
-    api.compare(["p-01", "p-02", "p-04"]),
+    api.compare([]),
   ]);
   const rows = [
     "score",

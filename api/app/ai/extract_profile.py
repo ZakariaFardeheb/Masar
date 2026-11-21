@@ -6,7 +6,7 @@ from app.ai.client import LLMClient, load_prompt
 from app.ai.files import file_to_images, file_to_text
 from app.ai.schemas import ProfileExtraction
 
-REQUIRED = ["bac_year", "bac_stream", "bac_avg", "level", "major", "lang_fr", "lang_en",
+REQUIRED = ["bac_year", "bac_stream", "bac_avg", "level", "major", "lang_fr", "lang_en", "lang_de", "lang_tr",
             "budget_dzd", "target_countries", "target_level"]
 
 
@@ -51,7 +51,9 @@ def to_api_shape(r: ProfileExtraction) -> dict:
                        "confidence": f.confidence if value is not None else 0, "excerpt": f.excerpt})
     # language certificates -> lang_fr / lang_en
     for lang, keys in {"lang_fr": ("DELF", "DALF", "TCF", "TEF"),
-                       "lang_en": ("IELTS", "TOEFL", "CAMBRIDGE", "DUOLINGO")}.items():
+                       "lang_en": ("IELTS", "TOEFL", "CAMBRIDGE", "DUOLINGO"),
+                       "lang_de": ("GOETHE", "TESTDAF", "DSH"),
+                       "lang_tr": ("TOMER", "TÖMER")}.items():
         cert = next((c for c in r.language_certificates if c.name.upper().startswith(keys)), None)
         fields.append({"field": lang, "value": cert.level if cert else None,
                        "status": "to_confirm" if cert else "missing",

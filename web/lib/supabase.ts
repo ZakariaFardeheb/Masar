@@ -2,7 +2,7 @@
 
 import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 
-/** Supabase is used only for sign-in (email OTP, plan §7.3). All data goes through the FastAPI API. */
+/** Supabase is used for password authentication. All application data goes through FastAPI. */
 let client: SupabaseClient | null | undefined;
 
 export function getSupabase(): SupabaseClient | null {
@@ -13,19 +13,44 @@ export function getSupabase(): SupabaseClient | null {
   return client;
 }
 
-/** Sends the 6-digit code. Without Supabase env vars (mock mode) it resolves immediately. */
-export async function sendEmailOtp(email: string) {
+export async function signUpWithPassword(email: string, password: string) {
   const sb = getSupabase();
-  if (!sb) return { mock: true as const };
-  const { error } = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
+  if (!sb) {
+    if (process.env.NEXT_PUBLIC_USE_MOCKS === "true") return { mock: true as const, confirmationRequired: false, session: null };
+    throw new Error("Supabase sign-in is not configured");
+  }
+  const { data, error } = await sb.auth.signUp({ email, password });
   if (error) throw error;
-  return { mock: false as const };
+  return {
+    mock: false as const,
+    confirmationRequired: !data.session,
+    session: data.session
+      ? {
+          accessToken: data.session.access_token,
+          refreshToken: data.session.refresh_token,
+          expiresIn: data.session.expires_in ?? 3600,
+        }
+      : null,
+  };
 }
 
-export async function verifyEmailOtp(email: string, token: string) {
+export async function signInWithPassword(email: string, password: string) {
   const sb = getSupabase();
-  if (!sb) return { mock: true as const, accessToken: null };
-  const { data, error } = await sb.auth.verifyOtp({ email, token, type: "email" });
+  if (!sb) {
+    if (process.env.NEXT_PUBLIC_USE_MOCKS === "true") return { mock: true as const, confirmationRequired: false, session: null };
+    throw new Error("Supabase sign-in is not configured");
+  }
+  const { data, error } = await sb.auth.signInWithPassword({ email, password });
   if (error) throw error;
-  return { mock: false as const, accessToken: data.session?.access_token ?? null };
+  return {
+    mock: false as const,
+    confirmationRequired: false,
+    session: data.session
+      ? {
+          accessToken: data.session.access_token,
+          refreshToken: data.session.refresh_token,
+          expiresIn: data.session.expires_in ?? 3600,
+        }
+      : null,
+  };
 }

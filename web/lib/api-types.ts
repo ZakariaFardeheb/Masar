@@ -62,6 +62,8 @@ export interface Profile {
   level: string;
   lang_fr: string;
   lang_en: string;
+  lang_de?: string;
+  lang_tr?: string;
   budget_dzd: number;
   has_guarantor: boolean;
   target_countries: string[];
@@ -93,6 +95,7 @@ export interface MatchItem {
   chance: Chance;
   cost_year_dzd: number;
   reasons: { plus: string[]; minus: string[] };
+  components?: Record<string, number>;
 }
 
 export interface Matches {

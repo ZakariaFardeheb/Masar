@@ -34,7 +34,7 @@ export async function PageHeader({
               {t("searchProgrammes")}
             </Link>
             <span className="hidden lg:inline-flex">
-              <LanguageSwitcher />
+              <LanguageSwitcher persist />
             </span>
             <Link
               href="/dashboard"

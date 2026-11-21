@@ -44,7 +44,7 @@ export default async function LocaleLayout({ children, params }: { children?: Re
       data-script={isAr ? "arabic" : "latin"}
       className={`${montserrat.variable} ${inter.variable} ${cairo.variable} ${notoArabic.variable}`}
     >
-      <body className="min-h-screen">
+      <body className="min-h-screen" suppressHydrationWarning>
         <NextIntlClientProvider locale={locale} messages={messages}>
           <Providers>{children}</Providers>
         </NextIntlClientProvider>

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+import re
 from typing import Any, Iterable
 from uuid import UUID
 
@@ -180,6 +181,7 @@ def build_cost_response(
                 "amount_dzd": round_dzd(amount_eur * rate),
                 "origin": "admin",
                 "sources": [program["source_url"]] if program.get("source_url") else [],
+                "source_label": program.get("source_url") or "Catalogue officiel",
             }
         )
 
@@ -205,6 +207,7 @@ def build_cost_response(
             "amount_dzd": round_dzd(annual_eur * rate),
             "origin": row["origin"],
             "sources": sources,
+            "source_label": sources[0] if sources else ("Estimation IA" if row["origin"] == "ai" else "Catalogue de coûts"),
             "sample_size": row["sample_size"],
             "refreshed_at": refreshed_at,
         }
@@ -233,8 +236,16 @@ def build_cost_response(
             Decimal(1) + _decimal(agency_margin)
         )
 
+    proof_rule = str(program.get("financial_proof_rule") or "")
+    proof_match = re.search(r"(\d+(?:[.,]\d+)?)\s*€?\s*(?:/|par)\s*mois", proof_rule, flags=re.IGNORECASE)
     return {
         "program_id": str(program["id"]),
+        "title": program.get("title"),
+        "institution": program.get("institution"),
+        "city": program.get("city"),
+        "country": str(program.get("country_code", "")).strip(),
+        "deadline": program.get("deadline"),
+        "verified_at": program.get("verified_at"),
         "scenario": scenario,
         "fx": {
             "rate_dzd": rate,
@@ -251,6 +262,11 @@ def build_cost_response(
         "suggestions": [],
         "agency_suggestion": agency_suggestion,
         "needs_verification": sorted(needs_verification),
+        "proof_of_funds": {
+            "amount_eur_month": float(proof_match.group(1).replace(",", ".")) if proof_match else 0,
+            "source": program.get("financial_proof_source") or "Règle officielle de visa",
+            "checked": program.get("proof_checked") or "",
+        },
     }
 
 
@@ -269,7 +285,9 @@ def get_program_cost(
                 text(
                     "SELECT p.id, p.title, p.level, p.language, p.min_avg, p.required_lang_level, "
                     "p.eligible_streams, p.field_family, p.tuition_eur, p.application_fee_eur, "
-                    "p.deadline, p.source_url, i.city, i.country_code, c.name AS country_name "
+                    "p.deadline, p.source_url, p.verified_at, i.name AS institution, i.city, "
+                    "i.country_code, c.name AS country_name, c.financial_proof_rule, "
+                    "c.source_url AS financial_proof_source, c.updated_at AS proof_checked "
                     "FROM programs p JOIN institutions i ON i.id = p.institution_id "
                     "JOIN countries c ON c.code = i.country_code "
                     "WHERE p.id = CAST(:program_id AS uuid) AND p.status = 'published'"

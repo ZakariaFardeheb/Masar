@@ -1,11 +1,13 @@
 """AI-06: weekly offers file -> draft programme rows (the admin reviews and publishes)."""
-import io
+import csv
 import os
 import re
 import unicodedata
+from datetime import date, datetime
+from io import BytesIO, StringIO
 
-import pandas as pd
 import pymupdf
+from openpyxl import load_workbook
 
 from app.ai.client import LLMClient, load_prompt
 from app.ai.schemas import ProgramRows
@@ -44,15 +46,25 @@ def map_headers(columns) -> dict:
 
 
 def rows_from_xlsx(data: bytes, filename: str) -> list[dict]:
-    df = pd.read_csv(io.BytesIO(data)) if filename.lower().endswith(".csv") else pd.read_excel(io.BytesIO(data))
-    mapping = map_headers(df.columns)
-    df = df.rename(columns=mapping)[list(mapping.values())]
-    rows = []
-    for i, r in df.iterrows():
-        row = {k: (None if pd.isna(v) else v) for k, v in r.to_dict().items()}
-        row["source_ref"] = f"row {i + 2}"  # +2 = header line + Excel starts at 1
-        rows.append(normalize_row(row))
-    return rows
+    if filename.lower().endswith(".csv"):
+        text = data.decode("utf-8-sig")
+        dialect = csv.Sniffer().sniff(text[:4096], delimiters=",;\t") if text.strip() else csv.excel
+        table = list(csv.DictReader(StringIO(text), dialect=dialect))
+        headers = list(table[0]) if table else []
+        raw_rows = [(index + 2, row) for index, row in enumerate(table)]
+    else:
+        sheet = load_workbook(BytesIO(data), read_only=True, data_only=True).active
+        records = list(sheet.iter_rows(values_only=True))
+        headers = [str(value or "") for value in records[0]] if records else []
+        raw_rows = [
+            (index + 2, {headers[col]: value for col, value in enumerate(record) if col < len(headers) and headers[col]})
+            for index, record in enumerate(records[1:])
+        ]
+    mapping = map_headers(headers)
+    return [
+        normalize_row({mapping[key]: value for key, value in row.items() if key in mapping} | {"source_ref": f"row {index}"})
+        for index, row in raw_rows
+    ]
 
 
 def rows_from_pdf(data: bytes, user_id=None) -> list[dict]:
@@ -79,7 +91,22 @@ def normalize_row(row: dict) -> dict:
             row[k] = float(m.group().replace(",", ".")) if m else None
     if row.get("deadline") is not None:
         try:
-            row["deadline"] = pd.to_datetime(row["deadline"], dayfirst=True).date().isoformat()
+            raw = row["deadline"]
+            if isinstance(raw, datetime):
+                parsed = raw.date()
+            elif isinstance(raw, date):
+                parsed = raw
+            else:
+                parsed = None
+                for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y"):
+                    try:
+                        parsed = datetime.strptime(str(raw).strip()[:10], fmt).date()
+                        break
+                    except ValueError:
+                        continue
+                if parsed is None:
+                    raise ValueError("unsupported date")
+            row["deadline"] = parsed.isoformat()
         except (ValueError, TypeError):
             row["deadline"] = None
     row["problems"] = [f for f in ("title", "institution", "country", "level", "deadline") if not row.get(f)]
@@ -105,3 +132,18 @@ def extract_import(data: bytes, filename: str, existing: list[dict], user_id=Non
     else:
         raise ValueError("Use XLSX, CSV or PDF")
     return match_existing(rows, existing)
+
+
+def extract_program_rows(text: str, source_type: str, user_id=None) -> list[dict]:
+    """Extract rows from text already read from a PDF or DOCX file."""
+    version, system = load_prompt("import_rows")
+    result = LLMClient().complete_json(
+        "import_rows", os.environ["AI_MODEL_TEXT"], version, system,
+        f"Source type: {source_type}\n\n{text}", ProgramRows, user_id=user_id,
+    )
+    rows = []
+    for index, model in enumerate(result.rows, start=1):
+        row = model.model_dump(exclude_none=True)
+        row["source_ref"] = f"{source_type} row {index}"
+        rows.append(normalize_row(row))
+    return rows

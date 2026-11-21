@@ -9,13 +9,15 @@
 """
 import json
 import sys
+import csv
 from datetime import date
 from pathlib import Path
 
 from dotenv import load_dotenv
 
-sys.path.insert(0, "api")
-load_dotenv()
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "api"))
+load_dotenv(ROOT / "api" / ".env")
 
 cmd, args = sys.argv[1], sys.argv[2:]
 show = lambda x: print(json.dumps(x, indent=2, ensure_ascii=False, default=str))
@@ -42,7 +44,8 @@ elif cmd == "import":
     p = Path(args[0]); show(extract_import(p.read_bytes(), p.name, existing=[]))
 elif cmd == "cost":
     from app.ai.cost_research import research_city
-    domains = [l.strip() for l in open("data/trusted_domains.txt") if l.strip()]
+    with (ROOT / "data" / "trusted_sources.csv").open(encoding="utf-8", newline="") as source_file:
+        domains = list(dict.fromkeys(row["domain"].strip() for row in csv.DictReader(source_file) if row.get("domain")))
     show(research_city(args[0], args[1], domains, previous=None))
 elif cmd == "ad":
     from app.ai.ad_scan import scan_ad

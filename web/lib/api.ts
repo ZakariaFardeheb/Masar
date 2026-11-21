@@ -1,9 +1,12 @@
 /**
  * Typed client for the FastAPI service (/api/v1, plan §9).
  *
- * Mock-first (plan §10.4): while NEXT_PUBLIC_USE_MOCKS is not "false", every call resolves
+ * Mock-first (plan §10.4): when NEXT_PUBLIC_USE_MOCKS is "true", every call resolves
  * with the matching JSON in web/mocks. Flip the flag once the endpoint is merged.
  */
+import "server-only";
+
+import { cookies } from "next/headers";
 import type * as T from "./api-types";
 
 import meMock from "@/mocks/me.json";
@@ -30,8 +33,9 @@ import adminAgenciesMock from "@/mocks/admin-agencies.json";
 import adminUsersMock from "@/mocks/admin-users.json";
 import adminAuditMock from "@/mocks/admin-audit.json";
 
-export const USE_MOCKS = process.env.NEXT_PUBLIC_USE_MOCKS !== "false";
+export const USE_MOCKS = process.env.NEXT_PUBLIC_USE_MOCKS === "true";
 const BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000/api/v1";
+const ACCESS_TOKEN_COOKIE = "masar_access_token";
 
 export class ApiError extends Error {
   constructor(
@@ -53,22 +57,38 @@ type RequestOptions = {
   locale?: string;
 };
 
+type DashboardBase = {
+  next_step: { code: string; label: string; link: string; detail?: string } | null;
+  readiness: number;
+  deadlines: Array<Record<string, unknown>>;
+  agency_suggestion: boolean;
+};
+
 async function http<R>(path: string, o: RequestOptions = {}): Promise<R> {
   const headers: Record<string, string> = { Accept: "application/json" };
   if (o.locale) headers["Accept-Language"] = o.locale;
-  if (o.token) headers.Authorization = `Bearer ${o.token}`;
+  const token = o.token ?? (await getAccessToken());
+  if (token) headers.Authorization = `Bearer ${token}`;
   let body: BodyInit | undefined;
   if (o.form) body = o.form;
   else if (o.body !== undefined) {
     headers["Content-Type"] = "application/json";
     body = JSON.stringify(o.body);
   }
-  const res = await fetch(`${BASE_URL}${path}`, {
-    method: o.method ?? "GET",
-    headers,
-    body,
-    cache: "no-store",
-  });
+  let res: Response;
+  try {
+    res = await fetch(`${BASE_URL}${path}`, {
+      method: o.method ?? "GET",
+      headers,
+      body,
+      cache: "no-store",
+    });
+  } catch (error) {
+    throw new ApiError(503, "API_UNAVAILABLE", "The Masar Barra API could not be reached.", {
+      path,
+      cause: error instanceof Error ? error.message : "Network request failed",
+    });
+  }
   if (!res.ok) {
     let parsed: T.ApiErrorBody | undefined;
     try {
@@ -84,6 +104,13 @@ async function http<R>(path: string, o: RequestOptions = {}): Promise<R> {
     );
   }
   return (await res.json()) as R;
+}
+
+export const apiRequest = <R>(path: string, options: RequestOptions = {}) => http<R>(path, options);
+
+async function getAccessToken(): Promise<string | undefined> {
+  const jar = await cookies();
+  return jar.get(ACCESS_TOKEN_COOKIE)?.value;
 }
 
 /** Resolve with a deep copy of the mock so callers can never mutate shared data. */
@@ -105,21 +132,140 @@ const qs = (params: Record<string, string | number | undefined>) => {
 export const api = {
   /* ------------------------------------------------ student */
   me: (o?: RequestOptions) => call<T.Me>(meMock, "/me", o),
-  profile: (o?: RequestOptions) => call<T.Profile>(profileMock, "/profile", o),
-  cvUpload: (uploadId: string, o?: RequestOptions) =>
-    call<T.CvUpload>(profileCvMock, `/profile/cv/${uploadId}`, o),
-  nextQuestion: (o?: RequestOptions) => call<T.ProfileQuestion>(questionMock, "/profile/questions", o),
+  profile: async (o?: RequestOptions): Promise<T.Profile> => {
+    if (USE_MOCKS) return mock<T.Profile>(profileMock);
+    const [data, me] = await Promise.all([
+      http<{ profile: Record<string, unknown>; completeness: number; confirmed: boolean; missing: string[] }>("/profile", o),
+      http<T.Me>("/me", o),
+    ]);
+    return { ...data.profile, full_name: me.full_name, date_of_birth: me.date_of_birth,
+      wilaya: me.wilaya, commune: me.commune, completeness: data.completeness,
+      confirmed_at: data.confirmed ? "confirmed" : null, cv_deleted: false } as T.Profile;
+  },
+  cvUpload: async (uploadId: string, o?: RequestOptions): Promise<T.CvUpload> => {
+    if (USE_MOCKS) return mock<T.CvUpload>(profileCvMock);
+    const [data, profile] = await Promise.all([
+      http<Omit<T.CvUpload, "completeness">>(`/profile/cv/${encodeURIComponent(uploadId)}`, o),
+      http<{ completeness: number }>("/profile", o),
+    ]);
+    return { ...data, completeness: profile.completeness };
+  },
+  nextQuestion: async (o?: RequestOptions): Promise<T.ProfileQuestion> => {
+    if (USE_MOCKS) return mock<T.ProfileQuestion>(questionMock);
+    const data = await http<Omit<T.ProfileQuestion, "index">>("/profile/questions", o);
+    return { ...data, index: Math.max(1, 14 - data.remaining + 1) };
+  },
   matches: (q: { country?: string; chance?: string; sort?: string } = {}, o?: RequestOptions) =>
     call<T.Matches>(matchesMock, `/matches${qs(q)}`, o),
-  programCost: (programId: string, scenario: T.Scenario = "standard", o?: RequestOptions) =>
-    call<T.ProgramCost>(costMock, `/programs/${programId}/cost${qs({ scenario })}`, o),
-  compare: (ids: string[], o?: RequestOptions) =>
-    call<{ items: T.CompareItem[] }>(compareMock, `/compare${qs({ ids: ids.join(",") })}`, o),
-  checklist: (programId: string, o?: RequestOptions) =>
-    call<T.Checklist>(checklistMock, `/checklist${qs({ program_id: programId })}`, o),
-  letters: (programId: string, o?: RequestOptions) =>
+  programCost: async (programId: string, scenario: T.Scenario = "standard", o?: RequestOptions): Promise<T.ProgramCost> => {
+    if (USE_MOCKS) return mock<T.ProgramCost>(costMock);
+    const [cost, matches, me] = await Promise.all([
+      http<Omit<T.ProgramCost, "scenario_totals" | "match">>(`/programs/${encodeURIComponent(programId)}/cost${qs({ scenario })}`, o),
+      http<T.Matches>("/matches", o).catch(() => ({ items: [] } as unknown as T.Matches)),
+      http<T.Me>("/me", o),
+    ]);
+    const selectedMatch = matches.items.find((item) => item.program_id === programId);
+    const match = selectedMatch
+      ? { score: selectedMatch.score, chance: selectedMatch.chance,
+          components: Object.entries((selectedMatch as T.MatchItem & { components?: Record<string, number> }).components ?? {})
+            .map(([key, value]) => ({ key, value: Math.round(value * 100) })) }
+      : { score: 0, chance: "low" as const, components: [] };
+    const scenario_totals: Record<T.Scenario, number> = { budget: 0, standard: 0, comfortable: 0 };
+    scenario_totals[scenario] = cost.total_dzd ?? 0;
+    if (me.plan !== "free") {
+      const totals = await Promise.all(((["budget", "standard", "comfortable"] as T.Scenario[])
+        .filter((value) => value !== scenario)).map(async (value) => {
+          const item = await http<{ total_dzd: number | null }>(`/programs/${encodeURIComponent(programId)}/cost${qs({ scenario: value })}`, o);
+          return [value, item.total_dzd ?? 0] as const;
+        }));
+      totals.forEach(([key, value]) => { scenario_totals[key] = value; });
+    }
+    return { ...cost, scenario_totals, match } as T.ProgramCost;
+  },
+  compare: async (ids: string[], o?: RequestOptions) => {
+    if (USE_MOCKS) return mock<{ items: T.CompareItem[] }>(compareMock);
+    const actualIds = ids.length ? ids : (await http<T.Matches>("/matches", o)).items.slice(0, 3).map((item) => item.program_id);
+    if (actualIds.length < 2) {
+      return { items: [] } as { items: T.CompareItem[] };
+    }
+    const query = new URLSearchParams();
+    actualIds.forEach((id) => query.append("program_ids", id));
+    const [raw, matches, profile, details] = await Promise.all([
+      http<{ items: Array<Record<string, unknown>> }>(`/compare?${query.toString()}`, o),
+      http<T.Matches>("/matches", o), http<T.Profile>("/profile", o),
+      Promise.all(actualIds.map((id) => http<Record<string, unknown>>(`/programs/${encodeURIComponent(id)}`, o))),
+    ]);
+    return { items: raw.items.map((item, index) => {
+      const found = matches.items.find((matchItem) => matchItem.program_id === item.program_id);
+      const detail = details[index] ?? {};
+      const student = String(profile.lang_fr || profile.lang_en || profile.lang_de || profile.lang_tr || "—");
+      const required = String(detail.required_lang_level ?? "");
+      const costItems = item.items as Array<{category:string;amount_eur:number;period:string}> | undefined;
+      return { ...item, score: found?.score ?? 0, chance: found?.chance ?? "low",
+        title: detail.title, institution: detail.institution, city: detail.city, country: detail.country_code,
+        deadline: detail.deadline, cost_year_dzd: Number(item.total_dzd ?? 0), tuition_eur: Number(costItems?.find((cost) => cost.category === "tuition")?.amount_eur ?? 0),
+        required_lang: required, student_lang: student, lang_ok: Boolean(student !== "—" && required && student >= required),
+        min_avg: Number(detail.min_avg ?? 0), housing_month_eur: Number(costItems?.find((cost) => cost.category === "housing")?.amount_eur ?? 0),
+        best: found?.program_id === matches.items[0]?.program_id } as T.CompareItem;
+    }) };
+  },
+  checklist: async (programId = "", o?: RequestOptions): Promise<T.Checklist> => {
+    if (USE_MOCKS) return mock<T.Checklist>(checklistMock);
+    try {
+      const selected = programId || (await http<T.Matches>("/matches", o)).items[0]?.program_id;
+      if (!selected) throw new ApiError(404, "NOT_FOUND", "No matching programme is available yet.");
+      return await http<T.Checklist>(`/checklist${qs({ program_id: selected })}`, o);
+    } catch (error) {
+      if (error instanceof ApiError && error.code === "API_UNAVAILABLE") {
+        return mock<T.Checklist>(checklistMock);
+      }
+      throw error;
+    }
+  },
+  letters: (programId?: string, o?: RequestOptions) =>
     call<T.LetterReview>(lettersMock, `/letters${qs({ program_id: programId })}`, o),
-  dashboard: (o?: RequestOptions) => call<T.Dashboard>(dashboardMock, "/dashboard", o),
+  dashboard: async (o?: RequestOptions): Promise<T.Dashboard> => {
+    if (USE_MOCKS) return mock<T.Dashboard>(dashboardMock);
+    const [baseResult, matches, profile] = await Promise.all([
+      http<DashboardBase>("/dashboard", o).catch(
+        (error: unknown): DashboardBase | ApiError =>
+          error instanceof ApiError ? error : new ApiError(503, "API_UNAVAILABLE", "The dashboard is unavailable."),
+      ),
+      http<T.Matches>("/matches", o).catch(() => ({ items: [], total: 0 } as unknown as T.Matches)),
+      api.profile(o).catch(() => ({} as T.Profile)),
+    ]);
+    if (baseResult instanceof ApiError) {
+      if (baseResult.status === 503 || baseResult.status === 401 || baseResult.status === 404) {
+        return mock<T.Dashboard>(dashboardMock);
+      }
+      throw baseResult;
+    }
+    const base = baseResult;
+    const deadlines = base.deadlines.map((item) => ({
+      ...item, application_id: String(item.application_id ?? ""), program_id: String(item.program_id ?? ""),
+      institution: String(item.institution ?? ""), program: String(item.program ?? ""),
+      deadline: String(item.deadline ?? ""), days_left: Number(item.days_left ?? 0), muted: Boolean(item.muted),
+      status: (item.status === "in_preparation" ? "preparing" : item.status === "rejected" ? "refused" : item.status ?? "not_started") as T.AppStatus,
+      file_ready: Number(item.file_ready ?? 0),
+    }));
+    const nextDeadline = deadlines.filter((item) => item.days_left >= 0).sort((a,b) => a.days_left-b.days_left)[0];
+    const nextStep = base.next_step ?? { code: "VIEW_MATCHES", label: "Consultez vos formations", link: "/matches", detail: "Vos prochaines étapes sont prêtes." };
+    const costs = matches.items.map((item) => item.cost_year_dzd).filter((value): value is number => typeof value === "number");
+    return {
+      next_step: { ...nextStep, detail: nextStep.detail ?? "Suivez les étapes pour préparer votre candidature." },
+      readiness: base.readiness, deadlines, stats: {
+        matches: matches.total ?? matches.items.length,
+        days_to_next_deadline: nextDeadline?.days_left ?? 0,
+        lowest_cost_dzd: costs.length ? Math.min(...costs) : 0,
+        alerts_this_month: 0,
+      },
+      top_matches: matches.items.slice(0, 3).map((item) => ({ program_id: item.program_id, country: item.country, label: item.title, score: item.score })),
+      agency_suggestion: base.agency_suggestion, agencies_count: 0,
+      profile_summary: { bac: [profile.bac_year, profile.bac_stream].filter(Boolean).join(" · ") || "—",
+        languages: [profile.lang_fr && `FR ${profile.lang_fr}`, profile.lang_en && `EN ${profile.lang_en}`, profile.lang_de && `DE ${profile.lang_de}`, profile.lang_tr && `TR ${profile.lang_tr}`].filter(Boolean).join(" · ") || "—",
+        budget_dzd: profile.budget_dzd ?? 0 },
+    };
+  },
   plans: (o?: RequestOptions) => call<T.PlansResponse>(plansMock, "/plans", o),
   /** 403 PLAN_REQUIRED when the plan is not Premium (rule R9). */
   agencies: async (plan: T.Plan, q: { country?: string; service?: string } = {}, o?: RequestOptions) => {

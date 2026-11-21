@@ -38,7 +38,7 @@ class YearlyAverage(BaseModel):
 class ProfileUpdateRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
-    bac_year: int | None = Field(default=None, ge=1950, le=2100)
+    bac_year: int | None = Field(default=None, ge=0, le=2027)
     bac_stream: str | None = Field(default=None, max_length=120)
     bac_avg: float | None = Field(default=None, ge=0, le=20)
     level: StudyLevel | None = None
@@ -47,12 +47,15 @@ class ProfileUpdateRequest(BaseModel):
     yearly_avgs: list[YearlyAverage] | None = None
     lang_fr: CEFR | None = None
     lang_en: CEFR | None = None
+    lang_de: CEFR | None = None
+    lang_tr: CEFR | None = None
     budget_dzd: int | None = Field(default=None, ge=0)
     has_guarantor: bool | None = None
     target_countries: list[str] | None = None
     target_fields: list[str] | None = None
     study_languages: list[StudyLanguage] | None = None
     target_level: TargetLevel | None = None
+    certificates: list[str] | None = None
 
     @field_validator("bac_stream", "major", "institution", mode="before")
     @classmethod
@@ -67,10 +70,28 @@ class ProfileUpdateRequest(BaseModel):
     def normalize_country_codes(cls, value: list[str] | None) -> list[str] | None:
         if value is None:
             return None
-        codes = [code.strip().upper() for code in value]
-        if any(len(code) != 2 or not code.isascii() or not code.isalpha() for code in codes):
-            raise ValueError("Country values must be two-letter ISO codes")
-        return list(dict.fromkeys(codes))
+        aliases = {
+            "FRANCE": "FR", "FRENCH": "FR",
+            "ALLEMAGNE": "DE", "GERMANY": "DE",
+            "TURQUIE": "TR", "TURKEY": "TR", "TÜRKIYE": "TR",
+            "CANADA": "CA", "UNITED STATES": "US", "USA": "US", "ÉTATS-UNIS": "US",
+            "UNITED KINGDOM": "GB", "UK": "GB", "ROYAUME-UNI": "GB",
+            "SPAIN": "ES", "ESPagne": "ES", "ESPAGNE": "ES",
+            "ITALY": "IT", "ITALIE": "IT",
+            "PORTUGAL": "PT",
+            "BELGIQUE": "BE", "BELGIUM": "BE",
+            "SUISSE": "CH", "SWITZERLAND": "CH",
+        }
+        normalized: list[str] = []
+        for item in value:
+            raw = item.strip()
+            if not raw:
+                continue
+            upper = raw.upper()
+            normalized.append(aliases.get(upper, raw.upper() if len(raw) == 2 and raw.isalpha() else raw))
+        if not normalized:
+            raise ValueError("At least one country is required")
+        return list(dict.fromkeys(normalized))
 
     @field_validator("target_fields")
     @classmethod
