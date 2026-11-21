@@ -11,7 +11,7 @@ The FastAPI application starts from `app.main:app`. Its public liveness endpoint
 
 Run the extraction worker from `api/` with `python -m app.jobs.worker`. Configure a private Supabase Storage bucket named `cv`, `SUPABASE_SERVICE_KEY`, and `REDIS_URL`. Signed URLs expire within 10 minutes. Set `FX_API_URL` to an endpoint returning either `{"rate_dzd": 150.0}` or an EUR-based `{"base":"EUR","rates":{"DZD":150.0}}` payload; `FX_RATE_TYPE` may be `official` or `market`. Schedule `python -m app.jobs.fx_daily` once per day. A failed fetch leaves the last stored rate intact.
 
-Apply `db/migrations/001_init.sql`, `db/migrations/002_enable_rls.sql`, and then `db/migrations/003_documents_program_link.sql` to the Supabase project before using database-backed features. The API reads a user's `role` and `plan` from `public.users`; users without a row are treated as `student` on the `free` plan while onboarding.
+Apply `db/migrations/001_init.sql`, `db/migrations/002_enable_rls.sql`, `db/migrations/003_documents_program_link.sql`, and `db/migrations/004_profile_languages.sql` to the Supabase project before using database-backed features. The API reads a user's `role` and `plan` from `public.users`; users without a row are treated as `student` on the `free` plan while onboarding.
 
 BE-06 document uploads use the private `documents` bucket and the AI-04 worker contract in `app.ai.check_document`. Configure `EMAIL_API_URL`, `EMAIL_API_KEY`, `EMAIL_FROM`, and `CRON_SECRET` for deadline mail; the mail endpoint accepts a bearer token and `{from,to,subject,text}` JSON. Schedule `POST /api/v1/internal/jobs/daily` with `X-Cron-Secret` once per day.
 
