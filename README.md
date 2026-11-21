@@ -8,6 +8,7 @@ Masar Barra guides Algerian students from profile setup through programme matchi
 - `api/` — FastAPI service and background jobs.
 - `db/` — database migrations and seed scripts.
 - `data/` — synthetic seed data and demo files only.
+- `brand/` — master brand identity assets, logos, color palette, and typography.
 - `design/` — screen references and design tokens.
 - `docs/` — product and implementation plan.
 - `masar_barra_team_plan.pdf` — supplied project plan.
