@@ -1,5 +1,14 @@
 """FastAPI application entry point."""
 
+import sys
+from pathlib import Path
+
+# Allow both supported launches: `cd api && uvicorn app.main:app` and
+# `cd api/app && uvicorn main:app`.
+_API_ROOT = str(Path(__file__).resolve().parents[1])
+if _API_ROOT not in sys.path:
+    sys.path.insert(0, _API_ROOT)
+
 from fastapi import APIRouter, FastAPI, HTTPException, Request
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
@@ -13,6 +22,7 @@ from app.routers.applications import router as applications_router
 from app.routers.documents import router as documents_router
 from app.routers.health import router as health_router
 from app.routers.internal import router as internal_router
+from app.routers.letters import router as letters_router
 from app.routers.matches import router as matches_router
 from app.routers.me import router as me_router
 from app.routers.profile import router as profile_router
@@ -87,6 +97,7 @@ api_router.include_router(programs_router)
 api_router.include_router(documents_router)
 api_router.include_router(applications_router)
 api_router.include_router(internal_router)
+api_router.include_router(letters_router)
 api_router.include_router(agencies_router)
 api_router.include_router(plans_router)
 api_router.include_router(admin_router)
