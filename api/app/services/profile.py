@@ -121,14 +121,7 @@ def _missing_and_completeness(
 ) -> tuple[list[str], int]:
     required = _required_fields(profile)
     missing = [field for field in required if not _confirmed(field, profile, metadata)]
-
-    has_confirmed_language = any(
-        _confirmed(field, profile, metadata) for field in ("lang_fr", "lang_en", "lang_de", "lang_tr")
-    )
-    if not has_confirmed_language:
-        missing.insert(5 if "major" in required else 4, "language")
-
-    total = len(required) + 1
+    total = len(required)
     complete = total - len(missing)
     return missing, round(complete * 100 / total)
 
