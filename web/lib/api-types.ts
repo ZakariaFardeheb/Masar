@@ -224,6 +224,7 @@ export interface Dashboard {
   next_step: { code: string; label: string; detail: string; link: string };
   readiness: number;
   deadlines: DeadlineItem[];
+  applications: DeadlineItem[];
   stats: {
     matches: number;
     days_to_next_deadline: number;
