@@ -1,6 +1,6 @@
-# Masar Barra
+# Masar 
 
-Masar Barra guides Algerian students from profile setup through programme matching, first-year costs in DZD, application preparation, and deadline tracking. Administrators maintain the programme catalogue and supporting cost, exchange-rate, checklist, and agency data.
+Masar guides Algerian students from profile setup through programme matching, first-year costs in DZD, application preparation, and deadline tracking. Administrators maintain the programme catalogue and supporting cost, exchange-rate, checklist, and agency data.
 
 ## Repository layout
 
