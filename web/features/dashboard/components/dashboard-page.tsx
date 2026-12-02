@@ -18,6 +18,7 @@ import { api, ApiError } from "@/lib/api";
 import type { AppStatus, Me } from "@/lib/api-types";
 import { dayAndMonth, formatMillions, formatNumber } from "@/lib/format";
 import meMock from "@/mocks/me.json";
+import { ApplicationsDialog } from "./applications-dialog";
 
 const STATUS_TONE: Record<AppStatus, Tone> = {
   not_started: "neutral",
@@ -128,17 +129,14 @@ export default async function DashboardPage() {
           <Card className="px-[22px] pb-2 pt-5">
             <SectionTitle
               action={
-                <span className="flex items-center gap-1.5 text-caption text-ink-500">
-                  <Icon name="mail" size={14} />
-                  {t("deadlines.alerts")}
-                </span>
+                d.applications.length > 3 ? <ApplicationsDialog applications={d.applications} locale={locale} /> : null
               }
             >
               {t("deadlines.title")}
             </SectionTitle>
             <ul className="mt-3">
-              {d.deadlines.map((dl, i) => {
-                const { day, month } = dayAndMonth(dl.deadline, locale);
+              {d.applications.slice(0, 3).map((dl, i) => {
+                const { day, month } = dl.deadline ? dayAndMonth(dl.deadline, locale) : { day: "—", month: "" };
                 return (
                   <li key={dl.application_id} className="border-t border-surface-line first:border-t-0">
                     <Link

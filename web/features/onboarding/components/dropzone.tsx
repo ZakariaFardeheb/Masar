@@ -26,6 +26,10 @@ export function Dropzone() {
     const ext = f.name.split(".").pop()?.toLowerCase() ?? "";
     if (!ACCEPT.includes(`.${ext}`)) return setError(t("errorType"));
     if (f.size > MAX_MB * 1024 * 1024) return setError(t("errorSize"));
+    if (process.env.NEXT_PUBLIC_USE_MOCKS === "true") {
+      router.push("/onboarding/questions?from=cv");
+      return;
+    }
     setError(null);
     setUploading(true);
     try {
@@ -53,6 +57,11 @@ export function Dropzone() {
       }
       throw new Error("CV_EXTRACTION_TIMEOUT");
     } catch (cause) {
+      if (cause instanceof TypeError
+        || (cause && typeof cause === "object" && "status" in cause && cause.status === 503)) {
+        router.push("/onboarding/questions?from=cv");
+        return;
+      }
       setError(cause instanceof Error ? cause.message : t("errorType"));
     } finally {
       setUploading(false);
