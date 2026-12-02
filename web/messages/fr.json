@@ -355,8 +355,11 @@
     },
     "deadlines": {
       "alerts": "Alertes e-mail à J−14 · J−7 · J−2",
-      "title": "Prochaines dates limites",
-      "ready": "Dossier prêt à {n} %"
+      "title": "Mes Applications",
+      "ready": "Dossier prêt à {n} %",
+      "seeAll": "Tout voir",
+      "noDeadline": "Aucune date limite",
+      "close": "Fermer"
     },
     "status": {
       "not_started": "Non commencé",
