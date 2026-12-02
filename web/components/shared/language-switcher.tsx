@@ -17,7 +17,7 @@ export function LanguageSwitcher({ onColor = false, persist = false }: { onColor
     <button
       type="button"
       onClick={async () => {
-        if (persist) await persistLanguage(next);
+        if (persist) await persistLanguage(next).catch(() => undefined);
         router.replace(pathname, { locale: next });
       }}
       aria-label={t("switchLanguage")}

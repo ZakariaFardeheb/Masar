@@ -43,6 +43,10 @@ async function AdminGate({ children, locale }: { children: React.ReactNode; loca
       if (error instanceof ApiError && error.status === 403) {
         redirect({ href: "/dashboard", locale: locale as Locale });
       }
+      if (error instanceof ApiError && error.status === 503) {
+        // In mock fallback mode the admin pages contain fixture data only.
+        return <AdminLayout locale={locale as Locale}>{children}</AdminLayout>;
+      }
       throw error;
     }
   }
