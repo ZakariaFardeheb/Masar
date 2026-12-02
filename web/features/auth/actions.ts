@@ -24,7 +24,7 @@ export async function resolveLoginDestination({
     return { destination: "/admin" };
   } catch (error) {
     if (error instanceof ApiError && error.status === 401) return { error: "api_auth" };
-    if (error instanceof ApiError && error.status >= 500) return { error: "api_unavailable" };
+    if (error instanceof ApiError && error.status >= 500) return { destination: next ?? "/dashboard" };
     if (!(error instanceof ApiError && error.status === 403)) throw error;
   }
 
@@ -42,7 +42,7 @@ export async function resolveLoginDestination({
       return { destination: "/onboarding/about" };
     }
     if (error instanceof ApiError && error.status === 401) return { error: "api_auth" };
-    if (error instanceof ApiError && error.status >= 500) return { error: "api_unavailable" };
+    if (error instanceof ApiError && error.status >= 500) return { destination: next ?? "/dashboard" };
     throw error;
   }
 }
@@ -59,6 +59,7 @@ export async function persistAuthSession(session: {
     sameSite: "lax" as const,
     path: "/",
   };
+  jar.delete("masar_demo_plan");
   jar.set(ACCESS_TOKEN_COOKIE, session.accessToken, { ...options, maxAge: session.expiresIn });
   jar.set(REFRESH_TOKEN_COOKIE, session.refreshToken, { ...options, maxAge: 60 * 60 * 24 * 30 });
 }
@@ -67,12 +68,19 @@ export async function clearAuthSession() {
   const jar = await cookies();
   jar.delete(ACCESS_TOKEN_COOKIE);
   jar.delete(REFRESH_TOKEN_COOKIE);
+  jar.delete("masar_demo_plan");
 }
 
 export async function persistLanguage(locale: "fr" | "ar") {
   if (USE_MOCKS) return;
-  await apiRequest("/me/language", {
-    method: "PUT",
-    body: { ui_language: locale },
-  });
+  try {
+    await apiRequest("/me/language", {
+      method: "PUT",
+      body: { ui_language: locale },
+    });
+  } catch (error) {
+    // Language navigation is local; a temporary API/database outage should
+    // not prevent the user from switching the interface language.
+    if (!(error instanceof ApiError && error.status >= 500)) throw error;
+  }
 }

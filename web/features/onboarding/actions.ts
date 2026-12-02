@@ -34,7 +34,7 @@ export async function saveAccount(form: FormData) {
       locale: await getLocale(),
     });
   }
-  if (process.env.NEXT_PUBLIC_USE_MOCKS !== "true") {
+  if (!USE_MOCKS) {
     const jar = await cookies();
     if (!jar.get("masar_access_token")?.value) {
       redirect({
@@ -55,6 +55,7 @@ export async function saveAccount(form: FormData) {
       });
     } catch (error) {
       if (error instanceof ApiError) {
+        if (error.status === 503) redirect({ href: "/onboarding/upload", locale: await getLocale() });
         // The cookie can outlive the Supabase access token (for example after
         // opening an old onboarding tab). Send the student back through sign-in
         // so a fresh session is stored before retrying this save.
@@ -66,10 +67,6 @@ export async function saveAccount(form: FormData) {
             },
             locale: await getLocale(),
           });
-        }
-        if (error.status === 503) {
-          const errorCode = error.code === "DATABASE_UNAVAILABLE" ? "database_unavailable" : "api_unavailable";
-          redirect({ href: { pathname: "/onboarding/about", query: { error: errorCode } }, locale: await getLocale() });
         }
         if (error.status === 400 || error.status === 422) {
           redirect({ href: { pathname: "/onboarding/about", query: { error: "invalid_profile" } }, locale: await getLocale() });
@@ -125,12 +122,12 @@ export async function saveQuestionAnswer(form: FormData) {
   }
 
   try {
-    await apiRequest("/profile", { method: "PUT", body: updates });
+    if (!USE_MOCKS) await apiRequest("/profile", { method: "PUT", body: updates });
     // The yearly budget is the final onboarding question. Continue directly to
     // the dashboard instead of asking the remaining optional profile questions.
     if (field === "budget_dzd") {
       try {
-        await apiRequest("/profile/confirm", { method: "POST" });
+        if (!USE_MOCKS) await apiRequest("/profile/confirm", { method: "POST" });
       } catch (error) {
         // Keep onboarding moving for profiles that lack optional extracted
         // details; the dashboard remains available for later profile edits.
@@ -140,6 +137,7 @@ export async function saveQuestionAnswer(form: FormData) {
       }
       redirect({ href: "/dashboard", locale });
     }
+    if (USE_MOCKS) redirect({ href: "/dashboard", locale });
     const next = await apiRequest<{ remaining: number }>("/profile/questions");
     if (next.remaining > 0) {
       redirect({ href: { pathname: "/onboarding/questions", query: { manual: "true" } }, locale });
@@ -151,6 +149,9 @@ export async function saveQuestionAnswer(form: FormData) {
     }
     if (error instanceof ApiError && error.status === 409) {
       redirect({ href: "/onboarding/questions", locale });
+    }
+    if (error instanceof ApiError && error.status === 503) {
+      redirect({ href: field === "budget_dzd" ? "/dashboard" : "/onboarding/questions", locale });
     }
     throw error;
   }
@@ -202,6 +203,7 @@ export async function saveManualProfile(form: FormData) {
     if (error instanceof ApiError && (error.status === 409 || error.status === 400 || error.status === 422)) {
       redirect({ href: { pathname: "/onboarding/manual", query: { error: "invalid_profile" } }, locale });
     }
+    if (error instanceof ApiError && error.status === 503) redirect({ href: "/onboarding/questions", locale });
     throw error;
   }
 
@@ -211,7 +213,7 @@ export async function saveManualProfile(form: FormData) {
 export async function confirmProfile() {
   const locale = await getLocale();
   try {
-    await apiRequest("/profile/confirm", { method: "POST" });
+    if (!USE_MOCKS) await apiRequest("/profile/confirm", { method: "POST" });
   } catch (error) {
     if (error instanceof ApiError && error.status === 401) {
       redirect({ href: { pathname: "/sign-in", query: { auth: "required", next: "/onboarding/questions" } }, locale });
@@ -219,6 +221,7 @@ export async function confirmProfile() {
     if (error instanceof ApiError && error.status === 409) {
       redirect({ href: "/onboarding/questions", locale });
     }
+    if (error instanceof ApiError && error.status === 503) redirect({ href: "/dashboard", locale });
     throw error;
   }
   redirect({ href: "/dashboard", locale });
