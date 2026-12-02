@@ -273,7 +273,7 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
                     "link": f"/file/{next_missing['program_id']}",
                 }
             elif not applications:
-                next_step = {"code": "FOLLOW_PROGRAMME", "label": "Choisissez une formation" if lang == "fr" else "اختر برنامجًا دراسيًا", "detail": "Consultez les formations qui correspondent à votre profil" if lang == "fr" else "تصفح البرامج المناسبة لملفك", "link": "/matches"}
+                next_step = {"code": "FOLLOW_PROGRAMME", "label": "Choisissez une formation" if lang == "fr" else "اختر برنامجًا دراسيًا", "detail": "Consultez les formations qui correspondent à votre profil" if lang == "fr" else "تصفح البرامج المناسبة لملفك", "link": "/programmes"}
             else:
                 next_step = None
             agency_suggestion = _agency_suggestion(connection, user_id, applications)
@@ -283,6 +283,23 @@ def get_dashboard(user_id: str, language: str = "fr") -> dict[str, Any]:
         "next_step": next_step,
         "readiness": max(0, min(100, readiness)),
         "deadlines": deadlines,
+        "applications": [
+            {
+                "application_id": str(app["application_id"]),
+                "program_id": str(app["program_id"]),
+                "institution": app["institution"],
+                "program": app["program"],
+                "deadline": app["deadline"].isoformat() if app["deadline"] else None,
+                "days_left": (app["deadline"] - today).days if app["deadline"] else None,
+                "muted": app["muted"],
+                "status": app["status"],
+                "file_ready": round(
+                    app_readiness[str(app["application_id"])][0]
+                    / app_readiness[str(app["application_id"])][1] * 100
+                ) if app_readiness.get(str(app["application_id"]), (0, 0))[1] else 0,
+            }
+            for app in applications
+        ],
         "agency_suggestion": agency_suggestion,
     }
 
